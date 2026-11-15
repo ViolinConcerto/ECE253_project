@@ -1,0 +1,77 @@
+{
+  "created": "2026-11-13T19:21:59-08:00",
+  "argv": [
+    "python3",
+    "-m",
+    "ocr253.run",
+    "--image",
+    "data/synthetic/pilot_v1/syn_p001_clear.png",
+    "--ref",
+    "data/synthetic/pilot_v1/syn_p001.txt",
+    "--image-id",
+    "syn_p001_clear",
+    "--page-id",
+    "syn_p001",
+    "--source",
+    "synthetic",
+    "--condition",
+    "clear",
+    "--split",
+    "pilot",
+    "--out",
+    "results/E1_smoke_synth_2026-11-13_noocr",
+    "--no-ocr"
+  ],
+  "ocr253_version": "0.1.0",
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "pillow": "11.3.0",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "tesseract": {
+    "check_error": "[Errno 2] No such file or directory: 'tesseract'\nTesseract 5.x not found. Install it, then re-run:\n  any OS (recommended, same version for everyone):\n          conda env create -f environment.yml && conda activate ece253-ocr\n          (or: micromamba create -f environment.yml)  -> conda-forge tesseract 5.5.4\n  macOS : brew install tesseract   (Apple Silicon: use the native /opt/homebrew brew;\n          an Intel /usr/local brew under Rosetta builds ~60 deps from source)\n  Ubuntu: sudo apt install tesseract-ocr tesseract-ocr-eng   (24.04 ships 5.3.4)\n  Windows: UB-Mannheim installer, then add it to PATH or set\n           \"tesseract_cmd\" in the OCR config to the full path of tesseract.exe\nCheck with: tesseract --version && tesseract --list-langs   (needs 'eng')"
+  },
+  "ocr_config": {
+    "_comment": "Shared OCR setting for E1 (pilot). PSM 6 assumes one uniform block of text and is a PILOT choice for single-region crops; re-confirm before the 11/18-11/20 freeze. OEM 1 = LSTM only. DPI is fixed so Tesseract never estimates resolution per image (estimates could differ between methods). OMP_THREAD_LIMIT=1 keeps OCR timing comparable.",
+    "tesseract_cmd": "tesseract",
+    "require_major_version": 5,
+    "lang": "eng",
+    "oem": 1,
+    "psm": 6,
+    "dpi": 300,
+    "config_vars": {
+      "thresholding_method": "0"
+    },
+    "env": {
+      "OMP_THREAD_LIMIT": "1"
+    }
+  },
+  "ocr_config_path": "configs/ocr_pilot.json",
+  "tesseract_command_template": "tesseract <prepared.png> stdout -l eng --oem 1 --psm 6 --dpi 300 -c thresholding_method=0",
+  "methods_config_path": "configs/e1_untreated.json",
+  "methods": [
+    {
+      "label": "untreated",
+      "method": "untreated",
+      "params": {}
+    }
+  ],
+  "shared_prep": "EXIF transpose -> crop -> RGB -> luma (0.299, 0.587, 0.114) -> float; method -> round/clip uint8 PNG",
+  "normalization": "unicode NFKC; whitespace runs -> single space; strip; case and punctuation preserved; quotes not folded",
+  "metrics": "CER = char Levenshtein / ref chars (spaces count); WER = word Levenshtein / ref words; pooled = sum edits / sum ref length",
+  "manifest": null,
+  "inputs": [
+    {
+      "image_id": "syn_p001_clear",
+      "image_path": "data/synthetic/pilot_v1/syn_p001_clear.png",
+      "image_sha256": "873f7780ec86e02369dce21979ce8afd34c60bd63e16a423da7d311a9970b49e",
+      "transcript_path": "data/synthetic/pilot_v1/syn_p001.txt",
+      "transcript_sha256": "dbe257e789aea578e90ce7bf6a6d4ab33b0c4c1a6b45adec5875120c6e26c34b",
+      "crop": "",
+      "prepared_size_wh": [
+        2140,
+        890
+      ]
+    }
+  ],
+  "tesseract_stderr": {}
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "B1 round 1 fixed baselines (Chaojie). Parameters were chosen a priori for ~12 pt text at ~300 dpi (x-height ~20 px) and were NOT tuned on any evaluation image; the dev-set sweep comes later. wiener_known_psf is a synthetic-only implementation check (oracle PSF from the manifest), not a baseline; it is skipped for images without a known PSF.",
+  "methods": [
+    {"label": "untreated", "method": "untreated", "params": {}},
+    {"label": "unsharp", "method": "unsharp", "params": {"sigma": 2.0, "amount": 1.0}},
+    {"label": "wiener_fixed", "method": "wiener", "params": {"psf": {"type": "disk", "radius": 3}, "K": 0.01}},
+    {"label": "wiener_known_psf", "method": "wiener", "params": {"psf": "known", "K": 0.01}}
+  ]
+}

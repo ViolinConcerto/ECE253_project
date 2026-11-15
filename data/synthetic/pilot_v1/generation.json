@@ -1,0 +1,94 @@
+{
+  "description": "Synthetic pilot page (known text). Smoke test / method check only.",
+  "generator": "python3 -m ocr253.synth",
+  "args": {
+    "out": "data/synthetic/pilot_v1",
+    "seed": 253,
+    "font": null,
+    "font_size": 48,
+    "width": 2140,
+    "margin": 110,
+    "line_spacing": 1.4
+  },
+  "font_path": "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+  "font_sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+  "paper_rgb": [
+    238,
+    234,
+    226
+  ],
+  "ink_rgb": [
+    32,
+    30,
+    36
+  ],
+  "image_size_wh": [
+    2140,
+    890
+  ],
+  "groundtruth_image": "syn_p001_groundtruth.png",
+  "background_box_xyxy": [
+    20,
+    10,
+    2120,
+    90
+  ],
+  "n_lines": 10,
+  "n_words": 139,
+  "conditions": [
+    {
+      "condition": "clear",
+      "psf": null,
+      "noise_sigma": 2.0,
+      "seed": 253
+    },
+    {
+      "condition": "defocus_r3",
+      "psf": {
+        "type": "disk",
+        "radius": 3
+      },
+      "noise_sigma": 2.0,
+      "seed": 254
+    },
+    {
+      "condition": "defocus_r5",
+      "psf": {
+        "type": "disk",
+        "radius": 5
+      },
+      "noise_sigma": 2.0,
+      "seed": 255
+    },
+    {
+      "condition": "motion_l15_a0",
+      "psf": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 0
+      },
+      "noise_sigma": 2.0,
+      "seed": 256
+    },
+    {
+      "condition": "motion_l15_a45",
+      "psf": {
+        "type": "motion",
+        "length": 15,
+        "angle_deg": 45
+      },
+      "noise_sigma": 2.0,
+      "seed": 257
+    },
+    {
+      "condition": "defocus_r5_noise6",
+      "psf": {
+        "type": "disk",
+        "radius": 5
+      },
+      "noise_sigma": 6.0,
+      "seed": 258
+    }
+  ],
+  "model": "scene -> PSF convolution (symmetric boundary) -> Gaussian noise -> uint8 PNG"
+}

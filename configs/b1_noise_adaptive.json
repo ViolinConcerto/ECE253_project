@@ -1,0 +1,16 @@
+{
+  "_comment": "B1 adaptive step 2 (Chaojie, 2026-11-14). wiener_*_auto: K from the background noise level, K = 0.01 * max(1, (sigma_hat/4.365)^2) (configs/noise_map_synth_v1.json, selected by OCR CER on the calibration passage only); identical to K=0.01 below the knee. unsharp_edge: unsharp (amount 1) only when the edge-width PSF estimate is a disk (defocus), otherwise unchanged. A noise-adaptive unsharp amount is NOT used: its calibration showed no reliable trend (see results/B1_noise_adaptive_synth_2026-11-14/NOTES.md). Too few background tiles -> Untreated (logged in method_info). wiener_known_* are synthetic-only checks.",
+  "methods": [
+    {"label": "untreated", "method": "untreated", "params": {}},
+    {"label": "unsharp", "method": "unsharp", "params": {"sigma": 2.0, "amount": 1.0}},
+    {"label": "unsharp_edge", "method": "unsharp_edge",
+     "params": {"lut": "configs/psf_lut_synth_v2.json", "sigma": 2.0, "amount": 1.0}},
+    {"label": "wiener_fixed", "method": "wiener", "params": {"psf": {"type": "disk", "radius": 3}, "K": 0.01}},
+    {"label": "wiener_edge", "method": "wiener_edge", "params": {"lut": "configs/psf_lut_synth_v2.json", "K": 0.01}},
+    {"label": "wiener_edge_auto", "method": "wiener_edge",
+     "params": {"lut": "configs/psf_lut_synth_v2.json", "K": "auto", "noise_map": "configs/noise_map_synth_v1.json"}},
+    {"label": "wiener_known_psf", "method": "wiener", "params": {"psf": "known", "K": 0.01}},
+    {"label": "wiener_known_auto", "method": "wiener",
+     "params": {"psf": "known", "K": "auto", "noise_map": "configs/noise_map_synth_v1.json"}}
+  ]
+}

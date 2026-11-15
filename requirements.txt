@@ -1,0 +1,4 @@
+# Python deps of ocr253 (verified with Python 3.9.6, numpy 2.0.2, Pillow 11.3.0).
+# Tesseract 5.x itself is a separate binary: see environment.yml or README.md.
+numpy>=1.22
+Pillow>=9.1

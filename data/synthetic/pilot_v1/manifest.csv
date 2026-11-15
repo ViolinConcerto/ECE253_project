@@ -1,0 +1,7 @@
+image_id,page_id,source,condition,split,image_path,transcript_path,crop,psf,noise_sigma,seed
+syn_p001_clear,syn_p001,synthetic,clear,pilot,syn_p001_clear.png,syn_p001.txt,,,2.0,253
+syn_p001_defocus_r3,syn_p001,synthetic,defocus_r3,pilot,syn_p001_defocus_r3.png,syn_p001.txt,,"{""radius"": 3, ""type"": ""disk""}",2.0,254
+syn_p001_defocus_r5,syn_p001,synthetic,defocus_r5,pilot,syn_p001_defocus_r5.png,syn_p001.txt,,"{""radius"": 5, ""type"": ""disk""}",2.0,255
+syn_p001_motion_l15_a0,syn_p001,synthetic,motion_l15_a0,pilot,syn_p001_motion_l15_a0.png,syn_p001.txt,,"{""angle_deg"": 0, ""length"": 15, ""type"": ""motion""}",2.0,256
+syn_p001_motion_l15_a45,syn_p001,synthetic,motion_l15_a45,pilot,syn_p001_motion_l15_a45.png,syn_p001.txt,,"{""angle_deg"": 45, ""length"": 15, ""type"": ""motion""}",2.0,257
+syn_p001_defocus_r5_noise6,syn_p001,synthetic,defocus_r5_noise6,pilot,syn_p001_defocus_r5_noise6.png,syn_p001.txt,,"{""radius"": 5, ""type"": ""disk""}",6.0,258

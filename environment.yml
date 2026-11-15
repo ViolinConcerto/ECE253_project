@@ -1,0 +1,14 @@
+# Shared environment for the ECE 253 OCR evaluation (proposed pin, 2026-11-13).
+# conda-forge publishes tesseract 5.5.4 for osx-arm64, osx-64, linux-64 and win-64,
+# so all three members can run the same OCR binary. Each run records the actual
+# Tesseract version and the eng.traineddata sha256 in run_info.json; compare those.
+#   conda env create -f environment.yml && conda activate ece253-ocr
+#   (micromamba: micromamba create -f environment.yml && micromamba activate ece253-ocr)
+name: ece253-ocr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pillow
+  - tesseract=5.5.4
