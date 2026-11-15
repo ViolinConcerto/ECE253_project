@@ -94,7 +94,7 @@
 
 | 需要团队填入的信息 | 当前值 |
 | --- | --- |
-| 共享 Markdown、代码仓库、默认分支、数据目录 | 待填。代码目前在 Chaojie 本地 `ECE253_project/`，尚未建 Git 仓库。合成数据在 `data/synthetic/` |
+| 共享 Markdown、代码仓库、默认分支、数据目录 | GitHub 私有仓库 https://github.com/ViolinConcerto/ECE253_project ，默认分支 `main`，本文件在仓库根目录。合成 PNG 和 `results/*/prepared/` 不入库（可用 `python -m ocr253.synth --set <set>` 逐位重新生成）；真实试拍存放位置待 D1 确定 |
 | 采集分配、命名和 manifest 位置 | 采集分配和命名待填（D1）。manifest 列定义见 README §2，示例 `data/synthetic/pilot_v1/manifest.csv` |
 | 环境安装、OCR 运行命令与准确版本、模型、PSM | 安装与命令见 README §1–2。Pilot 建议：conda-forge `ece253-ocr` 环境（`environment.yml`）、`eng`、OEM 1、PSM 6、`--dpi 300`、`thresholding_method=0`，环境变量 `OMP_THREAD_LIMIT=1 KMP_WARNINGS=0`。2026-11-14 在 Chaojie 机器（M1）实测：Tesseract 5.5.4、Leptonica 1.87.0，`eng.traineddata` 4,113,088 字节，sha256 `7d4322bd2a77…70b2`（全文见 `run_info.json`），Python 3.11.18、numpy 2.4.6、Pillow 13.0.0 |
 | 结果表、样例图、报告和幻灯片位置 | 每次运行输出到 `results/<run名>/`（`results.csv`、`summary.csv`、`run_info.json`、`compare_*.png`）。报告和幻灯片位置待填 |
