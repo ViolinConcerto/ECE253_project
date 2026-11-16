@@ -111,8 +111,18 @@ def unsharp_edge(rgb: np.ndarray, lut: str, sigma: float, amount, noise_map: str
     return out, {**info, "applied": True, "amount": amount}
 
 
+# S1 imports OpenCV lazily; E1/B1 keep their original dependencies and behavior.
+from .shadow import (bako, sauvola, shadow_severity, resolution_bako,
+                     adaptive_sauvola, gated_bako)
+
 METHODS: Dict[str, Callable[..., np.ndarray]] = {
     "untreated": untreated,
+    "s1_bako": bako,
+    "s1_sauvola": sauvola,
+    "s1_severity": shadow_severity,
+    "s1_resolution_bako": resolution_bako,
+    "s1_adaptive_sauvola": adaptive_sauvola,
+    "s1_gated_bako": gated_bako,
     "unsharp": unsharp,
     "wiener": wiener,
     "wiener_edge": wiener_edge,

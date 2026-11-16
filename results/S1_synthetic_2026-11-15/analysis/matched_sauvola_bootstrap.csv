@@ -1,0 +1,6 @@
+method,baseline,condition,n_pages,seed,resamples,page_delta_cer_pp,page_ci95_low_pp,page_ci95_high_pp,pooled_delta_cer_pp,pooled_ci95_low_pp,pooled_ci95_high_pp
+S4_sauvola_adaptive,S2_sauvola_fixed,all,5,25306,10000,0.008475,0.0,0.025424999999999996,0.008322237017310254,0.0,0.025440976933514246
+S4_sauvola_adaptive,S2_sauvola_fixed,mild_shadow,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0
+S4_sauvola_adaptive,S2_sauvola_fixed,normal,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0
+S4_sauvola_adaptive,S2_sauvola_fixed,shadow_defocus,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0
+S4_sauvola_adaptive,S2_sauvola_fixed,strong_shadow,5,25306,10000,0.0339,0.0,0.10169999999999998,0.033288948069241014,0.0,0.10176390773405698

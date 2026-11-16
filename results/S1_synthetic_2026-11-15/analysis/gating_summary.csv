@@ -1,0 +1,17 @@
+split,method,condition,n,applied,fallback
+dev,S5_gated_fixed,mild_shadow,3,0,0
+dev,S5_gated_fixed,normal,3,0,0
+dev,S5_gated_fixed,shadow_defocus,3,3,0
+dev,S5_gated_fixed,strong_shadow,3,3,0
+dev,S6_gated_adaptive,mild_shadow,3,0,0
+dev,S6_gated_adaptive,normal,3,0,0
+dev,S6_gated_adaptive,shadow_defocus,3,3,0
+dev,S6_gated_adaptive,strong_shadow,3,3,0
+holdout,S5_gated_fixed,mild_shadow,5,0,0
+holdout,S5_gated_fixed,normal,5,0,0
+holdout,S5_gated_fixed,shadow_defocus,5,1,0
+holdout,S5_gated_fixed,strong_shadow,5,3,0
+holdout,S6_gated_adaptive,mild_shadow,5,0,0
+holdout,S6_gated_adaptive,normal,5,0,0
+holdout,S6_gated_adaptive,shadow_defocus,5,1,0
+holdout,S6_gated_adaptive,strong_shadow,5,3,0

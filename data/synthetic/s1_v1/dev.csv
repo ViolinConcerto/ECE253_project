@@ -1,0 +1,13 @@
+image_id,page_id,source,condition,split,image_path,transcript_path,seed,shadow_strength,width,height,font_size,image_sha256
+s1_p01_normal,s1_p01,synthetic,normal,dev,s1_p01_normal.png,s1_p01.txt,12531,0.0,1224,448,26,93215de650bb84c521ecf85059841293d37d080873d81789c5df8b87d4b354eb
+s1_p01_mild_shadow,s1_p01,synthetic,mild_shadow,dev,s1_p01_mild_shadow.png,s1_p01.txt,12532,0.35,1224,448,26,e82a3ac8f38f05473e32d34588af1548dd27618745980cc00b869de1d008387b
+s1_p01_strong_shadow,s1_p01,synthetic,strong_shadow,dev,s1_p01_strong_shadow.png,s1_p01.txt,12533,0.78,1224,448,26,4783d8513f47f943d0d0a3a2acf54c1ab2a823feb83f2979e414fa9990380eca
+s1_p01_shadow_defocus,s1_p01,synthetic,shadow_defocus,dev,s1_p01_shadow_defocus.png,s1_p01.txt,12534,0.65,1224,448,26,eb66986265a1d04d789864239e47a2288c5de5db284e26e17e492efd37408ea4
+s1_p02_normal,s1_p02,synthetic,normal,dev,s1_p02_normal.png,s1_p02.txt,12631,0.0,1600,544,34,09b8111727b9d8b530ab163310a0e8cb4757fe4d80b502f1ea19b87d360e930d
+s1_p02_mild_shadow,s1_p02,synthetic,mild_shadow,dev,s1_p02_mild_shadow.png,s1_p02.txt,12632,0.35,1600,544,34,74f202deae7a60777f9b3ca91b9b038ffff9a4caac2ba7cbaa2fab4ccccf1f4c
+s1_p02_strong_shadow,s1_p02,synthetic,strong_shadow,dev,s1_p02_strong_shadow.png,s1_p02.txt,12633,0.78,1600,544,34,ebc2b1c807d31436e65d529386ffd4ef5125c7b67c4db245cbcb19fc57a0bab0
+s1_p02_shadow_defocus,s1_p02,synthetic,shadow_defocus,dev,s1_p02_shadow_defocus.png,s1_p02.txt,12634,0.65,1600,544,34,3ab58668af1729e15f616b8c3f381e7187c13fd7fb38395e7c8116b5cfaf7eae
+s1_p03_normal,s1_p03,synthetic,normal,dev,s1_p03_normal.png,s1_p03.txt,12731,0.0,1976,632,42,d2de247312ca39916785341c10e68abcc544209eca0e4f179ed3028b1b9ae6ee
+s1_p03_mild_shadow,s1_p03,synthetic,mild_shadow,dev,s1_p03_mild_shadow.png,s1_p03.txt,12732,0.35,1976,632,42,e637be99a0f9cfa1dab5549b171a38ad62a5e6baf62116a86caa2d472d22a1c7
+s1_p03_strong_shadow,s1_p03,synthetic,strong_shadow,dev,s1_p03_strong_shadow.png,s1_p03.txt,12733,0.78,1976,632,42,ed625e180a035b613c85a2197efd44cb2029b69b5c88c04facfec016c600b5c1
+s1_p03_shadow_defocus,s1_p03,synthetic,shadow_defocus,dev,s1_p03_shadow_defocus.png,s1_p03.txt,12734,0.65,1976,632,42,e6a5f0a10e7d3deeefb411b64269b44b19a8a0539aa4c3f8eb514f7fbf95d95f

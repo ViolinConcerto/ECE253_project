@@ -1,0 +1,12 @@
+source,method_label,n_ok,n_skipped,n_error,n_ocr_not_run,pooled_cer,pooled_wer,mean_cer,mean_wer,n_cer_worse_than_untreated,n_cer_better_than_untreated,mean_method_wall_ms,mean_ocr_wall_ms
+synthetic,untreated,12,0,0,0,0.3779,0.3797,0.3782,0.3791,0,0,8.8,312.7
+synthetic,severity,12,0,0,0,0.3779,0.3797,0.3782,0.3791,0,0,57.8,314.5
+synthetic,resolution_base21,12,0,0,0,0.0000,0.0000,0.0000,0.0000,0,6,1958.8,437.8
+synthetic,resolution_base41,12,0,0,0,0.0000,0.0000,0.0000,0.0000,0,6,763.6,446.4
+synthetic,resolution_base61,12,0,0,0,0.0000,0.0000,0.0000,0.0000,0,6,707.8,449.2
+synthetic,adaptive_w_f2.0_k0.2,12,0,0,0,0.0000,0.0000,0.0000,0.0000,0,6,75.8,386.8
+synthetic,adaptive_w_f2.0_k0.34,12,0,0,0,0.0001,0.0017,0.0001,0.0016,1,6,68.9,386.7
+synthetic,adaptive_w_f3.0_k0.2,12,0,0,0,0.0000,0.0000,0.0000,0.0000,0,6,67.6,385.4
+synthetic,adaptive_w_f3.0_k0.34,12,0,0,0,0.0003,0.0017,0.0003,0.0017,0,6,70.1,388.9
+synthetic,adaptive_w_f4.0_k0.2,12,0,0,0,0.0000,0.0000,0.0000,0.0000,0,6,64.6,387.0
+synthetic,adaptive_w_f4.0_k0.34,12,0,0,0,0.0003,0.0025,0.0003,0.0025,1,6,61.0,382.5

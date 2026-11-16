@@ -1,0 +1,78 @@
+{
+  "methods": [
+    {
+      "label": "untreated",
+      "method": "untreated",
+      "params": {}
+    },
+    {
+      "label": "S1_bako_reference_port",
+      "method": "s1_bako",
+      "params": {
+        "block_size": 21,
+        "stride": 20,
+        "seed": 253
+      }
+    },
+    {
+      "label": "Fixed_Bako_tuned",
+      "method": "s1_bako",
+      "params": {
+        "block_size": 41,
+        "stride": 40,
+        "seed": 253
+      }
+    },
+    {
+      "label": "S2_sauvola_fixed",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 51,
+        "k": 0.2
+      }
+    },
+    {
+      "label": "S3_bako_resolution",
+      "method": "s1_resolution_bako",
+      "params": {
+        "base_block": 41,
+        "reference_long_side": 1600,
+        "seed": 253
+      }
+    },
+    {
+      "label": "S4_sauvola_adaptive",
+      "method": "s1_adaptive_sauvola",
+      "params": {
+        "factor": 3.0,
+        "k": 0.2
+      }
+    },
+    {
+      "label": "S5_gated_fixed",
+      "method": "s1_gated_bako",
+      "params": {
+        "tau_B": 0.8,
+        "adaptive": false,
+        "block_size": 41,
+        "seed": 253
+      }
+    },
+    {
+      "label": "S6_gated_adaptive",
+      "method": "s1_gated_bako",
+      "params": {
+        "tau_B": 0.8,
+        "adaptive": true,
+        "base_block": 41,
+        "reference_long_side": 1600,
+        "seed": 253
+      }
+    },
+    {
+      "label": "severity",
+      "method": "s1_severity",
+      "params": {}
+    }
+  ]
+}

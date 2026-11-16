@@ -1,0 +1,17 @@
+{
+  "_comment": "S1 additional Tesseract-native Sauvola control on shared grayscale. External binary methods still use ocr_pilot thresholding_method=0.",
+  "tesseract_cmd": "tesseract",
+  "require_major_version": 5,
+  "lang": "eng",
+  "oem": 1,
+  "psm": 6,
+  "dpi": 300,
+  "config_vars": {
+    "thresholding_method": "2",
+    "thresholding_kfactor": "0.34"
+  },
+  "env": {
+    "OMP_THREAD_LIMIT": "1",
+    "KMP_WARNINGS": "0"
+  }
+}

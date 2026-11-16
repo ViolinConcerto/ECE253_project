@@ -1,0 +1,36 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "numpy": "2.2.6",
+  "opencv": "4.12.0",
+  "pillow": "12.1.1",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "bootstrap_seed": 25306,
+  "bootstrap_resamples": 10000,
+  "fixed_comparator": "Fixed_Bako_tuned",
+  "example_selection": {
+    "best": [
+      "s1_p06_strong_shadow",
+      "s1_p06_shadow_defocus"
+    ],
+    "worst": [
+      "s1_p08_normal",
+      "s1_p08_shadow_defocus"
+    ],
+    "representative": [
+      "s1_p04_mild_shadow",
+      "s1_p04_normal",
+      "s1_p04_shadow_defocus",
+      "s1_p04_strong_shadow"
+    ]
+  },
+  "note": "Only five authored synthetic holdout pages; bootstrap intervals are exploratory, not evidence for real cameras.",
+  "results_sha256": {
+    "results/S1_synthetic_2026-11-15/dev_fixed/results.csv": "581a2c6dec8a938d68bd2b5e962653668b1dabea256b79b9d3df600544d216f8",
+    "results/S1_synthetic_2026-11-15/native_holdout/results.csv": "0994d543912a4251e781bb9e373c8467a3847eff705ae5c5365d38aedcd3622e",
+    "results/S1_synthetic_2026-11-15/native_dev/results.csv": "94057928f91fb847afef5c5b5c87c587c69926e16ea1ecc0356abbba8e70c35a",
+    "results/S1_synthetic_2026-11-15/dev_final/results.csv": "47dac032231901f4d7928e91ecd6dc70b03c3cd942657de337234299a71d4aed",
+    "results/S1_synthetic_2026-11-15/holdout/results.csv": "5a151f4e21035c25a2a25037b4d769550fa5eff420c2da2ebdfa513613d61800",
+    "results/S1_synthetic_2026-11-15/dev_adaptive/results.csv": "31e66b931ca007469ac0535a7a72e13e281c18dab729133754a8d9bbefb89db1"
+  }
+}

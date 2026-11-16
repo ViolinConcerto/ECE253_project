@@ -1,0 +1,81 @@
+test_missing_buckets (test_edgepsf.TestMatch) ... ok
+test_nearest_entry (test_edgepsf.TestMatch) ... ok
+test_defocus_widens_all_buckets (test_edgepsf.TestMeasure) ... ok
+test_motion_widens_its_own_direction (test_edgepsf.TestMeasure) ... ok
+test_none_estimate_passes_image_through_and_is_logged (test_edgepsf.TestWienerEdgeGating) ... /home/josephood/projects/ECE253_project/tests/test_edgepsf.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjn8trmjw/out/results.csv' mode='r' encoding='UTF-8'>
+  row = next(csv.DictReader((tmp / "out" / "results.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_classic (test_metrics.TestEditDistance) ... ok
+test_nfkc (test_metrics.TestNormalization) ... ok
+test_whitespace_collapsed_case_and_punctuation_kept (test_metrics.TestNormalization) ... ok
+test_case_is_an_error (test_metrics.TestScore) ... ok
+test_empty_hypothesis (test_metrics.TestScore) ... ok
+test_empty_reference_rejected (test_metrics.TestScore) ... ok
+test_hand_example (test_metrics.TestScore) ... ok
+test_insertions_can_exceed_one (test_metrics.TestScore) ... ok
+test_flat_noise (test_noise.TestEstimate) ... ok
+test_text_like_page (test_noise.TestEstimate) ... ok
+test_too_small_or_no_background (test_noise.TestEstimate) ... ok
+test_amount_interpolation (test_noise.TestMaps) ... ok
+test_auto_falls_back_to_untreated (test_noise.TestMaps) ... ok
+test_k_knee_rule (test_noise.TestMaps) ... ok
+test_psf_family_and_v2_rule (test_noise.TestMaps) ... ok
+test_constant_image_unchanged (test_prep_deblur.TestBaselines) ... ok
+test_known_psf_wiener_reduces_error (test_prep_deblur.TestBaselines) ... ok
+test_luma_matches_pillow_L (test_prep_deblur.TestPrep) ... ok
+test_parse_crop (test_prep_deblur.TestPrep) ... ok
+test_convolve_delta_is_identity (test_prep_deblur.TestPsf) ... ok
+test_disk_symmetric_and_motion_direction (test_prep_deblur.TestPsf) ... ok
+test_normalized_odd_centered (test_prep_deblur.TestPsf) ... ok
+test_untreated_prepared_image_is_shared_luma_crop (test_run_pipeline.TestRunNoOcr) ... ok
+test_synthetic_clear_page (test_run_pipeline.TestRunOcrSmoke) ... ok
+test_background_statistic_formula_and_text_exclusion (test_shadow.TestAdaptiveShadow) ... ok
+test_fewer_than_four_valid_tiles (test_shadow.TestAdaptiveShadow) ... ok
+test_parameter_bounds_text_height_and_missing_components (test_shadow.TestAdaptiveShadow) ... ok
+test_processing_failure_returns_untreated_with_reason (test_shadow.TestAdaptiveShadow) ... ok
+test_strict_gate_and_shared_threshold (test_shadow.TestAdaptiveShadow) ... ok
+test_clean_constraint_and_identity_fallback (test_shadow.TestDevelopmentSelection) ... ok
+test_rejects_holdout_and_uses_equal_page_mean (test_shadow.TestDevelopmentSelection) ... ok
+test_bako_deterministic_finite_range_and_color (test_shadow.TestFixedShadow) ... ok
+test_sauvola_matches_direct_reflected_formula (test_shadow.TestFixedShadow) ... ok
+test_sauvola_polarity_and_bounds (test_shadow.TestFixedShadow) ... ok
+test_shared_pipeline_s1_registration_and_info (test_shadow.TestFixedShadow) ... ok
+test_too_small_and_bad_parameters_fallback (test_shadow.TestFixedShadow) ... ok
+test_uniform_rgb_and_black_failure (test_shadow.TestFixedShadow) ... ok
+test_exact_character_alignment_and_page_bootstrap (test_shadow.TestShadowAnalysis) ... ok
+test_checkpoint_resume_preserves_all_image_method_pairs (test_shadow.TestTimingResume) ... img                          wiener_edge        ocr_not_run  method 17 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+real       wiener_edge          0  (skipped=0, error=0, ocr_not_run=1, method_ms=16.6)
+
+wrote /tmp/tmpjn8trmjw/out/results.csv, summary.csv, run_info.json
+img                          untreated          ocr_not_run  method 0 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+real       untreated            0  (skipped=0, error=0, ocr_not_run=1, method_ms=0.1)
+
+wrote /tmp/tmpu49uf65k/out/results.csv, summary.csv, run_info.json
+syn_p001_clear               untreated          CER=0.0000 WER=0.0000  method 39 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  untreated            1     0.0000     0.0000      0       0       39.4   1031.5
+
+wrote /tmp/tmp97rstou3/out/results.csv, summary.csv, run_info.json
+image                        bako               ocr_not_run  method 6 ms
+image                        sauvola            ocr_not_run  method 0 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+real       bako                 0  (skipped=0, error=0, ocr_not_run=1, method_ms=6.0)
+real       sauvola              0  (skipped=0, error=0, ocr_not_run=1, method_ms=0.4)
+
+wrote /tmp/tmp6mvsucld/out/results.csv, summary.csv, run_info.json
+timed 0
+checkpoint saved; rerun the same timing command to continue
+timed 1
+ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 4.308s
+
+OK

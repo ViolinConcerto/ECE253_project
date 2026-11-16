@@ -1,0 +1,8 @@
+Students in an engineering !aboratory maintain a notebook beside each instrument.
+Before a measurement, they record the sample number, room temperature, and
+chosen settings. After the experiment, they describe unusual sounds or changes in
+the display. A supervisor checks the notes every Friday and asks for missing units to
+be added. The paper pages are scanned at the end of the term, but quick phone
+pictures help students prepare their weekly reports. Good lighting makes the small
+numbers easier to read. A shadow across a decimal point can change the meaning of
+an otherwise careful measurement.

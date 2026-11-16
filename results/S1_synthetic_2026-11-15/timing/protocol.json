@@ -1,0 +1,8 @@
+{
+  "warmup": 1,
+  "repeats": 3,
+  "scope": "preprocessing including gating/statistics; excludes load, PNG save, OCR",
+  "aggregation": "per image-method minimum of 3, then median across images",
+  "manifest_sha256": "0642046c0f1b5d1ad2189141e86ed2a25b942a0901e199e4256933577dac2c1e",
+  "config_sha256": "d2b3abe01d39eae7d8fe31170564a62c5cfe02f2f544c1a874005aa039c69ce2"
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+  "numpy": "2.2.6",
+  "pillow": "12.1.1",
+  "opencv": "4.12.0",
+  "opencv_default_threads": 12,
+  "matplotlib": "3.10.8",
+  "scope": "S1 method CPU time includes statistics/gating; Tesseract uses shared OMP_THREAD_LIMIT=1"
+}

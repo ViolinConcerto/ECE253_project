@@ -1,0 +1,6 @@
+timed s1_p05_mild_shadow
+timed s1_p05_strong_shadow
+timed s1_p05_shadow_defocus
+timed s1_p06_normal
+timed s1_p06_mild_shadow
+checkpoint saved; rerun the same timing command to continue

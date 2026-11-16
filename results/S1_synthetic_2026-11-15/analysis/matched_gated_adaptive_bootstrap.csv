@@ -1,0 +1,6 @@
+method,baseline,condition,n_pages,seed,resamples,page_delta_cer_pp,page_ci95_low_pp,page_ci95_high_pp,pooled_delta_cer_pp,pooled_ci95_low_pp,pooled_ci95_high_pp
+S6_gated_adaptive,S5_gated_fixed,all,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0
+S6_gated_adaptive,S5_gated_fixed,mild_shadow,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0
+S6_gated_adaptive,S5_gated_fixed,normal,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0
+S6_gated_adaptive,S5_gated_fixed,shadow_defocus,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0
+S6_gated_adaptive,S5_gated_fixed,strong_shadow,5,25306,10000,0.0,0.0,0.0,0.0,0.0,0.0

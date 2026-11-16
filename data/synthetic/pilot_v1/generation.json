@@ -2,6 +2,7 @@
   "description": "Synthetic pilot page (known text). Smoke test / method check only.",
   "generator": "python3 -m ocr253.synth",
   "args": {
+    "set": "pilot_v1",
     "out": "data/synthetic/pilot_v1",
     "seed": 253,
     "font": null,
@@ -10,8 +11,10 @@
     "margin": 110,
     "line_spacing": 1.4
   },
-  "font_path": "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
-  "font_sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+  "condition_set": "pilot_v1",
+  "seed_base": 253,
+  "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+  "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
   "paper_rgb": [
     238,
     234,
@@ -24,7 +27,7 @@
   ],
   "image_size_wh": [
     2140,
-    890
+    1024
   ],
   "groundtruth_image": "syn_p001_groundtruth.png",
   "background_box_xyxy": [
@@ -33,7 +36,8 @@
     2120,
     90
   ],
-  "n_lines": 10,
+  "page_id": "syn_p001",
+  "n_lines": 12,
   "n_words": 139,
   "conditions": [
     {

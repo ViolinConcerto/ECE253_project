@@ -1,0 +1,17 @@
+s1_p01_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 8 ms
+s1_p01_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 6 ms
+s1_p01_strong_shadow         Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 6 ms
+s1_p01_shadow_defocus        Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 6 ms
+s1_p02_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 9 ms
+s1_p02_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 8 ms
+s1_p02_strong_shadow         Tesseract_native_Sauvola CER=0.0067 WER=0.0412  method 14 ms
+s1_p02_shadow_defocus        Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 13 ms
+s1_p03_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 19 ms
+s1_p03_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 13 ms
+s1_p03_strong_shadow         Tesseract_native_Sauvola CER=0.0017 WER=0.0104  method 12 ms
+s1_p03_shadow_defocus        Tesseract_native_Sauvola CER=0.0017 WER=0.0104  method 15 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  Tesseract_native_Sauvola  12     0.0008     0.0051      0       0       10.7    530.9
+
+wrote results/S1_synthetic_2026-11-15/native_dev/results.csv, summary.csv, run_info.json

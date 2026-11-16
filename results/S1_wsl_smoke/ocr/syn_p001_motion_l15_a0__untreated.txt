@@ -1,0 +1,12 @@
+Mobaie phones have become the mosi common wer to Caopiure pried
+documents, bui the photographs they prodece are rarely Meal. A page may be
+lt by 2 single desk Iem=p, partly covered by the shadow of 2 hand. or biorred
+because the Camera moved durmng 2 long exposare. Opincal character
+recogmaiio eagmes are tramed mosily om Clean scams, so each of these
+Broblems cen rese the error reie sharply. In ths propecit we compere smm=pie
+Dremrocessmg siens, Inclading Gemma correciio, comiresi-mmiied bssiogrem
+equelizciom. shadow removel Dmerivcion, unsherp mashing, amd Wiener
+deconmvoisiion. Every method 5 scored with the same pppeine- the mage 5S
+cropped, converted to grayscale, pessed to the recoguizer, and Ccompered wih
+2 Weed bamsomp We report the character error raie (CER) and the word
+exror raie (WER) for 24 peges and 240 photographs teken m November 2026.

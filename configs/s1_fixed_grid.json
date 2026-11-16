@@ -1,0 +1,84 @@
+{
+  "methods": [
+    {
+      "label": "untreated",
+      "method": "untreated",
+      "params": {}
+    },
+    {
+      "label": "bako_port_b21",
+      "method": "s1_bako",
+      "params": {
+        "block_size": 21,
+        "stride": 20,
+        "seed": 253
+      }
+    },
+    {
+      "label": "bako_port_b41",
+      "method": "s1_bako",
+      "params": {
+        "block_size": 41,
+        "stride": 40,
+        "seed": 253
+      }
+    },
+    {
+      "label": "bako_port_b61",
+      "method": "s1_bako",
+      "params": {
+        "block_size": 61,
+        "stride": 60,
+        "seed": 253
+      }
+    },
+    {
+      "label": "sauvola_w31_k0.2",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 31,
+        "k": 0.2
+      }
+    },
+    {
+      "label": "sauvola_w31_k0.34",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 31,
+        "k": 0.34
+      }
+    },
+    {
+      "label": "sauvola_w51_k0.2",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 51,
+        "k": 0.2
+      }
+    },
+    {
+      "label": "sauvola_w51_k0.34",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 51,
+        "k": 0.34
+      }
+    },
+    {
+      "label": "sauvola_w91_k0.2",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 91,
+        "k": 0.2
+      }
+    },
+    {
+      "label": "sauvola_w91_k0.34",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 91,
+        "k": 0.34
+      }
+    }
+  ]
+}

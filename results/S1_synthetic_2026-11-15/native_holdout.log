@@ -1,0 +1,25 @@
+s1_p04_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 12 ms
+s1_p04_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 5 ms
+s1_p04_strong_shadow         Tesseract_native_Sauvola CER=0.0068 WER=0.0404  method 8 ms
+s1_p04_shadow_defocus        Tesseract_native_Sauvola CER=0.0068 WER=0.0404  method 5 ms
+s1_p05_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 6 ms
+s1_p05_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 5 ms
+s1_p05_strong_shadow         Tesseract_native_Sauvola CER=0.0034 WER=0.0211  method 12 ms
+s1_p05_shadow_defocus        Tesseract_native_Sauvola CER=0.0017 WER=0.0105  method 7 ms
+s1_p06_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 12 ms
+s1_p06_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 8 ms
+s1_p06_strong_shadow         Tesseract_native_Sauvola CER=0.0017 WER=0.0104  method 10 ms
+s1_p06_shadow_defocus        Tesseract_native_Sauvola CER=0.0017 WER=0.0104  method 8 ms
+s1_p07_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 16 ms
+s1_p07_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 9 ms
+s1_p07_strong_shadow         Tesseract_native_Sauvola CER=0.0034 WER=0.0204  method 9 ms
+s1_p07_shadow_defocus        Tesseract_native_Sauvola CER=0.0017 WER=0.0102  method 10 ms
+s1_p08_normal                Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 24 ms
+s1_p08_mild_shadow           Tesseract_native_Sauvola CER=0.0000 WER=0.0000  method 13 ms
+s1_p08_strong_shadow         Tesseract_native_Sauvola CER=0.0077 WER=0.0404  method 14 ms
+s1_p08_shadow_defocus        Tesseract_native_Sauvola CER=0.0046 WER=0.0202  method 15 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  Tesseract_native_Sauvola  20     0.0020     0.0113      0       0       10.4    528.6
+
+wrote results/S1_synthetic_2026-11-15/native_holdout/results.csv, summary.csv, run_info.json

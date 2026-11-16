@@ -1,0 +1,501 @@
+{
+  "created": "2026-11-15T23:23:01-08:00",
+  "argv": [
+    "python3",
+    "-m",
+    "ocr253.run",
+    "--manifest",
+    "data/synthetic/s1_v1/holdout.csv",
+    "--methods-config",
+    "configs/s1_frozen.json",
+    "--out",
+    "results/S1_manual/holdout"
+  ],
+  "ocr253_version": "0.1.0",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "pillow": "12.1.1",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "tesseract": {
+    "version_line": "tesseract 5.5.4",
+    "version_full": "tesseract 5.5.4\n leptonica-1.87.0\n  libgif 6.1.3 : libjpeg 8d (libjpeg-turbo 3.2.1) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.3.2 : libwebp 1.6.0 : libopenjp2 2.5.4\n Found AVX2\n Found AVX\n Found FMA\n Found SSE4.1\n Found OpenMP 201511\n Found libarchive 3.8.11 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.11.1 libzstd/1.5.7 liblzo2/2.10 libxml2/2.15.4 openssl/3.5.9 libb2/bundled\n Found libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.3.2 zstd/1.5.7 libpsl/0.23.1 libssh2/1.11.1 nghttp2/1.71.0 mit-krb5/1.22.2",
+    "tessdata_dir": "/home/josephood/miniforge3/envs/ece253-ocr/share/tessdata",
+    "languages": [
+      "afr",
+      "amh",
+      "ara",
+      "asm",
+      "aze",
+      "aze_cyrl",
+      "bel",
+      "ben",
+      "bod",
+      "bos",
+      "bre",
+      "bul",
+      "cat",
+      "ceb",
+      "ces",
+      "chi_sim",
+      "chi_sim_vert",
+      "chi_tra",
+      "chi_tra_vert",
+      "chr",
+      "cos",
+      "cym",
+      "dan",
+      "deu",
+      "div",
+      "dzo",
+      "ell",
+      "eng",
+      "enm",
+      "epo",
+      "equ",
+      "est",
+      "eus",
+      "fao",
+      "fas",
+      "fil",
+      "fin",
+      "fra",
+      "frk",
+      "frm",
+      "fry",
+      "gla",
+      "gle",
+      "glg",
+      "grc",
+      "guj",
+      "hat",
+      "heb",
+      "hin",
+      "hrv",
+      "hun",
+      "hye",
+      "iku",
+      "ind",
+      "isl",
+      "ita",
+      "ita_old",
+      "jav",
+      "jpn",
+      "jpn_vert",
+      "kan",
+      "kat",
+      "kat_old",
+      "kaz",
+      "khm",
+      "kir",
+      "kmr",
+      "kor",
+      "kor_vert",
+      "lao",
+      "lat",
+      "lav",
+      "lit",
+      "ltz",
+      "mal",
+      "mar",
+      "mkd",
+      "mlt",
+      "mon",
+      "mri",
+      "msa",
+      "mya",
+      "nep",
+      "nld",
+      "nor",
+      "oci",
+      "ori",
+      "osd",
+      "pan",
+      "pol",
+      "por",
+      "pus",
+      "que",
+      "ron",
+      "rus",
+      "san",
+      "sin",
+      "slk",
+      "slv",
+      "snd",
+      "spa",
+      "spa_old",
+      "sqi",
+      "srp",
+      "srp_latn",
+      "sun",
+      "swa",
+      "swe",
+      "syr",
+      "tam",
+      "tat",
+      "tel",
+      "tgk",
+      "tha",
+      "tir",
+      "ton",
+      "tur",
+      "uig",
+      "ukr",
+      "urd",
+      "uzb",
+      "uzb_cyrl",
+      "vie",
+      "yid",
+      "yor"
+    ],
+    "model": {
+      "path": "/home/josephood/miniforge3/envs/ece253-ocr/share/tessdata/eng.traineddata",
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    }
+  },
+  "ocr_config": {
+    "_comment": "Shared OCR setting for E1 (pilot). PSM 6 assumes one uniform block of text and is a PILOT choice for single-region crops; re-confirm before the 11/18-11/20 freeze. OEM 1 = LSTM only. DPI is fixed so Tesseract never estimates resolution per image (estimates could differ between methods). OMP_THREAD_LIMIT=1 keeps OCR timing comparable (it was also faster: 0.8 s vs 1.5 s wall on the 2140x890 test page). KMP_WARNINGS=0 only silences the LLVM OpenMP notice 'Cannot form a team with 4 threads' that conda-forge Tesseract prints under the limit; OCR text is identical.",
+    "tesseract_cmd": "tesseract",
+    "require_major_version": 5,
+    "lang": "eng",
+    "oem": 1,
+    "psm": 6,
+    "dpi": 300,
+    "config_vars": {
+      "thresholding_method": "0"
+    },
+    "env": {
+      "OMP_THREAD_LIMIT": "1",
+      "KMP_WARNINGS": "0"
+    }
+  },
+  "ocr_config_path": "configs/ocr_pilot.json",
+  "tesseract_command_template": "tesseract <prepared.png> stdout -l eng --oem 1 --psm 6 --dpi 300 -c thresholding_method=0",
+  "methods_config_path": "configs/s1_frozen.json",
+  "methods": [
+    {
+      "label": "untreated",
+      "method": "untreated",
+      "params": {}
+    },
+    {
+      "label": "S1_bako_reference_port",
+      "method": "s1_bako",
+      "params": {
+        "block_size": 21,
+        "stride": 20,
+        "seed": 253
+      }
+    },
+    {
+      "label": "Fixed_Bako_tuned",
+      "method": "s1_bako",
+      "params": {
+        "block_size": 41,
+        "stride": 40,
+        "seed": 253
+      }
+    },
+    {
+      "label": "S2_sauvola_fixed",
+      "method": "s1_sauvola",
+      "params": {
+        "window": 51,
+        "k": 0.2
+      }
+    },
+    {
+      "label": "S3_bako_resolution",
+      "method": "s1_resolution_bako",
+      "params": {
+        "base_block": 41,
+        "reference_long_side": 1600,
+        "seed": 253
+      }
+    },
+    {
+      "label": "S4_sauvola_adaptive",
+      "method": "s1_adaptive_sauvola",
+      "params": {
+        "factor": 3.0,
+        "k": 0.2
+      }
+    },
+    {
+      "label": "S5_gated_fixed",
+      "method": "s1_gated_bako",
+      "params": {
+        "tau_B": 0.8,
+        "adaptive": false,
+        "block_size": 41,
+        "seed": 253
+      }
+    },
+    {
+      "label": "S6_gated_adaptive",
+      "method": "s1_gated_bako",
+      "params": {
+        "tau_B": 0.8,
+        "adaptive": true,
+        "base_block": 41,
+        "reference_long_side": 1600,
+        "seed": 253
+      }
+    },
+    {
+      "label": "severity",
+      "method": "s1_severity",
+      "params": {}
+    }
+  ],
+  "shared_prep": "EXIF transpose -> crop -> RGB -> luma (0.299, 0.587, 0.114) -> float; method -> round/clip uint8 PNG",
+  "normalization": "unicode NFKC; whitespace runs -> single space; strip; case and punctuation preserved; quotes not folded",
+  "metrics": "CER = char Levenshtein / ref chars (spaces count); WER = word Levenshtein / ref words; pooled = sum edits / sum ref length",
+  "manifest": {
+    "path": "data/synthetic/s1_v1/holdout.csv",
+    "sha256": "0642046c0f1b5d1ad2189141e86ed2a25b942a0901e199e4256933577dac2c1e"
+  },
+  "inputs": [
+    {
+      "image_id": "s1_p04_normal",
+      "image_path": "data/synthetic/s1_v1/s1_p04_normal.png",
+      "image_sha256": "280a807746d7ad9382e05f86adb5a5c1212eb078999827211cf7f47ef90a1b50",
+      "transcript_path": "data/synthetic/s1_v1/s1_p04.txt",
+      "transcript_sha256": "dddb2e9694268d6c6928c7c9e258dcad0e07a49d2af89f76f4f16d22a47e924d",
+      "crop": "",
+      "prepared_size_wh": [
+        1224,
+        448
+      ]
+    },
+    {
+      "image_id": "s1_p04_mild_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p04_mild_shadow.png",
+      "image_sha256": "09fa27264ba4996998e8a9b81731ef8230499ec044dbf0eb62470034ea71a8a2",
+      "transcript_path": "data/synthetic/s1_v1/s1_p04.txt",
+      "transcript_sha256": "dddb2e9694268d6c6928c7c9e258dcad0e07a49d2af89f76f4f16d22a47e924d",
+      "crop": "",
+      "prepared_size_wh": [
+        1224,
+        448
+      ]
+    },
+    {
+      "image_id": "s1_p04_strong_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p04_strong_shadow.png",
+      "image_sha256": "b857b27afa7f5fcd29f814c326571670996b703dc53600e4972a9e353aed990e",
+      "transcript_path": "data/synthetic/s1_v1/s1_p04.txt",
+      "transcript_sha256": "dddb2e9694268d6c6928c7c9e258dcad0e07a49d2af89f76f4f16d22a47e924d",
+      "crop": "",
+      "prepared_size_wh": [
+        1224,
+        448
+      ]
+    },
+    {
+      "image_id": "s1_p04_shadow_defocus",
+      "image_path": "data/synthetic/s1_v1/s1_p04_shadow_defocus.png",
+      "image_sha256": "300359edfa87d91f17e5016f47f5702054374d15bafa95c926775577a852b185",
+      "transcript_path": "data/synthetic/s1_v1/s1_p04.txt",
+      "transcript_sha256": "dddb2e9694268d6c6928c7c9e258dcad0e07a49d2af89f76f4f16d22a47e924d",
+      "crop": "",
+      "prepared_size_wh": [
+        1224,
+        448
+      ]
+    },
+    {
+      "image_id": "s1_p05_normal",
+      "image_path": "data/synthetic/s1_v1/s1_p05_normal.png",
+      "image_sha256": "eeea32d53ce8f7b0fdaf20e032d9863245da1441b606349a4a7e28751bb7c1a4",
+      "transcript_path": "data/synthetic/s1_v1/s1_p05.txt",
+      "transcript_sha256": "7988b62f33cf9e1f14ab2802344846c69795e923c3046bba0a2c5ae29dea2eb9",
+      "crop": "",
+      "prepared_size_wh": [
+        1412,
+        496
+      ]
+    },
+    {
+      "image_id": "s1_p05_mild_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p05_mild_shadow.png",
+      "image_sha256": "e438972adf9f0fbecdf3a6cc8e2feb51d1a8a07430e75beb5b93bb071bd4c9d6",
+      "transcript_path": "data/synthetic/s1_v1/s1_p05.txt",
+      "transcript_sha256": "7988b62f33cf9e1f14ab2802344846c69795e923c3046bba0a2c5ae29dea2eb9",
+      "crop": "",
+      "prepared_size_wh": [
+        1412,
+        496
+      ]
+    },
+    {
+      "image_id": "s1_p05_strong_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p05_strong_shadow.png",
+      "image_sha256": "7a1515a3b419983e470c25ffca658c9b6a9381f42b29eb96407450d2b478585d",
+      "transcript_path": "data/synthetic/s1_v1/s1_p05.txt",
+      "transcript_sha256": "7988b62f33cf9e1f14ab2802344846c69795e923c3046bba0a2c5ae29dea2eb9",
+      "crop": "",
+      "prepared_size_wh": [
+        1412,
+        496
+      ]
+    },
+    {
+      "image_id": "s1_p05_shadow_defocus",
+      "image_path": "data/synthetic/s1_v1/s1_p05_shadow_defocus.png",
+      "image_sha256": "21c539e38bb20aef879c62b608cde8ec511ce64f465f0563a9f989153c0246f0",
+      "transcript_path": "data/synthetic/s1_v1/s1_p05.txt",
+      "transcript_sha256": "7988b62f33cf9e1f14ab2802344846c69795e923c3046bba0a2c5ae29dea2eb9",
+      "crop": "",
+      "prepared_size_wh": [
+        1412,
+        496
+      ]
+    },
+    {
+      "image_id": "s1_p06_normal",
+      "image_path": "data/synthetic/s1_v1/s1_p06_normal.png",
+      "image_sha256": "d59061f768aa51b81e4dd946a169652faa53d51fbddfd0e2ed7a6e971dd70619",
+      "transcript_path": "data/synthetic/s1_v1/s1_p06.txt",
+      "transcript_sha256": "390a1a45628727f6dee40bc81c8476b91ac67e5d9f2d3c6b45e8d2fad7306370",
+      "crop": "",
+      "prepared_size_wh": [
+        1600,
+        544
+      ]
+    },
+    {
+      "image_id": "s1_p06_mild_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p06_mild_shadow.png",
+      "image_sha256": "640e34b5f6f79b7f68f80fc43dce232560b5470a63e1497062ad252e378a8fbf",
+      "transcript_path": "data/synthetic/s1_v1/s1_p06.txt",
+      "transcript_sha256": "390a1a45628727f6dee40bc81c8476b91ac67e5d9f2d3c6b45e8d2fad7306370",
+      "crop": "",
+      "prepared_size_wh": [
+        1600,
+        544
+      ]
+    },
+    {
+      "image_id": "s1_p06_strong_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p06_strong_shadow.png",
+      "image_sha256": "251ab0f620c41eb354d5aca9242dfbd18635f9e319f7d8f2e621ca8b9a7f06ca",
+      "transcript_path": "data/synthetic/s1_v1/s1_p06.txt",
+      "transcript_sha256": "390a1a45628727f6dee40bc81c8476b91ac67e5d9f2d3c6b45e8d2fad7306370",
+      "crop": "",
+      "prepared_size_wh": [
+        1600,
+        544
+      ]
+    },
+    {
+      "image_id": "s1_p06_shadow_defocus",
+      "image_path": "data/synthetic/s1_v1/s1_p06_shadow_defocus.png",
+      "image_sha256": "69606d9e1978b256320af9c0223f2695878ee347bbdd10e90963531583088861",
+      "transcript_path": "data/synthetic/s1_v1/s1_p06.txt",
+      "transcript_sha256": "390a1a45628727f6dee40bc81c8476b91ac67e5d9f2d3c6b45e8d2fad7306370",
+      "crop": "",
+      "prepared_size_wh": [
+        1600,
+        544
+      ]
+    },
+    {
+      "image_id": "s1_p07_normal",
+      "image_path": "data/synthetic/s1_v1/s1_p07_normal.png",
+      "image_sha256": "1454075b1a341a4abcc32683f3ff409bb1a46c0b22ac817d2a3a4f36810cec6d",
+      "transcript_path": "data/synthetic/s1_v1/s1_p07.txt",
+      "transcript_sha256": "5c34850beca486351e19e4b54c264920ae3700d2829d84ad26f74477cc9860a2",
+      "crop": "",
+      "prepared_size_wh": [
+        1788,
+        584
+      ]
+    },
+    {
+      "image_id": "s1_p07_mild_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p07_mild_shadow.png",
+      "image_sha256": "ca2ec294ef5b9e54322031d8c998b39e787073975dbc920303d6ce09d280d9df",
+      "transcript_path": "data/synthetic/s1_v1/s1_p07.txt",
+      "transcript_sha256": "5c34850beca486351e19e4b54c264920ae3700d2829d84ad26f74477cc9860a2",
+      "crop": "",
+      "prepared_size_wh": [
+        1788,
+        584
+      ]
+    },
+    {
+      "image_id": "s1_p07_strong_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p07_strong_shadow.png",
+      "image_sha256": "34c9df3801931092e35be2291c3593ac9a755a1bb6cdae77a999e31ced7950e4",
+      "transcript_path": "data/synthetic/s1_v1/s1_p07.txt",
+      "transcript_sha256": "5c34850beca486351e19e4b54c264920ae3700d2829d84ad26f74477cc9860a2",
+      "crop": "",
+      "prepared_size_wh": [
+        1788,
+        584
+      ]
+    },
+    {
+      "image_id": "s1_p07_shadow_defocus",
+      "image_path": "data/synthetic/s1_v1/s1_p07_shadow_defocus.png",
+      "image_sha256": "13a4d21c65152a31e4443df0c6c4285bdf9385b29243005c7b474e4974479e3f",
+      "transcript_path": "data/synthetic/s1_v1/s1_p07.txt",
+      "transcript_sha256": "5c34850beca486351e19e4b54c264920ae3700d2829d84ad26f74477cc9860a2",
+      "crop": "",
+      "prepared_size_wh": [
+        1788,
+        584
+      ]
+    },
+    {
+      "image_id": "s1_p08_normal",
+      "image_path": "data/synthetic/s1_v1/s1_p08_normal.png",
+      "image_sha256": "9d37ed152c9d92895a8c7c5b4467f360dbce3585b85a8a731eb099eccd4ce68c",
+      "transcript_path": "data/synthetic/s1_v1/s1_p08.txt",
+      "transcript_sha256": "74190fc9a7837c0e8296964e2457d83e34cb04bdfa15820b8d68e5364d4b0fef",
+      "crop": "",
+      "prepared_size_wh": [
+        1976,
+        691
+      ]
+    },
+    {
+      "image_id": "s1_p08_mild_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p08_mild_shadow.png",
+      "image_sha256": "d80e68c2da84308b74cc75aac949d3b8173360006a7456c222f335033aff34bc",
+      "transcript_path": "data/synthetic/s1_v1/s1_p08.txt",
+      "transcript_sha256": "74190fc9a7837c0e8296964e2457d83e34cb04bdfa15820b8d68e5364d4b0fef",
+      "crop": "",
+      "prepared_size_wh": [
+        1976,
+        691
+      ]
+    },
+    {
+      "image_id": "s1_p08_strong_shadow",
+      "image_path": "data/synthetic/s1_v1/s1_p08_strong_shadow.png",
+      "image_sha256": "bdf6f45fdc6f252cf1afacea6ae05297f94e6b49fb3ac7bc1455071664ca0782",
+      "transcript_path": "data/synthetic/s1_v1/s1_p08.txt",
+      "transcript_sha256": "74190fc9a7837c0e8296964e2457d83e34cb04bdfa15820b8d68e5364d4b0fef",
+      "crop": "",
+      "prepared_size_wh": [
+        1976,
+        691
+      ]
+    },
+    {
+      "image_id": "s1_p08_shadow_defocus",
+      "image_path": "data/synthetic/s1_v1/s1_p08_shadow_defocus.png",
+      "image_sha256": "6200dcbb380833b2c358dc627e9b3c4bf2cf8adc62ffd30cc710f61f2060e7cc",
+      "transcript_path": "data/synthetic/s1_v1/s1_p08.txt",
+      "transcript_sha256": "74190fc9a7837c0e8296964e2457d83e34cb04bdfa15820b8d68e5364d4b0fef",
+      "crop": "",
+      "prepared_size_wh": [
+        1976,
+        691
+      ]
+    }
+  ],
+  "tesseract_stderr": {}
+}

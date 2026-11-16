@@ -1,0 +1,10 @@
+source,method_label,n_ok,n_skipped,n_error,n_ocr_not_run,pooled_cer,pooled_wer,mean_cer,mean_wer,n_cer_worse_than_untreated,n_cer_better_than_untreated,mean_method_wall_ms,mean_ocr_wall_ms
+synthetic,untreated,20,0,0,0,0.2700,0.2875,0.2701,0.2880,0,0,11.2,406.1
+synthetic,S1_bako_reference_port,20,0,0,0,0.0000,0.0000,0.0000,0.0000,0,10,2433.0,509.8
+synthetic,Fixed_Bako_tuned,20,0,0,0,0.0000,0.0000,0.0000,0.0000,0,10,1100.5,504.6
+synthetic,S2_sauvola_fixed,20,0,0,0,0.0000,0.0000,0.0000,0.0000,0,10,52.2,451.0
+synthetic,S3_bako_resolution,20,0,0,0,0.0000,0.0000,0.0000,0.0000,0,10,934.8,504.1
+synthetic,S4_sauvola_adaptive,20,0,0,0,0.0001,0.0005,0.0001,0.0005,0,10,81.5,425.8
+synthetic,S5_gated_fixed,20,0,0,0,0.1448,0.1561,0.1451,0.1561,0,4,278.8,451.6
+synthetic,S6_gated_adaptive,20,0,0,0,0.1448,0.1561,0.1451,0.1561,0,4,255.6,450.8
+synthetic,severity,20,0,0,0,0.2700,0.2875,0.2701,0.2880,0,0,65.5,395.4

@@ -1,0 +1,12 @@
+Mobile phones have hecome the most common way to capture printed
+documents, but the photographs they produce are rarely ideal, A page may be
+lit by a single desk lamp, partly covered by the shadow of a hand, or blurred
+because the camera moved during a long exposure, Optical character
+rangnition engines are trained mostly on dean scans, 40 cach of these
+problems can raise the error rate sharply. in this project we compare simple
+preprocessing steps, including gamma correction, contrast limited histogram
+equalization, shadow removal, binarization, unsharp masking, and Wiener
+deconvolution, Every method is sored with the same pipeline: the image is
+croppe, converted to grayxale, passes to the recognizer, and compared with
+4 verified transcript, We report the character error rate (CER) and the word
+exror vate (WER) for 24 pages and 240 photographs taken in November 2026,

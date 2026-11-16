@@ -1,0 +1,8 @@
+An orchard manager measures rainfall with three gauges placed along the hillside.
+Workers copy the readings onto a chart every morning before watering begins. A
+note beside each value describes broken equipment or unusual weather. The charts
+help compare the upper and lower fields over a complete growing season. At the
+end of each week, the manager photographs the pages and checks them against the
+notebook kept in the shed. The work depends on small printed labels being read
+correctly. Lost digits can create a false pattern in the data and lead to an
+unnecessary change in irrigation.

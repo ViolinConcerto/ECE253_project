@@ -1,0 +1,140 @@
+{
+  "seed": 12530,
+  "pages": [
+    {
+      "page_id": "s1_p01",
+      "split": "dev",
+      "font_size": 26,
+      "width": 1224,
+      "height": 448,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "c76bb29144885bed6737bf3672acf86f563655c67a36e9b5630a32481e2df662",
+      "cx": 0.6397566209813907,
+      "cy": 0.6315332237043432,
+      "angle": 0.5591146176330748,
+      "geometry_seed": 12530
+    },
+    {
+      "page_id": "s1_p02",
+      "split": "dev",
+      "font_size": 34,
+      "width": 1600,
+      "height": 544,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "851de1a345899c40a59a27469a2638acfd663da26415ca76bf9911bc71b5f59a",
+      "cx": 0.5296488781109876,
+      "cy": 0.586981328695064,
+      "angle": 0.23176396080220119,
+      "geometry_seed": 12630
+    },
+    {
+      "page_id": "s1_p03",
+      "split": "dev",
+      "font_size": 42,
+      "width": 1976,
+      "height": 632,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "9201e16e47b9b464f37e40c65e37a4a688666c3cd4d87a353a4f0d296edaa1ef",
+      "cx": 0.5845805981721814,
+      "cy": 0.6430912892673251,
+      "angle": 0.686494202512556,
+      "geometry_seed": 12730
+    },
+    {
+      "page_id": "s1_p04",
+      "split": "holdout",
+      "font_size": 26,
+      "width": 1224,
+      "height": 448,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "dddb2e9694268d6c6928c7c9e258dcad0e07a49d2af89f76f4f16d22a47e924d",
+      "cx": 0.378782670240645,
+      "cy": 0.39650571974681653,
+      "angle": -0.19057021713485645,
+      "geometry_seed": 12830
+    },
+    {
+      "page_id": "s1_p05",
+      "split": "holdout",
+      "font_size": 30,
+      "width": 1412,
+      "height": 496,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "7988b62f33cf9e1f14ab2802344846c69795e923c3046bba0a2c5ae29dea2eb9",
+      "cx": 0.5501799901499884,
+      "cy": 0.5843493661520966,
+      "angle": -0.5791994393152335,
+      "geometry_seed": 12930
+    },
+    {
+      "page_id": "s1_p06",
+      "split": "holdout",
+      "font_size": 34,
+      "width": 1600,
+      "height": 544,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "390a1a45628727f6dee40bc81c8476b91ac67e5d9f2d3c6b45e8d2fad7306370",
+      "cx": 0.6483978570702451,
+      "cy": 0.44000658764422035,
+      "angle": -0.2662293902777362,
+      "geometry_seed": 13030
+    },
+    {
+      "page_id": "s1_p07",
+      "split": "holdout",
+      "font_size": 38,
+      "width": 1788,
+      "height": 584,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "5c34850beca486351e19e4b54c264920ae3700d2829d84ad26f74477cc9860a2",
+      "cx": 0.4309132514198034,
+      "cy": 0.3726610153083773,
+      "angle": -0.5290938253591587,
+      "geometry_seed": 13130
+    },
+    {
+      "page_id": "s1_p08",
+      "split": "holdout",
+      "font_size": 42,
+      "width": 1976,
+      "height": 691,
+      "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "font_sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+      "transcript_sha256": "74190fc9a7837c0e8296964e2457d83e34cb04bdfa15820b8d68e5364d4b0fef",
+      "cx": 0.4722266100033856,
+      "cy": 0.552738779177177,
+      "angle": 0.24832006867021195,
+      "geometry_seed": 13230
+    }
+  ],
+  "conditions": [
+    [
+      "normal",
+      0.0
+    ],
+    [
+      "mild_shadow",
+      0.35
+    ],
+    [
+      "strong_shadow",
+      0.78
+    ],
+    [
+      "shadow_defocus",
+      0.65
+    ]
+  ],
+  "source": "synthetic, authored render text; no real-camera validation",
+  "model": "RGB ink/paper -> multiplicative smooth illumination -> optional disk defocus -> Gaussian noise 1.5 -> round/clip",
+  "geometry": "shape=clip(0.75*sigmoid(-rotated_coordinate/0.045)+0.25*Gaussian(center=(0.65,0.45),sigma=(0.20,0.35)),0,1)",
+  "attenuation": "1-strength*shape*[1.0,0.95,0.87]; geometry varies only by original page seed",
+  "assumptions": "Flat uniform paper, dark text, no perspective/JPEG; same font family across splits; not independent camera scenes"
+}

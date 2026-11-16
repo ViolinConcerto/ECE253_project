@@ -1,0 +1,28 @@
+{
+  "ocr_rows": 572,
+  "all_ocr_status_ok": true,
+  "timing_pairs": 180,
+  "timing_outputs_equal_saved_ocr_inputs": true,
+  "tests": 44,
+  "tests_status": "OK",
+  "plot_pairs_png_svg": 10,
+  "frozen_configuration_and_all_evidence_hashes_match": true,
+  "shared_files_unchanged": [
+    "ocr253/run.py",
+    "ocr253/prep.py",
+    "ocr253/noise.py",
+    "ocr253/synth.py",
+    "ocr253/psf.py",
+    "ocr253/ocr.py",
+    "ocr253/metrics.py",
+    "ocr253/edgepsf.py",
+    "configs/ocr_pilot.json"
+  ],
+  "worklog_changes_only_S1": true,
+  "limitations": [
+    "synthetic only",
+    "five heldout original pages",
+    "no original Windows binary parity",
+    "host power state not independently confirmed"
+  ]
+}

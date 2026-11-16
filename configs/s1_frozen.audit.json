@@ -1,0 +1,247 @@
+{
+  "frozen_at_utc": "2026-11-16T05:43:08.225095+00:00",
+  "only_development_used": true,
+  "development_page_ids": [
+    "s1_p01",
+    "s1_p02",
+    "s1_p03"
+  ],
+  "objective": "equal page mean CER, clean regression <=0.005; tie order predeclared in selector",
+  "gate_objective": "mean of matched fixed/adaptive development page CER; tie: fewer applications, higher tau",
+  "tuned_bako": "bako_port_b41",
+  "tuned_sauvola": "sauvola_w51_k0.2",
+  "tuned_resolution": "resolution_base41",
+  "tuned_window": "adaptive_w_f3.0_k0.2",
+  "tuned_fixed": "bako_port_b41",
+  "tuned_fixed_primary_label": "Fixed_Bako_tuned",
+  "tau_B": 0.8,
+  "candidate_tables": {
+    "bako": [
+      {
+        "label": "bako_port_b41",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "bako_port_b21",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "bako_port_b61",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      }
+    ],
+    "sauvola": [
+      {
+        "label": "sauvola_w51_k0.2",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "sauvola_w31_k0.2",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "sauvola_w91_k0.2",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "sauvola_w51_k0.34",
+        "page_mean_cer": 0.00028533333333333335,
+        "clean_delta_cer": 0.0005706666666666667,
+        "eligible": true
+      },
+      {
+        "label": "sauvola_w31_k0.34",
+        "page_mean_cer": 0.00014266666666666667,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "sauvola_w91_k0.34",
+        "page_mean_cer": 0.00013866666666666666,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      }
+    ],
+    "resolution": [
+      {
+        "label": "resolution_base41",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "resolution_base21",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "resolution_base61",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      }
+    ],
+    "window": [
+      {
+        "label": "adaptive_w_f3.0_k0.2",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "adaptive_w_f2.0_k0.2",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "adaptive_w_f4.0_k0.2",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "adaptive_w_f3.0_k0.34",
+        "page_mean_cer": 0.0002813333333333333,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "adaptive_w_f2.0_k0.34",
+        "page_mean_cer": 0.00014266666666666667,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "adaptive_w_f4.0_k0.34",
+        "page_mean_cer": 0.0002813333333333333,
+        "clean_delta_cer": 0.0005706666666666667,
+        "eligible": true
+      }
+    ],
+    "all_fixed": [
+      {
+        "label": "bako_port_b41",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      },
+      {
+        "label": "sauvola_w51_k0.2",
+        "page_mean_cer": 0.0,
+        "clean_delta_cer": 0.0,
+        "eligible": true
+      }
+    ],
+    "gates": [
+      {
+        "tau_B": 0.05,
+        "joint_page_mean_cer": 0.0,
+        "fixed_page_mean_cer": 0.0,
+        "adaptive_page_mean_cer": 0.0,
+        "clean_deltas": [
+          0.0,
+          0.0
+        ],
+        "n_applied_both": 18,
+        "eligible": true
+      },
+      {
+        "tau_B": 0.1,
+        "joint_page_mean_cer": 0.0,
+        "fixed_page_mean_cer": 0.0,
+        "adaptive_page_mean_cer": 0.0,
+        "clean_deltas": [
+          0.0,
+          0.0
+        ],
+        "n_applied_both": 18,
+        "eligible": true
+      },
+      {
+        "tau_B": 0.2,
+        "joint_page_mean_cer": 0.0,
+        "fixed_page_mean_cer": 0.0,
+        "adaptive_page_mean_cer": 0.0,
+        "clean_deltas": [
+          0.0,
+          0.0
+        ],
+        "n_applied_both": 18,
+        "eligible": true
+      },
+      {
+        "tau_B": 0.35,
+        "joint_page_mean_cer": 0.0,
+        "fixed_page_mean_cer": 0.0,
+        "adaptive_page_mean_cer": 0.0,
+        "clean_deltas": [
+          0.0,
+          0.0
+        ],
+        "n_applied_both": 14,
+        "eligible": true
+      },
+      {
+        "tau_B": 0.5,
+        "joint_page_mean_cer": 0.0,
+        "fixed_page_mean_cer": 0.0,
+        "adaptive_page_mean_cer": 0.0,
+        "clean_deltas": [
+          0.0,
+          0.0
+        ],
+        "n_applied_both": 12,
+        "eligible": true
+      },
+      {
+        "tau_B": 0.8,
+        "joint_page_mean_cer": 0.0,
+        "fixed_page_mean_cer": 0.0,
+        "adaptive_page_mean_cer": 0.0,
+        "clean_deltas": [
+          0.0,
+          0.0
+        ],
+        "n_applied_both": 12,
+        "eligible": true
+      },
+      {
+        "tau_B": 1.2,
+        "joint_page_mean_cer": 0.24101958333333337,
+        "fixed_page_mean_cer": 0.24101958333333337,
+        "adaptive_page_mean_cer": 0.24101958333333337,
+        "clean_deltas": [
+          0.0,
+          0.0
+        ],
+        "n_applied_both": 4,
+        "eligible": true
+      }
+    ]
+  },
+  "frozen_config_sha256": "d2b3abe01d39eae7d8fe31170564a62c5cfe02f2f544c1a874005aa039c69ce2",
+  "evidence_sha256": {
+    "results/S1_synthetic_2026-11-15/dev_fixed/results.csv": "581a2c6dec8a938d68bd2b5e962653668b1dabea256b79b9d3df600544d216f8",
+    "results/S1_synthetic_2026-11-15/dev_adaptive/results.csv": "31e66b931ca007469ac0535a7a72e13e281c18dab729133754a8d9bbefb89db1",
+    "data/synthetic/s1_v1/dev.csv": "57119246e7f9ba37756d76561512ddadfd6b3ed25f1d8ed637c3fdaa452cc8c9",
+    "configs/s1_fixed_grid.json": "d80c54b2f661824385b2341e6468c6eb92bef4ddf08f52b744faa752470a6cb8",
+    "configs/s1_adaptive_grid.json": "d884a94e88db7e8733b5b3efb41f727af2893bc73663a16970423ab82c90f1b6",
+    "ocr253/shadow.py": "ffb9a8158ce326b2da21c21b953416166972d58284c7161525c02ab5e6e0c6ad",
+    "ocr253/shadow_synth.py": "1394845fa4ee072e43c6086447e2169bafef595bbf19dd760065334e8106cd32",
+    "ocr253/shadow_experiment.py": "f05db6f5ebaee4f54090b3a6d46bf07a3c85990f07460f855a3f7b7e1a192904"
+  }
+}

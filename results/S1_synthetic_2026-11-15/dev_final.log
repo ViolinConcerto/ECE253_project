@@ -1,0 +1,121 @@
+s1_p01_normal                untreated          CER=0.0000 WER=0.0000  method 26 ms
+s1_p01_normal                S1_bako_reference_port CER=0.0000 WER=0.0000  method 1719 ms
+s1_p01_normal                Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 731 ms
+s1_p01_normal                S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 29 ms
+s1_p01_normal                S3_bako_resolution CER=0.0000 WER=0.0000  method 830 ms
+s1_p01_normal                S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 54 ms
+s1_p01_normal                S5_gated_fixed     CER=0.0000 WER=0.0000  method 50 ms
+s1_p01_normal                S6_gated_adaptive  CER=0.0000 WER=0.0000  method 38 ms
+s1_p01_normal                severity           CER=0.0000 WER=0.0000  method 43 ms
+s1_p01_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 4 ms
+s1_p01_mild_shadow           S1_bako_reference_port CER=0.0000 WER=0.0000  method 1523 ms
+s1_p01_mild_shadow           Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 850 ms
+s1_p01_mild_shadow           S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 33 ms
+s1_p01_mild_shadow           S3_bako_resolution CER=0.0000 WER=0.0000  method 889 ms
+s1_p01_mild_shadow           S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 37 ms
+s1_p01_mild_shadow           S5_gated_fixed     CER=0.0000 WER=0.0000  method 33 ms
+s1_p01_mild_shadow           S6_gated_adaptive  CER=0.0000 WER=0.0000  method 35 ms
+s1_p01_mild_shadow           severity           CER=0.0000 WER=0.0000  method 37 ms
+s1_p01_strong_shadow         untreated          CER=0.8408 WER=0.8431  method 5 ms
+s1_p01_strong_shadow         S1_bako_reference_port CER=0.0000 WER=0.0000  method 1796 ms
+s1_p01_strong_shadow         Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 715 ms
+s1_p01_strong_shadow         S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 20 ms
+s1_p01_strong_shadow         S3_bako_resolution CER=0.0000 WER=0.0000  method 722 ms
+s1_p01_strong_shadow         S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 35 ms
+s1_p01_strong_shadow         S5_gated_fixed     CER=0.0000 WER=0.0000  method 741 ms
+s1_p01_strong_shadow         S6_gated_adaptive  CER=0.0000 WER=0.0000  method 753 ms
+s1_p01_strong_shadow         severity           CER=0.8408 WER=0.8431  method 33 ms
+s1_p01_shadow_defocus        untreated          CER=0.8322 WER=0.8137  method 5 ms
+s1_p01_shadow_defocus        S1_bako_reference_port CER=0.0000 WER=0.0000  method 1522 ms
+s1_p01_shadow_defocus        Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 856 ms
+s1_p01_shadow_defocus        S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 47 ms
+s1_p01_shadow_defocus        S3_bako_resolution CER=0.0000 WER=0.0000  method 866 ms
+s1_p01_shadow_defocus        S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 46 ms
+s1_p01_shadow_defocus        S5_gated_fixed     CER=0.0000 WER=0.0000  method 754 ms
+s1_p01_shadow_defocus        S6_gated_adaptive  CER=0.0000 WER=0.0000  method 791 ms
+s1_p01_shadow_defocus        severity           CER=0.8322 WER=0.8137  method 52 ms
+s1_p02_normal                untreated          CER=0.0000 WER=0.0000  method 8 ms
+s1_p02_normal                S1_bako_reference_port CER=0.0000 WER=0.0000  method 2618 ms
+s1_p02_normal                Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 1077 ms
+s1_p02_normal                S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 59 ms
+s1_p02_normal                S3_bako_resolution CER=0.0000 WER=0.0000  method 904 ms
+s1_p02_normal                S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 84 ms
+s1_p02_normal                S5_gated_fixed     CER=0.0000 WER=0.0000  method 72 ms
+s1_p02_normal                S6_gated_adaptive  CER=0.0000 WER=0.0000  method 83 ms
+s1_p02_normal                severity           CER=0.0000 WER=0.0000  method 73 ms
+s1_p02_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 11 ms
+s1_p02_mild_shadow           S1_bako_reference_port CER=0.0000 WER=0.0000  method 2390 ms
+s1_p02_mild_shadow           Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 849 ms
+s1_p02_mild_shadow           S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 37 ms
+s1_p02_mild_shadow           S3_bako_resolution CER=0.0000 WER=0.0000  method 823 ms
+s1_p02_mild_shadow           S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 64 ms
+s1_p02_mild_shadow           S5_gated_fixed     CER=0.0000 WER=0.0000  method 55 ms
+s1_p02_mild_shadow           S6_gated_adaptive  CER=0.0000 WER=0.0000  method 60 ms
+s1_p02_mild_shadow           severity           CER=0.0000 WER=0.0000  method 57 ms
+s1_p02_strong_shadow         untreated          CER=0.6382 WER=0.6701  method 8 ms
+s1_p02_strong_shadow         S1_bako_reference_port CER=0.0000 WER=0.0000  method 2384 ms
+s1_p02_strong_shadow         Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 838 ms
+s1_p02_strong_shadow         S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 32 ms
+s1_p02_strong_shadow         S3_bako_resolution CER=0.0000 WER=0.0000  method 809 ms
+s1_p02_strong_shadow         S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 65 ms
+s1_p02_strong_shadow         S5_gated_fixed     CER=0.0000 WER=0.0000  method 921 ms
+s1_p02_strong_shadow         S6_gated_adaptive  CER=0.0000 WER=0.0000  method 844 ms
+s1_p02_strong_shadow         severity           CER=0.6382 WER=0.6701  method 54 ms
+s1_p02_shadow_defocus        untreated          CER=0.6332 WER=0.6392  method 7 ms
+s1_p02_shadow_defocus        S1_bako_reference_port CER=0.0000 WER=0.0000  method 2391 ms
+s1_p02_shadow_defocus        Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 765 ms
+s1_p02_shadow_defocus        S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 64 ms
+s1_p02_shadow_defocus        S3_bako_resolution CER=0.0000 WER=0.0000  method 742 ms
+s1_p02_shadow_defocus        S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 70 ms
+s1_p02_shadow_defocus        S5_gated_fixed     CER=0.0000 WER=0.0000  method 813 ms
+s1_p02_shadow_defocus        S6_gated_adaptive  CER=0.0000 WER=0.0000  method 869 ms
+s1_p02_shadow_defocus        severity           CER=0.6332 WER=0.6392  method 56 ms
+s1_p03_normal                untreated          CER=0.0000 WER=0.0000  method 10 ms
+s1_p03_normal                S1_bako_reference_port CER=0.0000 WER=0.0000  method 3712 ms
+s1_p03_normal                Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 1413 ms
+s1_p03_normal                S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 66 ms
+s1_p03_normal                S3_bako_resolution CER=0.0000 WER=0.0000  method 988 ms
+s1_p03_normal                S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 105 ms
+s1_p03_normal                S5_gated_fixed     CER=0.0000 WER=0.0000  method 97 ms
+s1_p03_normal                S6_gated_adaptive  CER=0.0000 WER=0.0000  method 87 ms
+s1_p03_normal                severity           CER=0.0000 WER=0.0000  method 90 ms
+s1_p03_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 17 ms
+s1_p03_mild_shadow           S1_bako_reference_port CER=0.0000 WER=0.0000  method 3254 ms
+s1_p03_mild_shadow           Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 1405 ms
+s1_p03_mild_shadow           S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 63 ms
+s1_p03_mild_shadow           S3_bako_resolution CER=0.0000 WER=0.0000  method 922 ms
+s1_p03_mild_shadow           S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 97 ms
+s1_p03_mild_shadow           S5_gated_fixed     CER=0.0000 WER=0.0000  method 87 ms
+s1_p03_mild_shadow           S6_gated_adaptive  CER=0.0000 WER=0.0000  method 84 ms
+s1_p03_mild_shadow           severity           CER=0.0000 WER=0.0000  method 80 ms
+s1_p03_strong_shadow         untreated          CER=0.8053 WER=0.8021  method 20 ms
+s1_p03_strong_shadow         S1_bako_reference_port CER=0.0000 WER=0.0000  method 3179 ms
+s1_p03_strong_shadow         Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 1338 ms
+s1_p03_strong_shadow         S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 58 ms
+s1_p03_strong_shadow         S3_bako_resolution CER=0.0000 WER=0.0000  method 924 ms
+s1_p03_strong_shadow         S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 111 ms
+s1_p03_strong_shadow         S5_gated_fixed     CER=0.0000 WER=0.0000  method 1625 ms
+s1_p03_strong_shadow         S6_gated_adaptive  CER=0.0000 WER=0.0000  method 1365 ms
+s1_p03_strong_shadow         severity           CER=0.8053 WER=0.8021  method 128 ms
+s1_p03_shadow_defocus        untreated          CER=0.7887 WER=0.7812  method 11 ms
+s1_p03_shadow_defocus        S1_bako_reference_port CER=0.0000 WER=0.0000  method 3397 ms
+s1_p03_shadow_defocus        Fixed_Bako_tuned   CER=0.0000 WER=0.0000  method 1334 ms
+s1_p03_shadow_defocus        S2_sauvola_fixed   CER=0.0000 WER=0.0000  method 55 ms
+s1_p03_shadow_defocus        S3_bako_resolution CER=0.0000 WER=0.0000  method 1002 ms
+s1_p03_shadow_defocus        S4_sauvola_adaptive CER=0.0000 WER=0.0000  method 104 ms
+s1_p03_shadow_defocus        S5_gated_fixed     CER=0.0000 WER=0.0000  method 1393 ms
+s1_p03_shadow_defocus        S6_gated_adaptive  CER=0.0000 WER=0.0000  method 1081 ms
+s1_p03_shadow_defocus        severity           CER=0.7887 WER=0.7812  method 82 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  untreated           12     0.3779     0.3797      0       0       11.0    361.0
+synthetic  S1_bako_reference_port  12     0.0000     0.0000      0       6     2490.4    518.1
+synthetic  Fixed_Bako_tuned    12     0.0000     0.0000      0       6     1014.1    502.2
+synthetic  S2_sauvola_fixed    12     0.0000     0.0000      0       6       47.0    439.4
+synthetic  S3_bako_resolution  12     0.0000     0.0000      0       6      868.3    503.1
+synthetic  S4_sauvola_adaptive  12     0.0000     0.0000      0       6       72.6    447.3
+synthetic  S5_gated_fixed      12     0.0000     0.0000      0       6      553.5    518.8
+synthetic  S6_gated_adaptive   12     0.0000     0.0000      0       6      507.6    512.0
+synthetic  severity            12     0.3779     0.3797      0       0       65.5    360.4
+
+wrote results/S1_synthetic_2026-11-15/dev_final/results.csv, summary.csv, run_info.json

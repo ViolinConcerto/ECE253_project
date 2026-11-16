@@ -1,0 +1,147 @@
+s1_p01_normal                untreated          CER=0.0000 WER=0.0000  method 8 ms
+s1_p01_normal                severity           CER=0.0000 WER=0.0000  method 56 ms
+s1_p01_normal                resolution_base21  CER=0.0000 WER=0.0000  method 1476 ms
+s1_p01_normal                resolution_base41  CER=0.0000 WER=0.0000  method 721 ms
+s1_p01_normal                resolution_base61  CER=0.0000 WER=0.0000  method 484 ms
+s1_p01_normal                adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 34 ms
+s1_p01_normal                adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 32 ms
+s1_p01_normal                adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 36 ms
+s1_p01_normal                adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 51 ms
+s1_p01_normal                adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 40 ms
+s1_p01_normal                adaptive_w_f4.0_k0.34 CER=0.0017 WER=0.0196  method 34 ms
+s1_p01_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 4 ms
+s1_p01_mild_shadow           severity           CER=0.0000 WER=0.0000  method 33 ms
+s1_p01_mild_shadow           resolution_base21  CER=0.0000 WER=0.0000  method 1403 ms
+s1_p01_mild_shadow           resolution_base41  CER=0.0000 WER=0.0000  method 733 ms
+s1_p01_mild_shadow           resolution_base61  CER=0.0000 WER=0.0000  method 461 ms
+s1_p01_mild_shadow           adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 37 ms
+s1_p01_mild_shadow           adaptive_w_f2.0_k0.34 CER=0.0017 WER=0.0196  method 35 ms
+s1_p01_mild_shadow           adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 33 ms
+s1_p01_mild_shadow           adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 35 ms
+s1_p01_mild_shadow           adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 36 ms
+s1_p01_mild_shadow           adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 34 ms
+s1_p01_strong_shadow         untreated          CER=0.8408 WER=0.8431  method 4 ms
+s1_p01_strong_shadow         severity           CER=0.8408 WER=0.8431  method 36 ms
+s1_p01_strong_shadow         resolution_base21  CER=0.0000 WER=0.0000  method 1348 ms
+s1_p01_strong_shadow         resolution_base41  CER=0.0000 WER=0.0000  method 644 ms
+s1_p01_strong_shadow         resolution_base61  CER=0.0000 WER=0.0000  method 428 ms
+s1_p01_strong_shadow         adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 36 ms
+s1_p01_strong_shadow         adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 42 ms
+s1_p01_strong_shadow         adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 37 ms
+s1_p01_strong_shadow         adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 37 ms
+s1_p01_strong_shadow         adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 38 ms
+s1_p01_strong_shadow         adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 37 ms
+s1_p01_shadow_defocus        untreated          CER=0.8322 WER=0.8137  method 5 ms
+s1_p01_shadow_defocus        severity           CER=0.8322 WER=0.8137  method 31 ms
+s1_p01_shadow_defocus        resolution_base21  CER=0.0000 WER=0.0000  method 1311 ms
+s1_p01_shadow_defocus        resolution_base41  CER=0.0000 WER=0.0000  method 621 ms
+s1_p01_shadow_defocus        resolution_base61  CER=0.0000 WER=0.0000  method 441 ms
+s1_p01_shadow_defocus        adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 36 ms
+s1_p01_shadow_defocus        adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 35 ms
+s1_p01_shadow_defocus        adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 35 ms
+s1_p01_shadow_defocus        adaptive_w_f3.0_k0.34 CER=0.0017 WER=0.0098  method 34 ms
+s1_p01_shadow_defocus        adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 33 ms
+s1_p01_shadow_defocus        adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 40 ms
+s1_p02_normal                untreated          CER=0.0000 WER=0.0000  method 9 ms
+s1_p02_normal                severity           CER=0.0000 WER=0.0000  method 62 ms
+s1_p02_normal                resolution_base21  CER=0.0000 WER=0.0000  method 2218 ms
+s1_p02_normal                resolution_base41  CER=0.0000 WER=0.0000  method 784 ms
+s1_p02_normal                resolution_base61  CER=0.0000 WER=0.0000  method 908 ms
+s1_p02_normal                adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 63 ms
+s1_p02_normal                adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 103 ms
+s1_p02_normal                adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 61 ms
+s1_p02_normal                adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 68 ms
+s1_p02_normal                adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 59 ms
+s1_p02_normal                adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 56 ms
+s1_p02_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 8 ms
+s1_p02_mild_shadow           severity           CER=0.0000 WER=0.0000  method 55 ms
+s1_p02_mild_shadow           resolution_base21  CER=0.0000 WER=0.0000  method 2126 ms
+s1_p02_mild_shadow           resolution_base41  CER=0.0000 WER=0.0000  method 748 ms
+s1_p02_mild_shadow           resolution_base61  CER=0.0000 WER=0.0000  method 878 ms
+s1_p02_mild_shadow           adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 94 ms
+s1_p02_mild_shadow           adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 56 ms
+s1_p02_mild_shadow           adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 65 ms
+s1_p02_mild_shadow           adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 58 ms
+s1_p02_mild_shadow           adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 74 ms
+s1_p02_mild_shadow           adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 55 ms
+s1_p02_strong_shadow         untreated          CER=0.6382 WER=0.6701  method 8 ms
+s1_p02_strong_shadow         severity           CER=0.6382 WER=0.6701  method 58 ms
+s1_p02_strong_shadow         resolution_base21  CER=0.0000 WER=0.0000  method 2063 ms
+s1_p02_strong_shadow         resolution_base41  CER=0.0000 WER=0.0000  method 781 ms
+s1_p02_strong_shadow         resolution_base61  CER=0.0000 WER=0.0000  method 837 ms
+s1_p02_strong_shadow         adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 83 ms
+s1_p02_strong_shadow         adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 82 ms
+s1_p02_strong_shadow         adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 57 ms
+s1_p02_strong_shadow         adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 61 ms
+s1_p02_strong_shadow         adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 66 ms
+s1_p02_strong_shadow         adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 57 ms
+s1_p02_shadow_defocus        untreated          CER=0.6332 WER=0.6392  method 11 ms
+s1_p02_shadow_defocus        severity           CER=0.6332 WER=0.6392  method 52 ms
+s1_p02_shadow_defocus        resolution_base21  CER=0.0000 WER=0.0000  method 2078 ms
+s1_p02_shadow_defocus        resolution_base41  CER=0.0000 WER=0.0000  method 699 ms
+s1_p02_shadow_defocus        resolution_base61  CER=0.0000 WER=0.0000  method 862 ms
+s1_p02_shadow_defocus        adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 63 ms
+s1_p02_shadow_defocus        adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 61 ms
+s1_p02_shadow_defocus        adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 69 ms
+s1_p02_shadow_defocus        adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 64 ms
+s1_p02_shadow_defocus        adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 54 ms
+s1_p02_shadow_defocus        adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 60 ms
+s1_p03_normal                untreated          CER=0.0000 WER=0.0000  method 12 ms
+s1_p03_normal                severity           CER=0.0000 WER=0.0000  method 87 ms
+s1_p03_normal                resolution_base21  CER=0.0000 WER=0.0000  method 2520 ms
+s1_p03_normal                resolution_base41  CER=0.0000 WER=0.0000  method 898 ms
+s1_p03_normal                resolution_base61  CER=0.0000 WER=0.0000  method 771 ms
+s1_p03_normal                adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 130 ms
+s1_p03_normal                adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 93 ms
+s1_p03_normal                adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 96 ms
+s1_p03_normal                adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 90 ms
+s1_p03_normal                adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 97 ms
+s1_p03_normal                adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 87 ms
+s1_p03_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 13 ms
+s1_p03_mild_shadow           severity           CER=0.0000 WER=0.0000  method 71 ms
+s1_p03_mild_shadow           resolution_base21  CER=0.0000 WER=0.0000  method 2363 ms
+s1_p03_mild_shadow           resolution_base41  CER=0.0000 WER=0.0000  method 848 ms
+s1_p03_mild_shadow           resolution_base61  CER=0.0000 WER=0.0000  method 803 ms
+s1_p03_mild_shadow           adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 104 ms
+s1_p03_mild_shadow           adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 95 ms
+s1_p03_mild_shadow           adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 125 ms
+s1_p03_mild_shadow           adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 141 ms
+s1_p03_mild_shadow           adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 87 ms
+s1_p03_mild_shadow           adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 92 ms
+s1_p03_strong_shadow         untreated          CER=0.8053 WER=0.8021  method 13 ms
+s1_p03_strong_shadow         severity           CER=0.8053 WER=0.8021  method 78 ms
+s1_p03_strong_shadow         resolution_base21  CER=0.0000 WER=0.0000  method 2314 ms
+s1_p03_strong_shadow         resolution_base41  CER=0.0000 WER=0.0000  method 854 ms
+s1_p03_strong_shadow         resolution_base61  CER=0.0000 WER=0.0000  method 851 ms
+s1_p03_strong_shadow         adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 114 ms
+s1_p03_strong_shadow         adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 101 ms
+s1_p03_strong_shadow         adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 102 ms
+s1_p03_strong_shadow         adaptive_w_f3.0_k0.34 CER=0.0000 WER=0.0000  method 112 ms
+s1_p03_strong_shadow         adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 89 ms
+s1_p03_strong_shadow         adaptive_w_f4.0_k0.34 CER=0.0000 WER=0.0000  method 89 ms
+s1_p03_shadow_defocus        untreated          CER=0.7887 WER=0.7812  method 13 ms
+s1_p03_shadow_defocus        severity           CER=0.7887 WER=0.7812  method 74 ms
+s1_p03_shadow_defocus        resolution_base21  CER=0.0000 WER=0.0000  method 2287 ms
+s1_p03_shadow_defocus        resolution_base41  CER=0.0000 WER=0.0000  method 832 ms
+s1_p03_shadow_defocus        resolution_base61  CER=0.0000 WER=0.0000  method 770 ms
+s1_p03_shadow_defocus        adaptive_w_f2.0_k0.2 CER=0.0000 WER=0.0000  method 116 ms
+s1_p03_shadow_defocus        adaptive_w_f2.0_k0.34 CER=0.0000 WER=0.0000  method 91 ms
+s1_p03_shadow_defocus        adaptive_w_f3.0_k0.2 CER=0.0000 WER=0.0000  method 95 ms
+s1_p03_shadow_defocus        adaptive_w_f3.0_k0.34 CER=0.0017 WER=0.0104  method 92 ms
+s1_p03_shadow_defocus        adaptive_w_f4.0_k0.2 CER=0.0000 WER=0.0000  method 103 ms
+s1_p03_shadow_defocus        adaptive_w_f4.0_k0.34 CER=0.0017 WER=0.0104  method 93 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  untreated           12     0.3779     0.3797      0       0        8.8    312.7
+synthetic  severity            12     0.3779     0.3797      0       0       57.8    314.5
+synthetic  resolution_base21   12     0.0000     0.0000      0       6     1958.8    437.8
+synthetic  resolution_base41   12     0.0000     0.0000      0       6      763.6    446.4
+synthetic  resolution_base61   12     0.0000     0.0000      0       6      707.8    449.2
+synthetic  adaptive_w_f2.0_k0.2  12     0.0000     0.0000      0       6       75.8    386.8
+synthetic  adaptive_w_f2.0_k0.34  12     0.0001     0.0017      1       6       68.9    386.7
+synthetic  adaptive_w_f3.0_k0.2  12     0.0000     0.0000      0       6       67.6    385.4
+synthetic  adaptive_w_f3.0_k0.34  12     0.0003     0.0017      0       6       70.1    388.9
+synthetic  adaptive_w_f4.0_k0.2  12     0.0000     0.0000      0       6       64.6    387.0
+synthetic  adaptive_w_f4.0_k0.34  12     0.0003     0.0025      1       6       61.0    382.5
+
+wrote results/S1_synthetic_2026-11-15/dev_adaptive/results.csv, summary.csv, run_info.json

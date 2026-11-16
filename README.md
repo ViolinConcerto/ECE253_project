@@ -107,3 +107,18 @@ python -m ocr253.run --manifest data/synthetic/noise_v1/manifest.csv --methods-c
 结果与局限见 [results/B1_noise_adaptive_synth_2026-11-14/NOTES.md](results/B1_noise_adaptive_synth_2026-11-14/NOTES.md)。
 
 **K 校准 v2：按模糊类型分别设 K**（失焦、水平、垂直、斜向运动，用 `noise.psf_family` 判断）。命令是 `python -m ocr253.noise calibrate-k --k-form table`，在两张校准页上运行，生成 [configs/noise_map_synth_v2.json](configs/noise_map_synth_v2.json)。新评估页的数据集是 `python -m ocr253.synth --set eval2_v1`（syn_p002），对照配置是 [configs/b1_noise_k_v2.json](configs/b1_noise_k_v2.json)。结果见 [results/B1_noise_k_v2_synth_2026-11-15/NOTES.md](results/B1_noise_k_v2_synth_2026-11-15/NOTES.md)。
+
+## 7. S1：陰影校正與 Sauvola（Jing-Hua）
+
+S1 獨立實作在 `ocr253/shadow.py`，使用 RGB Bako 發布原碼的 Python/OpenCV 移植（保留授權與差異說明）、固定／自適應 Sauvola、背景陰影程度與共用門檻的 Gated/Adaptive。既有 E1/B1 不需安裝 OpenCV；要跑 S1 請另裝 `requirements-s1.txt`，本次環境鎖定版是 `requirements-s1-lock.txt`。
+
+- [實作前檢查](docs/s1/INSPECTION.md)、[參考實作來源與差異](docs/s1/REFERENCE.md)
+- [繁體中文完整教學](docs/s1/TUTORIAL_zh-TW.md)、[精確重現命令](docs/s1/REPRODUCE.md)
+- [本次實測與限制](results/S1_synthetic_2026-11-15/NOTES.md)
+
+```bash
+python -m ocr253.shadow_synth --out data/synthetic/s1_v1 --seed 12530
+python -m ocr253.run --manifest data/synthetic/s1_v1/holdout.csv --methods-config configs/s1_frozen.json --out results/S1_new/holdout
+```
+
+生成器拒絕覆蓋非空目錄；已有資料可直接跑第二行。共 3 開發頁、5 留出頁，每頁四個條件。這是**合成 pilot**；沒有真實相機或 SmartDoc-QA 驗證。`configs/s1_frozen.audit.json` 記錄僅依開發資料選定的參數與門檻。留出結果保留門控漏判，不做事後重調。

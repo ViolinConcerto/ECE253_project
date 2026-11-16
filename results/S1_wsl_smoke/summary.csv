@@ -1,0 +1,2 @@
+source,method_label,n_ok,n_skipped,n_error,n_ocr_not_run,pooled_cer,pooled_wer,mean_cer,mean_wer,n_cer_worse_than_untreated,n_cer_better_than_untreated,mean_method_wall_ms,mean_ocr_wall_ms
+synthetic,untreated,6,0,0,0,0.0296,0.1019,0.0296,0.1019,0,0,70.7,979.9

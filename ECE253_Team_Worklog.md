@@ -85,7 +85,7 @@
 | D2 | SmartDoc-QA 访问与预定义子集 | 建议 Jing-Hua | 待回填 | 检查下载、元数据、图像和 transcript 对应 |
 | E1 | 共用 OCR 与 CER/WER | 建议 Chaojie | 进行中 | 入口可用（README §2）。conda 环境 `ece253-ocr`（Tesseract 5.5.4）中 17 项测试全部通过。合成清晰页 Untreated 的 CER 0.0011、WER 0.0072，见 `results/E1_smoke_synth_2026-11-14/`。待真实清晰试拍回填后再标「已验证」。见 2026-11-14 日志 |
 | L1 | Gamma、CLAHE 固定与自适应实验 | Wen-Chieh | 待回填 | 实现固定网格，接共用 OCR |
-| S1 | Bako、Sauvola 固定与自适应实验 | Jing-Hua | 待回填 | 检查 Bako，跑 Sauvola |
+| S1 | Bako、Sauvola 固定与自适应实验 | Jing-Hua | 进行中 | 已完成 Bako 發布原碼 Python/OpenCV 移植、固定／自適應 Sauvola、v_B 與共用門檻 gate；44 項測試通過。3 dev／5 holdout 合成頁、32 張、572 次 OCR。留出 pooled CER：Untreated 26.9973%、fixed Bako／Sauvola／resolution Bako 0%、adaptive Sauvola 0.0083%、S5/S6 14.4807%。τ=.8 漏判 6/10 重陰影或混合圖；未依留出重調。詳見 results/S1_synthetic_2026-11-15/NOTES.md、docs/s1/REPRODUCE.md。待真實圖與原 C++ parity |
 | B1 | Unsharp、Wiener、PSF 实验 | Chaojie | 进行中 | 第一轮合成 CER/WER 见 `results/B1_fixed_synth_2026-11-14/`。两种固定基线都能修好失焦，但都让运动模糊变差；固定 Wiener 让清晰页 CER 增加 0.68 个百分点，超过 0.5 的约束；已知 PSF 的 Wiener 几乎全部恢复。每张图耗时（3 次取最小，M1，接电源，低电量模式关）：unsharp 0.14 s、Wiener 0.23 s、OCR 约 0.42–0.46 s。边缘估计 PSF（`wiener_edge`）已实现：6 张试点图 CER 与已知 PSF 相同（pooled 0.0011，清晰页不变）；58 例偏离网格的校验中，σ=2 时有 5/29 例比 Untreated 差，长运动模糊的长度估计会饱和。见 `results/B1_edge_psf_synth_2026-11-14/`。按噪声调节 K 已实现（共用模块 `ocr253/noise.py`）：在 15 张高噪声图上，对失焦和 45° 运动有帮助，对水平运动有害，整体好坏参半；门控 unsharp（`unsharp_edge`）优于固定 unsharp。见 `results/B1_noise_adaptive_synth_2026-11-14/`。11-15：按模糊类型分别校准 K（v2）。在新评估页 syn_p002 上，用真实 PSF 时 v2 最好（CER 0.0046，v1 是 0.0126）；用估计 PSF 时 v2 不如 v1（0.094 对 0.070），原因是 PSF 估计误差。见 `results/B1_noise_k_v2_synth_2026-11-15/`。下一步：把 PSF 估计放进 K 的校准流程、解决水平运动长度饱和、用真实开发页重新校准 |
 | P1 | 组合管线与冻结 | 全组 | 待回填 | 等 D1、E1 和各方法的开发对照 |
 | P2 | 最终评测、报告和展示 | 全组 | 待回填 | 用冻结版本跑留出、外部和消融 |
@@ -116,6 +116,17 @@
 | 2026-11-14 | 建议，待确认 | 自适应参数（K、强度、阈值、clip limit 等）应**直接用 OCR CER 校准**，并且只在校准页或开发页上进行，不用 MAE、PSNR、二值化错误率等图像指标代替。B1 实测：这些代理指标选出的参数与按 CER 选的相差一个数量级以上，二值化错误率选的参数甚至让 CER 高达 80%。某张评估页一旦影响过设计判断，之后的评估要换新页面或新种子。 | `ocr253/noise.py`、`results/B1_noise_adaptive_synth_2026-11-14/NOTES.md` |
 
 ### 交接日志（最新在上）
+
+#### 2026-11-15 · Jing-Hua Chang · S1（陰影移除與不均勻照明）
+
+- **狀態與變更** · S1 改為進行中；合成 pilot 已驗證，尚非真實相機驗證。新增 `ocr253/shadow.py`（Bako 發布原碼的 Python/OpenCV 移植、固定／自適應 Sauvola、背景 v_B、解析度與共用 gate）、`shadow_synth.py`、`shadow_experiment.py`、`shadow_analysis.py`、`tests/test_shadow.py`；`methods.py` 只加 S1 註冊，未改 L1/B1 或共用評分／OCR 行為。固定方法先通過測試並跑 dev，之後才加 adaptive。
+- **檔案／分支／commit 或 PR** · `feature/shadow-removal`；未提交。新增 `configs/s1_*`、`requirements-s1*.txt`、`docs/s1/`（繁體教學、重現、檢查與來源）、`third_party/bako/`（原碼／授權／hash）。結果 `results/S1_synthetic_2026-11-15/`，資料 `data/synthetic/s1_v1/`。原有 pilot_v1 未提交變更與 S1_wsl_smoke 原樣保留。
+- **實驗與復跑** · Python 3.10.12、numpy 2.2.6、Pillow 12.1.1、OpenCV 4.12.0；Tesseract 5.5.4／eng sha256 `7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2`；沿用 OEM1/PSM6/DPI300/method=0。另有灰階輸入的原生 Sauvola method=2 控制。資料：s1_p01–03 dev、p04–08 holdout，每頁正常／輕陰影／重陰影／陰影＋失焦；DejaVuSerif 26–42px。生成 seed=12530，頁幾何 +100×index，條件捕捉再 +condition_index+1；GMM seed=253；bootstrap=25306。命令先 `export PATH=/home/josephood/miniforge3/envs/ece253-ocr/bin:$PATH`，再 `.venv/bin/python -m ocr253.shadow_synth --out data/synthetic/s1_v1 --seed 12530`；`.venv/bin/python -m ocr253.run --manifest data/synthetic/s1_v1/holdout.csv --methods-config configs/s1_frozen.json --out results/S1_synthetic_2026-11-15/holdout`；`.venv/bin/python -m unittest discover -s tests -v`。所有開發網格、凍結、原生控制、計時與作圖的精確命令見 `docs/s1/REPRODUCE.md`；已有結果拒絕覆蓋，復跑換輸出目錄。
+- **結果與證據** · 572 次 OCR 全部 status=ok；既有 29 項、新增 15 項，共 44 項測試全過。dev Untreated pooled CER/WER=37.7946%/37.9661%（精確計數見 CSV）；多個固定候選與選定 adaptive 均為零。holdout 20 張／5頁：Untreated CER/WER=26.9973%/28.7474%；Bako reference-settings port、fixed b41、resolution base41、fixed Sauvola w51/k.2 全為 0/0；adaptive window factor3/k.2=0.0083%/0.0513%；S5/S6=14.4807%/15.6057%；原生 Sauvola=0.1997%/1.1294%。正常 dev／holdout CER 回退 0 pp。S6−Fixed pooled ΔCER=+14.4807 pp，頁群 bootstrap 95% CI [+6.7357,+21.7181]，僅供五頁合成探索。逐圖、page mean、參數／gate、圖表與 OCR 對照見結果 `analysis/`。
+- **CPU 計時** · WSL2／i7-10750H，20張逐圖預熱1次＋重複3次，全部輸出像素 hash 一致。前處理 CPU（三次最小值的跨圖中位數，包含 gate，不含 OCR）：Untreated 6.8ms、reference-settings Bako port 2042.8ms、fixed Bako 855.2ms、fixed Sauvola 33.0ms、resolution Bako 744.2ms、adaptive Sauvola 72.3ms、S5 59.3ms、S6 56.8ms。首次整批計時 exit143，未引用；已用逐圖 checkpoint 分四批重跑完成。Windows 主機電源／省電狀態未獨立確認，作為本機參考。
+- **發現與失敗** · τ_B=.8 完全由 dev 選定並於 holdout 前凍結；3個 dev頁可零錯誤，但 holdout 漏判 6/10 重陰影／混合圖。S5/S6 逐圖 OCR 相同，未支持 adaptive 優勢。S4 在 p04 強陰影將 codes→cedes（1/12016總字符）。保留 k=.34 的開發退步；未事後調參。多個固定方法全零是資料天花板，不能宣稱普遍等效。發布原碼 Windows/OpenCV3 不直接可用，移植保留 GMM／RGB／參考場邏輯與授權；RNG、版本和數值保護不同，未做原 executable parity，不冒充其二進位結果。沒有真實／外部圖與核對 transcript，不作真實驗證結論。
+- **下一步或阻塞** · Jing-Hua 取得真實 dev 圖、核對 transcript，擴充陰影覆蓋比例與字型；用新獨立頁評估下一版門控（本批 holdout 已用過）。再做 C++ parity、SmartDoc-QA 預定子集與真實拍攝驗證。完整教學與簡報建議見 `docs/s1/TUTORIAL_zh-TW.md`。
+
 
 #### 2026-11-15 · Chaojie Ren · B1（K 校准 v2：按模糊类型）
 

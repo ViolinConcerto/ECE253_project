@@ -1,0 +1,304 @@
+# ECE 253 — S1 Shadow Removal and Uneven Illumination Experiments
+
+I am Jing-Hua Chang, responsible for **S1: Shadows and Uneven Illumination** in our ECE 253 project.
+
+Follow the original team responsibility table. Do not implement the low-light enhancement branch (L1) or the deblurring branch (B1).
+
+Our project is titled "Adaptive Document Image Preprocessing for Robust OCR under Low Light, Local Shadows, and Blur."
+
+The shared OCR framework and deblurring experiments have already been partially implemented by another teammate.
+
+Your responsibility is to continue the S1 branch using the existing project architecture, implement and evaluate shadow correction methods, execute experiments, analyze measured results, and teach me how everything works.
+
+We are working on branch feature/shadow-removal. Please inspect the repository and read ECE253_Team_Worklog.md before making any changes. Do not modify or overwrite my teammates' deblurring or low-light implementations. Implement only the S1 shadow-removal experiments.
+
+## Phase 1 — Inspect existing work
+
+Before making changes:
+
+1. Read `ECE253_Team_Worklog.md` thoroughly.
+2. Read `README.md` and the revised project proposal if available.
+3. Inspect `ocr253/methods.py`, `ocr253/run.py`, `ocr253/prep.py`, `ocr253/noise.py`, `ocr253/synth.py`, and related files.
+4. Inspect method registration, manifests, experiment configurations, metrics, and tests.
+5. Identify which utilities can be reused.
+6. Check the latest Git status and existing changes.
+
+Run the existing unit tests and report the results.
+
+Do not overwrite teammates' implementations or modify the shared evaluation behavior without justification.
+
+Before implementation, explain the current architecture and identify which S1 components are missing.
+
+## Phase 2 — Implement Fixed Bako Shadow Removal
+
+Investigate the original Bako et al. document shadow removal method.
+
+The proposal specifies a background-color estimation approach using overlapping local blocks and color clustering.
+
+The method estimates local and global RGB background colors and constructs a shadow correction field.
+
+For color channel c:
+
+alpha_c(x) = B_local,c(x) / B_global,c
+
+I'_c(x) = I_c(x) / alpha_c(x)
+
+Requirements:
+
+1. Check whether an authentic reference implementation is available and usable.
+2. Prefer the actual reference algorithm or a faithful port.
+3. Use deterministic clustering seeds.
+4. Preserve RGB processing before conversion to shared grayscale.
+5. Record the block size, overlap, clustering parameters, and other relevant settings.
+6. Register the method in the existing evaluation framework.
+7. Add unit tests for determinism, numerical stability, valid image ranges, and failure handling.
+
+Do not call a simplified implementation "Bako" if it does not faithfully implement the original method.
+
+If the reference implementation cannot be used, document the specific reason and implement a separately named morphology-based background-normalization fallback, consistent with the proposal.
+
+Preserve the original Bako versus calibrated Bako comparison as a research objective when feasible.
+
+## Phase 3 — Implement Fixed Sauvola Binarization
+
+Implement Sauvola adaptive thresholding:
+
+T(x) = m(x) * [1 + k * (s(x)/0.5 - 1)]
+
+where the input is normalized to [0,1].
+
+Test:
+
+k = [0.2, 0.34]
+
+Use fixed, documented window sizes for the initial baseline experiments.
+
+Ensure:
+
+- Black text on white background.
+- Proper handling of borders.
+- Correct scaling of intensity and local standard deviation.
+- Consistent grayscale conversion.
+- Deterministic output.
+
+Use the existing shared OCR interface.
+
+For externally binarized images, follow the shared OCR evaluation policy, including thresholding configuration where applicable.
+
+Do not confuse the external Sauvola preprocessing method with the additional Tesseract-native Sauvola control.
+
+## Phase 4 — Adaptive shadow correction
+
+### A. Estimate shadow severity
+
+Implement or reuse a text/background mask.
+
+Exclude foreground text and text-edge pixels when measuring background illumination.
+
+Use background tiles with at least 25% valid pixels.
+
+Compute:
+
+v_B = (Q90(background_tile_medians) - Q10(background_tile_medians)) / (median(background_tile_medians) + epsilon)
+
+If fewer than four valid background tiles are available, use the shared fallback policy and record the reason.
+
+Log the number of valid tiles and the estimated v_B.
+
+### B. Shadow-aware gating
+
+Enable shadow correction when:
+
+v_B > tau_B
+
+Calibrate tau_B using development data only.
+
+Use the same gating thresholds in matched Gated and Adaptive experiments.
+
+Do not tune gating using held-out OCR results.
+
+### C. Resolution-aware Bako
+
+Compare:
+
+- Original reference Bako configuration.
+- Fixed Bako configuration.
+- Resolution-calibrated block sizes.
+
+Use a documented rule based on image resolution and development data.
+
+Explain how block size affects background estimation and shadow removal.
+
+Avoid tuning directly on test images.
+
+### D. Adaptive Sauvola
+
+Estimate text size from connected components or another documented method.
+
+Use the estimated text height to choose a suitable Sauvola window size.
+
+Keep parameters bounded and numerically stable.
+
+Explain how window size affects OCR performance under different text sizes and shadow boundaries.
+
+Sauvola should remain a terminal operation when integrated into the combined pipeline.
+
+## Phase 5 — Experimental evaluation
+
+Use the existing OCR evaluation framework, Tesseract configuration, manifests, and metrics.
+
+Compare:
+
+S0: Untreated
+
+S1: Fixed Bako reference implementation
+
+S2: Fixed Sauvola
+
+S3: Resolution-aware Bako
+
+S4: Adaptive-window Sauvola
+
+S5: Gated shadow correction with fixed strengths
+
+S6: Adaptive shadow correction using the same gating rules but image-dependent parameters
+
+Use clear, distinct method labels.
+
+Use development pages for parameter selection and freeze parameters before held-out evaluation.
+
+Follow the proposal's clean-image regression constraint of at most 0.5 percentage points in development CER relative to Untreated.
+
+Include normal-light, mild-shadow, strong-shadow, and mixed-artifact conditions.
+
+Keep real, synthetic, and external results separate.
+
+If genuine shadow data is unavailable, create reproducible synthetic shadow experiments using smooth spatial illumination masks and independent calibration/evaluation pages.
+
+Document shadow mask geometry, strength, random seeds, and generation assumptions.
+
+Synthetic results must never be presented as real-camera validation.
+
+Do not fabricate missing pages, photographs, or ground-truth transcripts.
+
+## Phase 6 — Statistical analysis
+
+For all executed experiments, report:
+
+- Pooled CER and WER.
+- Page-averaged CER and WER.
+- Per-image CER and WER.
+- CER improvement relative to Untreated.
+- CER improvement relative to tuned Fixed.
+- Fraction of improved and worsened images.
+- Normal-light regressions.
+- CPU runtime.
+- Shadow-severity distributions.
+- Method parameters and gating decisions.
+- Failure cases.
+
+Produce the following plots:
+
+1. CER by method.
+2. CER versus shadow severity.
+3. Bako block-size sensitivity.
+4. Sauvola window-size sensitivity.
+5. Sauvola k parameter comparison.
+6. Runtime versus CER.
+7. Representative original, Bako, Sauvola, and adaptive outputs.
+8. Best improvements and worst regressions.
+
+Use actual experiment data.
+
+For qualitative examples, include corresponding OCR transcriptions and character errors.
+
+Do not cherry-pick favorable examples.
+
+Use paired analysis on identical images and page-grouped bootstrap confidence intervals when sufficient independent pages are available.
+
+## Phase 7 — Testing and documentation
+
+Add tests for:
+
+- Bako or documented fallback implementation.
+- Sauvola thresholding.
+- Background tile statistics.
+- Shadow severity estimation.
+- Gating decisions.
+- Parameter bounds.
+- Failure fallback.
+- Deterministic output.
+- OCR pipeline compatibility.
+
+Run the existing and new tests.
+
+Save:
+
+- Method implementations.
+- Experiment configurations.
+- Dataset generation scripts and manifests.
+- Actual experiment result tables.
+- Plots.
+- Example images.
+- A reproducibility guide.
+- Detailed experimental notes.
+
+## Phase 8 — Explain everything to me in Traditional Chinese
+
+I am learning digital image processing and want to fully understand the methods.
+
+Explain:
+
+1. What files you modified or created.
+2. How the Bako algorithm works, step by step.
+3. How Sauvola works mathematically and in code.
+4. How RGB background estimation works.
+5. How the shadow map is constructed.
+6. How the shadow severity metric is calculated.
+7. How gating works.
+8. How adaptive block size and window size are chosen.
+9. How the experiment datasets are generated or loaded.
+10. What commands were executed.
+11. What every experiment result means.
+12. Why some images improved.
+13. Why some images became worse.
+14. How to interpret CER, WER, and runtime.
+15. What can and cannot be concluded from the available data.
+16. How to reproduce the experiments.
+17. What should be included in my project presentation and final report.
+
+Distinguish verified findings from hypotheses.
+
+Do not simply state that an experiment succeeded; show measured evidence.
+
+## Phase 9 — Update the team worklog
+
+Follow the existing handoff format in `ECE253_Team_Worklog.md`.
+
+Update task S1 only.
+
+Include:
+
+- Status.
+- Files and configurations changed.
+- Exact reproduction commands.
+- Dataset split and random seeds.
+- Actual CER/WER results.
+- Important failures and limitations.
+- Next steps and blockers.
+
+Do not change L1 or B1 ownership or status.
+
+## Execution priorities
+
+First complete the repository inspection and verify the shared OCR framework.
+
+Then implement and run fixed Bako and Sauvola experiments on available pilot or synthetic data.
+
+After fixed baselines are validated, implement adaptive shadow detection and parameter selection.
+
+Execute all feasible experiments rather than only generating code.
+
+Do not use held-out data for tuning.
+
+**Your final response must include a detailed Traditional Chinese explanation of the implementation, results, limitations, and next actions.**

@@ -1,0 +1,134 @@
+s1_p01_normal                untreated          CER=0.0000 WER=0.0000  method 7 ms
+s1_p01_normal                bako_port_b21      CER=0.0000 WER=0.0000  method 1457 ms
+s1_p01_normal                bako_port_b41      CER=0.0000 WER=0.0000  method 652 ms
+s1_p01_normal                bako_port_b61      CER=0.0000 WER=0.0000  method 877 ms
+s1_p01_normal                sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 18 ms
+s1_p01_normal                sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 21 ms
+s1_p01_normal                sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 17 ms
+s1_p01_normal                sauvola_w51_k0.34  CER=0.0017 WER=0.0196  method 20 ms
+s1_p01_normal                sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 36 ms
+s1_p01_normal                sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 35 ms
+s1_p01_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 5 ms
+s1_p01_mild_shadow           bako_port_b21      CER=0.0000 WER=0.0000  method 1403 ms
+s1_p01_mild_shadow           bako_port_b41      CER=0.0000 WER=0.0000  method 670 ms
+s1_p01_mild_shadow           bako_port_b61      CER=0.0000 WER=0.0000  method 826 ms
+s1_p01_mild_shadow           sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 19 ms
+s1_p01_mild_shadow           sauvola_w31_k0.34  CER=0.0017 WER=0.0196  method 21 ms
+s1_p01_mild_shadow           sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 18 ms
+s1_p01_mild_shadow           sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 18 ms
+s1_p01_mild_shadow           sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 19 ms
+s1_p01_mild_shadow           sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 19 ms
+s1_p01_strong_shadow         untreated          CER=0.8408 WER=0.8431  method 5 ms
+s1_p01_strong_shadow         bako_port_b21      CER=0.0000 WER=0.0000  method 1338 ms
+s1_p01_strong_shadow         bako_port_b41      CER=0.0000 WER=0.0000  method 644 ms
+s1_p01_strong_shadow         bako_port_b61      CER=0.0000 WER=0.0000  method 861 ms
+s1_p01_strong_shadow         sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 17 ms
+s1_p01_strong_shadow         sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 18 ms
+s1_p01_strong_shadow         sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 16 ms
+s1_p01_strong_shadow         sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 18 ms
+s1_p01_strong_shadow         sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 18 ms
+s1_p01_strong_shadow         sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 19 ms
+s1_p01_shadow_defocus        untreated          CER=0.8322 WER=0.8137  method 7 ms
+s1_p01_shadow_defocus        bako_port_b21      CER=0.0000 WER=0.0000  method 1328 ms
+s1_p01_shadow_defocus        bako_port_b41      CER=0.0000 WER=0.0000  method 661 ms
+s1_p01_shadow_defocus        bako_port_b61      CER=0.0000 WER=0.0000  method 865 ms
+s1_p01_shadow_defocus        sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 22 ms
+s1_p01_shadow_defocus        sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 35 ms
+s1_p01_shadow_defocus        sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 46 ms
+s1_p01_shadow_defocus        sauvola_w51_k0.34  CER=0.0017 WER=0.0098  method 22 ms
+s1_p01_shadow_defocus        sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 22 ms
+s1_p01_shadow_defocus        sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 23 ms
+s1_p02_normal                untreated          CER=0.0000 WER=0.0000  method 8 ms
+s1_p02_normal                bako_port_b21      CER=0.0000 WER=0.0000  method 2191 ms
+s1_p02_normal                bako_port_b41      CER=0.0000 WER=0.0000  method 783 ms
+s1_p02_normal                bako_port_b61      CER=0.0000 WER=0.0000  method 881 ms
+s1_p02_normal                sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 31 ms
+s1_p02_normal                sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 33 ms
+s1_p02_normal                sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 32 ms
+s1_p02_normal                sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 42 ms
+s1_p02_normal                sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 31 ms
+s1_p02_normal                sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 39 ms
+s1_p02_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 6 ms
+s1_p02_mild_shadow           bako_port_b21      CER=0.0000 WER=0.0000  method 2167 ms
+s1_p02_mild_shadow           bako_port_b41      CER=0.0000 WER=0.0000  method 755 ms
+s1_p02_mild_shadow           bako_port_b61      CER=0.0000 WER=0.0000  method 888 ms
+s1_p02_mild_shadow           sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 41 ms
+s1_p02_mild_shadow           sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 54 ms
+s1_p02_mild_shadow           sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 30 ms
+s1_p02_mild_shadow           sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 43 ms
+s1_p02_mild_shadow           sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 42 ms
+s1_p02_mild_shadow           sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 51 ms
+s1_p02_strong_shadow         untreated          CER=0.6382 WER=0.6701  method 8 ms
+s1_p02_strong_shadow         bako_port_b21      CER=0.0000 WER=0.0000  method 2068 ms
+s1_p02_strong_shadow         bako_port_b41      CER=0.0000 WER=0.0000  method 735 ms
+s1_p02_strong_shadow         bako_port_b61      CER=0.0000 WER=0.0000  method 1026 ms
+s1_p02_strong_shadow         sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 49 ms
+s1_p02_strong_shadow         sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 39 ms
+s1_p02_strong_shadow         sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 40 ms
+s1_p02_strong_shadow         sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 41 ms
+s1_p02_strong_shadow         sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 33 ms
+s1_p02_strong_shadow         sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 38 ms
+s1_p02_shadow_defocus        untreated          CER=0.6332 WER=0.6392  method 7 ms
+s1_p02_shadow_defocus        bako_port_b21      CER=0.0000 WER=0.0000  method 2094 ms
+s1_p02_shadow_defocus        bako_port_b41      CER=0.0000 WER=0.0000  method 704 ms
+s1_p02_shadow_defocus        bako_port_b61      CER=0.0000 WER=0.0000  method 878 ms
+s1_p02_shadow_defocus        sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 30 ms
+s1_p02_shadow_defocus        sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 35 ms
+s1_p02_shadow_defocus        sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 40 ms
+s1_p02_shadow_defocus        sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 44 ms
+s1_p02_shadow_defocus        sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 31 ms
+s1_p02_shadow_defocus        sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 33 ms
+s1_p03_normal                untreated          CER=0.0000 WER=0.0000  method 12 ms
+s1_p03_normal                bako_port_b21      CER=0.0000 WER=0.0000  method 3072 ms
+s1_p03_normal                bako_port_b41      CER=0.0000 WER=0.0000  method 1153 ms
+s1_p03_normal                bako_port_b61      CER=0.0000 WER=0.0000  method 778 ms
+s1_p03_normal                sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 64 ms
+s1_p03_normal                sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 46 ms
+s1_p03_normal                sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 48 ms
+s1_p03_normal                sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 52 ms
+s1_p03_normal                sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 52 ms
+s1_p03_normal                sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 52 ms
+s1_p03_mild_shadow           untreated          CER=0.0000 WER=0.0000  method 10 ms
+s1_p03_mild_shadow           bako_port_b21      CER=0.0000 WER=0.0000  method 2928 ms
+s1_p03_mild_shadow           bako_port_b41      CER=0.0000 WER=0.0000  method 1089 ms
+s1_p03_mild_shadow           bako_port_b61      CER=0.0000 WER=0.0000  method 820 ms
+s1_p03_mild_shadow           sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 59 ms
+s1_p03_mild_shadow           sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 85 ms
+s1_p03_mild_shadow           sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 75 ms
+s1_p03_mild_shadow           sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 46 ms
+s1_p03_mild_shadow           sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 49 ms
+s1_p03_mild_shadow           sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 47 ms
+s1_p03_strong_shadow         untreated          CER=0.8053 WER=0.8021  method 10 ms
+s1_p03_strong_shadow         bako_port_b21      CER=0.0000 WER=0.0000  method 2949 ms
+s1_p03_strong_shadow         bako_port_b41      CER=0.0000 WER=0.0000  method 1111 ms
+s1_p03_strong_shadow         bako_port_b61      CER=0.0000 WER=0.0000  method 772 ms
+s1_p03_strong_shadow         sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 57 ms
+s1_p03_strong_shadow         sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 46 ms
+s1_p03_strong_shadow         sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 50 ms
+s1_p03_strong_shadow         sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 58 ms
+s1_p03_strong_shadow         sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 52 ms
+s1_p03_strong_shadow         sauvola_w91_k0.34  CER=0.0000 WER=0.0000  method 57 ms
+s1_p03_shadow_defocus        untreated          CER=0.7887 WER=0.7812  method 10 ms
+s1_p03_shadow_defocus        bako_port_b21      CER=0.0000 WER=0.0000  method 2818 ms
+s1_p03_shadow_defocus        bako_port_b41      CER=0.0000 WER=0.0000  method 1061 ms
+s1_p03_shadow_defocus        bako_port_b61      CER=0.0000 WER=0.0000  method 794 ms
+s1_p03_shadow_defocus        sauvola_w31_k0.2   CER=0.0000 WER=0.0000  method 55 ms
+s1_p03_shadow_defocus        sauvola_w31_k0.34  CER=0.0000 WER=0.0000  method 54 ms
+s1_p03_shadow_defocus        sauvola_w51_k0.2   CER=0.0000 WER=0.0000  method 68 ms
+s1_p03_shadow_defocus        sauvola_w51_k0.34  CER=0.0000 WER=0.0000  method 48 ms
+s1_p03_shadow_defocus        sauvola_w91_k0.2   CER=0.0000 WER=0.0000  method 50 ms
+s1_p03_shadow_defocus        sauvola_w91_k0.34  CER=0.0017 WER=0.0104  method 49 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  untreated           12     0.3779     0.3797      0       0        8.0    319.6
+synthetic  bako_port_b21       12     0.0000     0.0000      0       6     2151.2    446.9
+synthetic  bako_port_b41       12     0.0000     0.0000      0       6      834.9    441.4
+synthetic  bako_port_b61       12     0.0000     0.0000      0       6      855.4    454.3
+synthetic  sauvola_w31_k0.2    12     0.0000     0.0000      0       6       38.4    388.0
+synthetic  sauvola_w31_k0.34   12     0.0001     0.0017      1       6       40.5    395.1
+synthetic  sauvola_w51_k0.2    12     0.0000     0.0000      0       6       39.9    387.0
+synthetic  sauvola_w51_k0.34   12     0.0003     0.0025      1       6       37.5    385.0
+synthetic  sauvola_w91_k0.2    12     0.0000     0.0000      0       6       36.1    388.4
+synthetic  sauvola_w91_k0.34   12     0.0001     0.0008      0       6       38.5    385.7
+
+wrote results/S1_synthetic_2026-11-15/dev_fixed/results.csv, summary.csv, run_info.json

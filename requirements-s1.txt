@@ -1,0 +1,4 @@
+-r requirements.txt
+# Optional S1 methods / plotting, isolated from B1's numpy/Pillow requirements.
+opencv-python-headless==4.12.0.88
+matplotlib==3.10.8

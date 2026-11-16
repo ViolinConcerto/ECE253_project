@@ -1,0 +1,6 @@
+# Exact Python packages used by the S1 run (Python 3.10.12).
+# Tesseract 5.5.4 / eng model / font are separately recorded in run_info & generation.json.
+numpy==2.2.6
+Pillow==12.1.1
+opencv-python-headless==4.12.0.88
+matplotlib==3.10.8
