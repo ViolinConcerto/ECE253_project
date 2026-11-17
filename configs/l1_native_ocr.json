@@ -1,0 +1,17 @@
+{
+  "_comment": "Shared OCR setting for E1 (pilot). PSM 6 assumes one uniform block of text and is a PILOT choice for single-region crops; re-confirm before the 11/18-11/20 freeze. OEM 1 = LSTM only. DPI is fixed so Tesseract never estimates resolution per image (estimates could differ between methods). OMP_THREAD_LIMIT=1 keeps OCR timing comparable (it was also faster: 0.8 s vs 1.5 s wall on the 2140x890 test page). KMP_WARNINGS=0 only silences the LLVM OpenMP notice 'Cannot form a team with 4 threads' that conda-forge Tesseract prints under the limit; OCR text is identical.",
+  "tesseract_cmd": "tesseract",
+  "require_major_version": 5,
+  "lang": "eng",
+  "oem": 1,
+  "psm": 6,
+  "dpi": 300,
+  "config_vars": {
+    "thresholding_method": "2",
+    "thresholding_kfactor": "0.34"
+  },
+  "env": {
+    "OMP_THREAD_LIMIT": "1",
+    "KMP_WARNINGS": "0"
+  }
+}

@@ -118,3 +118,8 @@ METHODS: Dict[str, Callable[..., np.ndarray]] = {
     "wiener_edge": wiener_edge,
     "unsharp_edge": unsharp_edge,
 }
+
+# L1 imports OpenCV only when called, preserving existing E1/B1 dependencies.
+from .lowlight import gamma, clahe, adaptive_gamma, adaptive_clahe, l1_system
+METHODS.update(gamma=gamma, clahe=clahe, adaptive_gamma=adaptive_gamma,
+               adaptive_clahe=adaptive_clahe, l1_system=l1_system)

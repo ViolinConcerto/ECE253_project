@@ -1,0 +1,67 @@
+test_missing_buckets (test_edgepsf.TestMatch.test_missing_buckets) ... ok
+test_nearest_entry (test_edgepsf.TestMatch.test_nearest_entry) ... ok
+test_defocus_widens_all_buckets (test_edgepsf.TestMeasure.test_defocus_widens_all_buckets) ... ok
+test_motion_widens_its_own_direction (test_edgepsf.TestMeasure.test_motion_widens_its_own_direction) ... ok
+test_none_estimate_passes_image_through_and_is_logged (test_edgepsf.TestWienerEdgeGating.test_none_estimate_passes_image_through_and_is_logged) ... /home/laurentlo/ECE253_project/tests/test_edgepsf.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgezt44ss/out/results.csv' mode='r' encoding='UTF-8'>
+  row = next(csv.DictReader((tmp / "out" / "results.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_identity_and_formula (test_lowlight.TestGammaMath.test_identity_and_formula) ... ok
+test_monotone_endpoints_and_rejection (test_lowlight.TestGammaMath.test_monotone_endpoints_and_rejection) ... ok
+test_noise_monotonicity_bounds (test_lowlight.TestGammaMath.test_noise_monotonicity_bounds) ... ok
+test_target_mapping_and_bounds (test_lowlight.TestGammaMath.test_target_mapping_and_bounds) ... ok
+test_background_excludes_text (test_lowlight.TestLowlightMethods.test_background_excludes_text) ... ok
+test_clahe_matches_opencv (test_lowlight.TestLowlightMethods.test_clahe_matches_opencv) ... ok
+test_fallback_for_small_and_blank (test_lowlight.TestLowlightMethods.test_fallback_for_small_and_blank) ... ok
+test_matched_gate_same_decision (test_lowlight.TestLowlightMethods.test_matched_gate_same_decision) ... ok
+test_unsupported_background_falls_back_for_fixed (test_lowlight.TestLowlightMethods.test_unsupported_background_falls_back_for_fixed) ... ok
+test_clean_constraint_and_identity (test_lowlight.TestSelectionIsolation.test_clean_constraint_and_identity) ... ok
+test_dataset_tampering_is_detected (test_lowlight.TestSelectionIsolation.test_dataset_tampering_is_detected) ... ok
+test_reject_holdout_and_unpaired (test_lowlight.TestSelectionIsolation.test_reject_holdout_and_unpaired) ... ok
+test_classic (test_metrics.TestEditDistance.test_classic) ... ok
+test_nfkc (test_metrics.TestNormalization.test_nfkc) ... ok
+test_whitespace_collapsed_case_and_punctuation_kept (test_metrics.TestNormalization.test_whitespace_collapsed_case_and_punctuation_kept) ... ok
+test_case_is_an_error (test_metrics.TestScore.test_case_is_an_error) ... ok
+test_empty_hypothesis (test_metrics.TestScore.test_empty_hypothesis) ... ok
+test_empty_reference_rejected (test_metrics.TestScore.test_empty_reference_rejected) ... ok
+test_hand_example (test_metrics.TestScore.test_hand_example) ... ok
+test_insertions_can_exceed_one (test_metrics.TestScore.test_insertions_can_exceed_one) ... ok
+test_flat_noise (test_noise.TestEstimate.test_flat_noise) ... ok
+test_text_like_page (test_noise.TestEstimate.test_text_like_page) ... ok
+test_too_small_or_no_background (test_noise.TestEstimate.test_too_small_or_no_background) ... ok
+test_amount_interpolation (test_noise.TestMaps.test_amount_interpolation) ... ok
+test_auto_falls_back_to_untreated (test_noise.TestMaps.test_auto_falls_back_to_untreated) ... ok
+test_k_knee_rule (test_noise.TestMaps.test_k_knee_rule) ... ok
+test_psf_family_and_v2_rule (test_noise.TestMaps.test_psf_family_and_v2_rule) ... ok
+test_constant_image_unchanged (test_prep_deblur.TestBaselines.test_constant_image_unchanged) ... ok
+test_known_psf_wiener_reduces_error (test_prep_deblur.TestBaselines.test_known_psf_wiener_reduces_error) ... ok
+test_luma_matches_pillow_L (test_prep_deblur.TestPrep.test_luma_matches_pillow_L) ... ok
+test_parse_crop (test_prep_deblur.TestPrep.test_parse_crop) ... ok
+test_convolve_delta_is_identity (test_prep_deblur.TestPsf.test_convolve_delta_is_identity) ... ok
+test_disk_symmetric_and_motion_direction (test_prep_deblur.TestPsf.test_disk_symmetric_and_motion_direction) ... ok
+test_normalized_odd_centered (test_prep_deblur.TestPsf.test_normalized_odd_centered) ... ok
+test_untreated_prepared_image_is_shared_luma_crop (test_run_pipeline.TestRunNoOcr.test_untreated_prepared_image_is_shared_luma_crop) ... ok
+test_synthetic_clear_page (test_run_pipeline.TestRunOcrSmoke.test_synthetic_clear_page) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 2.462s
+
+OK
+img                          wiener_edge        ocr_not_run  method 12 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+real       wiener_edge          0  (skipped=0, error=0, ocr_not_run=1, method_ms=12.1)
+
+wrote /tmp/tmpgezt44ss/out/results.csv, summary.csv, run_info.json
+img                          untreated          ocr_not_run  method 0 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+real       untreated            0  (skipped=0, error=0, ocr_not_run=1, method_ms=0.1)
+
+wrote /tmp/tmpcn38jpox/out/results.csv, summary.csv, run_info.json
+clear                        untreated          CER=0.0000 WER=0.0000  method 18 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  untreated            1     0.0000     0.0000      0       0       18.4    627.0
+
+wrote /tmp/tmpb_51c4vo/out/results.csv, summary.csv, run_info.json

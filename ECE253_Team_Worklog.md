@@ -3,8 +3,8 @@
 **项目** · Adaptive Document Image Preprocessing for Robust OCR under Low Light, Local Shadows, and Blur  
 **成员** · Wen-Chieh Lo · Jing-Hua Chang · Chaojie Ren  
 **基准文档** · Fall 2026 Revised Project Proposal，§4–6  
-**最近更新** · 2026-11-15（Pacific Time）  
-**当前阶段** · Pilot 与数据准备。E1 共用评测入口已在合成页上跑通 OCR，B1 固定基线已有第一轮合成 CER/WER。真实试拍待采集。其余成员的进度待首次登记。  
+**最近更新** · 2026-11-16（Pacific Time）
+**当前阶段** · Pilot 与数据准备。E1、B1 已有合成验证；L1 已完成固定／自适应 Gamma、CLAHE、独立页级留出评估与 progress update 简报。真实试拍待采集。S1 成果另见 feature/shadow-removal 分支，尚未合并到本分支。
 **团队共享位置** · 待填团队可共同编辑的位置。若使用 Git，建议将本文件放在仓库根目录，作为三人共用的交接入口。
 
 ## 1. 今天从哪里开始
@@ -84,7 +84,7 @@
 | D1 | Pilot、采集规范、页级拆分与核对 | 全组，建议 Wen-Chieh 汇总 | 待回填 | 选 pilot 页，做首张图与 transcript 的配对 |
 | D2 | SmartDoc-QA 访问与预定义子集 | 建议 Jing-Hua | 待回填 | 检查下载、元数据、图像和 transcript 对应 |
 | E1 | 共用 OCR 与 CER/WER | 建议 Chaojie | 进行中 | 入口可用（README §2）。conda 环境 `ece253-ocr`（Tesseract 5.5.4）中 17 项测试全部通过。合成清晰页 Untreated 的 CER 0.0011、WER 0.0072，见 `results/E1_smoke_synth_2026-11-14/`。待真实清晰试拍回填后再标「已验证」。见 2026-11-14 日志 |
-| L1 | Gamma、CLAHE 固定与自适应实验 | Wen-Chieh | 待回填 | 实现固定网格，接共用 OCR |
+| L1 | Gamma、CLAHE 固定与自适应实验 | Wen-Chieh | 进行中 | 合成阶段已验证：10 页／60 张，4 开发页、6 留出页；996 次 OCR。留出 pooled CER：Untreated 25.13%，固定／自适应 Gamma 均 8.41%，固定 CLAHE 25.42%，噪声感知 CLAHE 24.14%，原生 Sauvola 2.35%。Matched Fixed/Gated/Adaptive 精度相同，30/36 张 Gamma 达到 0.25 下限。41 项测试通过；完整结果与简报见 results/L1_synthetic_2026-11-16/NOTES.md。待真实照片与全组整合 |
 | S1 | Bako、Sauvola 固定与自适应实验 | Jing-Hua | 待回填 | 检查 Bako，跑 Sauvola |
 | B1 | Unsharp、Wiener、PSF 实验 | Chaojie | 进行中 | 第一轮合成 CER/WER 见 `results/B1_fixed_synth_2026-11-14/`。两种固定基线都能修好失焦，但都让运动模糊变差；固定 Wiener 让清晰页 CER 增加 0.68 个百分点，超过 0.5 的约束；已知 PSF 的 Wiener 几乎全部恢复。每张图耗时（3 次取最小，M1，接电源，低电量模式关）：unsharp 0.14 s、Wiener 0.23 s、OCR 约 0.42–0.46 s。边缘估计 PSF（`wiener_edge`）已实现：6 张试点图 CER 与已知 PSF 相同（pooled 0.0011，清晰页不变）；58 例偏离网格的校验中，σ=2 时有 5/29 例比 Untreated 差，长运动模糊的长度估计会饱和。见 `results/B1_edge_psf_synth_2026-11-14/`。按噪声调节 K 已实现（共用模块 `ocr253/noise.py`）：在 15 张高噪声图上，对失焦和 45° 运动有帮助，对水平运动有害，整体好坏参半；门控 unsharp（`unsharp_edge`）优于固定 unsharp。见 `results/B1_noise_adaptive_synth_2026-11-14/`。11-15：按模糊类型分别校准 K（v2）。在新评估页 syn_p002 上，用真实 PSF 时 v2 最好（CER 0.0046，v1 是 0.0126）；用估计 PSF 时 v2 不如 v1（0.094 对 0.070），原因是 PSF 估计误差。见 `results/B1_noise_k_v2_synth_2026-11-15/`。下一步：把 PSF 估计放进 K 的校准流程、解决水平运动长度饱和、用真实开发页重新校准 |
 | P1 | 组合管线与冻结 | 全组 | 待回填 | 等 D1、E1 和各方法的开发对照 |
@@ -116,6 +116,15 @@
 | 2026-11-14 | 建议，待确认 | 自适应参数（K、强度、阈值、clip limit 等）应**直接用 OCR CER 校准**，并且只在校准页或开发页上进行，不用 MAE、PSNR、二值化错误率等图像指标代替。B1 实测：这些代理指标选出的参数与按 CER 选的相差一个数量级以上，二值化错误率选的参数甚至让 CER 高达 80%。某张评估页一旦影响过设计判断，之后的评估要换新页面或新种子。 | `ocr253/noise.py`、`results/B1_noise_adaptive_synth_2026-11-14/NOTES.md` |
 
 ### 交接日志（最新在上）
+
+#### 2026-11-16 · Wen-Chieh Lo · L1（低光合成实验与 progress update）
+
+- **状态与变更** · L1 合成阶段已验证，完整项目状态仍为进行中。用户确认暂时没有真实照片，本轮限定合成实验和简报。分支 `feature/low-light`，基于 main `c354f9d`。新增 Gamma／CLAHE、亮度自适应 Gamma、噪声感知 CLAHE、相同算子的 Fixed/Gated/Adaptive。仅注册 L1 方法，不改 E1/B1 算法和原有数据。现有 OCR smoke test 改用临时合成 fixture，修复 clone 不含 PNG 时的失败，不重写 pilot_v1。
+- **文件** · `ocr253/lowlight*.py`、`configs/l1_*.json`、`data/synthetic/l1_v1/`、`environment-l1.yml`、`tests/test_lowlight.py`、`scripts/run_l1.sh`、`docs/l1/`。结果、原始 OCR、分析与 PPTX/PDF/中文讲稿在 `results/L1_synthetic_2026-11-16/`，入口 `NOTES.md`。
+- **实验与复跑** · 10 个自撰英文页，两种 DejaVu 字型，100–107 词／页。4 页开发／6 页留出，每页 6 条件，共 60 张；按原始页拆分。gain＋Poisson 光子噪声＋Gaussian 读出噪声，含低光＋阴影压力条件。seed 253160；Tesseract 5.5.4，英语模型 hash 与 B1 相同；OCR 参数沿用 pilot，原生 Sauvola 另跑。只用开发页选参并记录冻结 hash 后跑留出。`bash scripts/run_l1.sh data/synthetic/l1_repro results/L1_repro` 完整重跑。
+- **结果与证据** · 996 次 OCR 全部 status=ok；独立重算 540 份最终 OCR 字符／词编辑数一致。留出 pooled CER：Untreated 25.13%，固定 Gamma 8.41%，自适应 Gamma 8.41%，固定 CLAHE 25.42%，噪声感知 CLAHE 24.14%，Native Sauvola 2.35%。共同 Fixed/Gated/Adaptive 均 8.41%；正常留出图均无 CER 增幅。按原始页 bootstrap 10,000 次，Matched Adaptive−Fixed = 0，CI [0,0]，仅六个合成页，属探索结果。41 项测试通过，数据／冻结 hash 通过核对。
+- **发现与失败** · (1) 自适应 Gamma 在 30/36 张留出图触及 .25 下限，强度退化成固定 .25，未支持额外自适应精度收益。(2) 固定 CLAHE 最差例 `l1_p10_very_dim` 字符编辑数 11→315，不能只凭视觉亮度选方法。(3) 噪声感知 CLAHE 的 CER 比固定 CLAHE 低，但 WER 高于 Untreated，不能声称全面改善。(4) 原生 Sauvola 更低的错误率提示 OCR 内部二值化是值得保留的强控制，但未据此改主实验 OCR。(5) CPU 前处理约 Gamma 9 ms、CLAHE 5 ms、自适应 Gamma 36 ms、噪声感知 CLAHE 99 ms；预热＋三次取最小再跨图中位数，包含统计与门控、排除 IO/OCR，电源状态未独立确认，只作同机探索。
+- **下一步** · Wen-Chieh：先用简报报告合成正负结果；取得真实开发图与核对 transcript，独立按页拆分，校准背景目标和噪声映射；分析后的留出页不可用于下一轮调参。全组：整合 Bako→灰度→deblur→低光→可选 Sauvola，冻结完整系统后做真实／外部评估。尚未完成 24 页／240 张真实数据目标。
 
 #### 2026-11-15 · Chaojie Ren · B1（K 校准 v2：按模糊类型）
 

@@ -1,0 +1,6 @@
+A botanical garden keeps printed descriptions of plants in a small research greenhouse. The labels recordthe
+species, planting date, and preferred watering schedule. Visitors may photograph the descriptions forlater
+___feading. On cloudy afternoons the available light is low even when the text appears cleartoapersonnearby.
+Photographs can contain dark backgrounds and visible noise around thin characters. The garden staff maintain
+verified text for each description. They use those references to check the accuracy of digital records.Good
+___ Fesults should preserve unfamiliar names as carefully as common words. The study keeps difficult examples

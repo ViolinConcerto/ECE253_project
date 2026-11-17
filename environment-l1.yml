@@ -1,0 +1,11 @@
+name: ece253-l1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.18
+  - numpy=2.4.6
+  - pillow=13.0.0
+  - tesseract=5.5.4
+  - opencv=5.1.0
+  - matplotlib=3.11.2
+  - python-pptx=1.0.2

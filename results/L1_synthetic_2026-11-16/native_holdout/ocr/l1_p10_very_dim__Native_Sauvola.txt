@@ -1,0 +1,10 @@
+A local science club shares printed instructions for observing the night sky. :
+Members read the sheets under weak lamps to protect their vision. The text
+
+explains where to point a small telescope and how to record the observationtime.
+Photographs are useful when several people need the same instructions. Low
+ilumination makes fine lettering and punctuation difficult for automatic recognition.
+The club keeps a clear reference copy for checking digital text. Members compare
+their records after the session and mark uncertain observations for another visit.
+Accurate instructions reduce confusion during a short period of clear weather and
+help new observers learn a consistent method of recording results.

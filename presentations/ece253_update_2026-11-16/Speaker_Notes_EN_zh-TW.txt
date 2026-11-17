@@ -1,0 +1,103 @@
+ECE 253 PROJECT UPDATE — UCSD TEMPLATE
+
+10 slides / planned 8:00 total. Rehearse to stay within 7:45–8:15.
+English script is the spoken track; Chinese text is a preparation aid.
+Presenter assignments are proposed and editable. Team name: Adaptive OCR.
+All quantitative results are synthetic; real collection and combined-system results remain pending.
+
+SLIDE 1: Adaptive Document Image Preprocessing
+Presenter: Wen-Chieh Lo | Target: 20 s | English words: 41
+
+Hello, we are Team Adaptive OCR: Wen-Chieh Lo, Jing-Hua Chang, and Chaojie Ren. Our project studies document preprocessing under low light, local shadows, and blur. Today we will show our methods, synthetic preliminary results, and the remaining steps toward real-camera validation.
+
+中文提示：三人介紹與題目。這是全組 ECE253 的 project update；目前結果都是合成資料。標題使用描述性隊名 Adaptive OCR，可直接編輯。
+
+------------------------------------------------------------------------
+
+SLIDE 2: Objective and evaluation
+Presenter: Wen-Chieh Lo | Target: 45 s | English words: 93
+
+Our objective is to improve recognition of printed English documents without retraining or changing the OCR model. Each member studies two classical methods for one artifact. We divide the evaluation into four groups: one, Untreated; two, Fixed; three, Gated; and four, Adaptive. The primary metric is pooled character error rate: total character edits divided by total reference characters. We also report word error rate, clean-image regressions, and CPU cost. Parameters are selected on development pages and frozen before evaluation. Our clean-image criterion allows at most a half-percentage-point CER increase on normal development images.
+
+中文提示：說明系統目標與 CER/WER。Fixed、Gated、Adaptive 用同算子和規則隔離效果；0.5 個百分點是開發選型約束。全組組合系統目前尚未完成。
+
+------------------------------------------------------------------------
+
+SLIDE 3: Artifact 1: Low light
+Presenter: Wen-Chieh Lo | Target: 40 s | English words: 82
+
+Low light reduces the signal level while photon and read noise obscure fine strokes. We compare gamma correction, a global intensity transform, with CLAHE, which enhances local contrast. The gamma grid ranges from point two five to point eight five. Our adaptive gamma targets normal-development background brightness and is bounded between point two five and one. Noise-aware CLAHE lowers its clip limit as estimated background noise increases. Both methods can amplify undesirable variation, and neither can recover information already lost during capture.
+
+中文提示：你的方法頁：global Gamma、local CLAHE；自適應依背景亮度／噪聲。下方圖片是已記錄的 L1 合成輸入，正常與極低光高噪聲。
+
+------------------------------------------------------------------------
+
+SLIDE 4: Artifact 2: Local shadows
+Presenter: Jing-Hua Chang | Target: 40 s | English words: 82
+
+A shadow changes illumination locally, so one global correction may leave one region too dark or another too bright. We compare a Python and OpenCV port of Bako shadow removal with Sauvola binarization. Bako estimates local and reference paper colors in RGB and normalizes the illumination field. Sauvola uses local means and standard deviations to separate text from background. We adapt Bako scale to resolution and Sauvola windows to text height. Colored paper, hard boundaries, and incorrect shadow gating remain important risks.
+
+中文提示：Jing-Hua 負責。Bako 是發布程式的移植，尚未與原 Windows binary 做數值 parity。不要稱原始二進位已驗證。Sauvola 是外部二值化方法，與 L1 的 Tesseract 原生控制不同。
+
+------------------------------------------------------------------------
+
+SLIDE 5: Artifact 3: Defocus and motion blur
+Presenter: Chaojie Ren | Target: 40 s | English words: 86
+
+Blur spreads character strokes through a point-spread function, or PSF. We compare two independent methods on the same blurred inputs. Unsharp masking boosts high-frequency residuals without estimating a blur model, while Wiener deconvolution attempts a regularized inverse. The adaptive branch measures text-edge widths in four directions and chooses a disk or motion PSF from a lookup table. Estimated noise controls regularization. The main risks are noise amplification, ringing, and incorrect PSF length or direction. Long horizontal motion is especially difficult because the edge-width cue can saturate.
+
+中文提示：Chaojie 負責。先比較 unsharp 與 Wiener，再說文字邊緣 PSF 和噪聲 K。圖片為標示參數的示意，不是新評估結果。
+
+------------------------------------------------------------------------
+
+SLIDE 6: Datasets and collection plan
+Presenter: Jing-Hua Chang | Target: 55 s | English words: 100
+
+Our current evidence comes from three separate synthetic experiments, not one shared benchmark. Low light uses ten authored pages, with four development and six held-out pages across six conditions. Shadows use eight pages split into three development and five held-out pages, each with four conditions. The latest blur evaluation uses twenty-one variants of one fresh page, with separate calibration passages. These CER values should not be compared across artifacts. Next, we plan twenty-four real printed pages, ten conditions per page, split into eight development and sixteen held-out pages. We also plan a predefined SmartDoc-QA subset of up to ninety images.
+
+中文提示：強調目前三批不同資料，不能直接跨分支比較錯誤率大小。實拍 24 頁／240 張與 SmartDoc-QA 最多 90 張仍是計畫，沒有完成。B1 一張新評估頁不是 21 個獨立文件。
+
+------------------------------------------------------------------------
+
+SLIDE 7: Preliminary results: Low light
+Presenter: Wen-Chieh Lo | Target: 65 s | English words: 100
+
+On six held-out synthetic pages, untreated CER is 25.13 percent. Fixed gamma reduces this to 8.41 percent. Adaptive gamma reaches the same result, so we do not yet show an additional benefit from adaptation. On thirty of thirty-six inputs, its formula reaches the proposal lower bound of point two five, making it behave like fixed gamma. Fixed CLAHE gives 25.42 percent CER, while noise-aware CLAHE gives 24.14 percent; its word error rate nevertheless increases versus untreated. A separate native Sauvola control reaches 2.35 percent on the same gray inputs. This is a strong reminder that the recognizer binarization strategy matters.
+
+中文提示：你的主要結果。Gamma有效但 adaptive 沒額外收益；30/36 觸及 .25 下限。噪聲感知 CLAHE 的 CER 小幅改善但 WER 反而高，不能說全面提升。原生 Sauvola 是單獨控制，主對照保持 Otsu。
+
+------------------------------------------------------------------------
+
+SLIDE 8: Preliminary results: Local shadows
+Presenter: Jing-Hua Chang | Target: 60 s | English words: 102
+
+For shadows, untreated CER is 27.00 percent on five held-out synthetic pages. Both tuned fixed Bako and fixed Sauvola reach zero CER on this small set. Gated and adaptive Bako reach 14.48 percent, which improves on untreated but loses to fixed correction. The gate skips six of ten strong-shadow or mixed-artifact images. For example, one page has a shadow score of point six one, below the point eight threshold, and is incorrectly left untreated. These results do not support adaptation outperforming tuned fixed processing. The zero-error controls are also optimistic because the synthetic paper and shadow model closely match the correction assumptions.
+
+中文提示：固定 Bako/Sauvola 零錯誤是小型合成集結果，不能推論真實文件都能完美恢復。Gated/Adaptive 的主要問題是 6/10 困難圖被 gate 跳過；不是 GMM 失敗。結果應保留作負結果。
+
+------------------------------------------------------------------------
+
+SLIDE 9: Preliminary results: Blur
+Presenter: Chaojie Ren | Target: 65 s | English words: 103
+
+The latest blur experiment evaluates twenty-one variants of a fresh synthetic page. Using an estimated PSF, CER falls from 20.79 percent untreated to 12.75 percent with fixed regularization. The first noise-adaptive rule reaches 6.97 percent, while the newer per-family rule reaches 9.44 percent. The newer rule was calibrated using true PSFs, and it is less tolerant of errors in the estimated PSF. Horizontal motion length is repeatedly estimated as nineteen pixels rather than the true fifteen. We will calibrate regularization with PSF estimation inside the loop and investigate a length cue that does not saturate. This single evaluation page cannot establish broad generalization.
+
+中文提示：只在相同 21 張圖比較估計 PSF；不把 known-PSF 的 18 張結果混入此主表。v2 9.44% 比 v1 6.97% 差。主要錯誤是水平運動 L15 被估成 L19；下一輪把估計誤差納入 K 校準。
+
+------------------------------------------------------------------------
+
+SLIDE 10: Next steps toward the final project
+Presenter: Chaojie Ren | Target: 50 s | English words: 102
+
+The next priority is real-camera evidence with verified transcripts and page-level splits. Wen-Chieh will recalibrate low-light targets and noise-aware enhancement. Jing-Hua will improve shadow gating and validate the Bako port on more realistic documents. Chaojie will improve motion-length estimation and calibrate Wiener parameters with the estimated PSF in the loop. We will then integrate shadow correction, deblurring, low-light enhancement, and optional terminal Sauvola. After freezing the complete pipeline, we will evaluate real held-out pages, the predefined external subset, stage ablations, clean-image regressions, and CPU runtime. At this update, the branch experiments exist, but a final combined-system improvement has not yet been established.
+
+中文提示：結尾講清楚三人各自下一步與共同整合；Bako→灰度→去模糊→低光→可選Sauvola是待完成的計畫。依 handout，預計總長8分鐘，每位都要發言，實際排練需落在7:45–8:15。
+
+------------------------------------------------------------------------
+
+TOTAL ENGLISH WORDS: 891
+Planned speaking rate: 111.4 words/minute, including pauses and transitions.
+
+HANDOUT CHECK: Title 1; Objective/metrics 1; Artifacts 3; Dataset 1; Preliminary results 3; Next steps 1.
+All three members have assigned speaking roles. Data boundaries, limitations, images, and block diagrams are included.
+Class logistics from Handout 4: update sessions Nov 18–20, 7–10pm; attend entire assigned session; upload deadline midnight Nov 20, 2026.

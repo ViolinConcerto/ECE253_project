@@ -1,0 +1,119 @@
+{
+  "template_sha256": "0dc62ab30a6d91c50a2d4aed60fccadf2c82396dd64b215cf703094e35ed642b",
+  "pptx": "/home/laurentlo/ECE253_project/ECE253_Project_Update_UCSD.pptx",
+  "sources": {
+    "L1": {
+      "path": "/home/laurentlo/ECE253_project/results/L1_synthetic_2026-11-16/holdout/results.csv",
+      "sha256": "ee072134fb2b4d86ae809acaa7b7bbc6f9fd076a21dc64b9ae5927b57fdbd55f"
+    },
+    "L1_native": {
+      "path": "/home/laurentlo/ECE253_project/results/L1_synthetic_2026-11-16/native_holdout/results.csv",
+      "sha256": "7303e24ae8126c5d560b73e302de5e0ed7175ccc161793a8d2737445af0a3ffb"
+    },
+    "S1": {
+      "path": "/home/laurentlo/ECE253_project-shadow-review/results/S1_synthetic_2026-11-15/holdout/results.csv",
+      "sha256": "5a151f4e21035c25a2a25037b4d769550fa5eff420c2da2ebdfa513613d61800"
+    },
+    "B1": {
+      "path": "/home/laurentlo/ECE253_project/results/B1_noise_k_v2_synth_2026-11-15/eval2_set/results.csv",
+      "sha256": "1a2e40de94e8c20f359ea14ef507714cdae171ec890c5960d9646ea82d8c4455"
+    }
+  },
+  "results": {
+    "L1": {
+      "untreated": 0.25134803921568627,
+      "Gamma_fixed": 0.08410947712418301,
+      "Gamma_adaptive": 0.08410947712418301,
+      "CLAHE_fixed": 0.25420751633986927,
+      "CLAHE_noise_adaptive": 0.24138071895424837
+    },
+    "L1_native": 0.023488562091503268,
+    "S1": {
+      "untreated": 0.2699733688415446,
+      "Fixed_Bako_tuned": 0.0,
+      "S2_sauvola_fixed": 0.0,
+      "S5_gated_fixed": 0.14480692410119841,
+      "S6_gated_adaptive": 0.14480692410119841
+    },
+    "B1": {
+      "untreated": 0.20789185239313115,
+      "wiener_edge": 0.12751187431494337,
+      "wiener_edge_auto_v1": 0.06966264766776276,
+      "wiener_edge_auto_v2": 0.09444647424187066
+    }
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "category": "Title",
+      "title": "Adaptive Document Image Preprocessing",
+      "presenter": "Wen-Chieh Lo",
+      "seconds": 20
+    },
+    {
+      "slide": 2,
+      "category": "Objective",
+      "title": "Objective and evaluation",
+      "presenter": "Wen-Chieh Lo",
+      "seconds": 45
+    },
+    {
+      "slide": 3,
+      "category": "Artifact: low light",
+      "title": "Artifact 1: Low light",
+      "presenter": "Wen-Chieh Lo",
+      "seconds": 40
+    },
+    {
+      "slide": 4,
+      "category": "Artifact: shadows",
+      "title": "Artifact 2: Local shadows",
+      "presenter": "Jing-Hua Chang",
+      "seconds": 40
+    },
+    {
+      "slide": 5,
+      "category": "Artifact: blur",
+      "title": "Artifact 3: Defocus and motion blur",
+      "presenter": "Chaojie Ren",
+      "seconds": 40
+    },
+    {
+      "slide": 6,
+      "category": "Dataset",
+      "title": "Datasets and collection plan",
+      "presenter": "Jing-Hua Chang",
+      "seconds": 55
+    },
+    {
+      "slide": 7,
+      "category": "Results: low light",
+      "title": "Preliminary results: Low light",
+      "presenter": "Wen-Chieh Lo",
+      "seconds": 65
+    },
+    {
+      "slide": 8,
+      "category": "Results: shadows",
+      "title": "Preliminary results: Local shadows",
+      "presenter": "Jing-Hua Chang",
+      "seconds": 60
+    },
+    {
+      "slide": 9,
+      "category": "Results: blur",
+      "title": "Preliminary results: Blur",
+      "presenter": "Chaojie Ren",
+      "seconds": 65
+    },
+    {
+      "slide": 10,
+      "category": "Next steps",
+      "title": "Next steps toward the final project",
+      "presenter": "Chaojie Ren",
+      "seconds": 50
+    }
+  ],
+  "total_seconds": 480,
+  "scope": "Three distinct synthetic experiments; no pooled cross-artifact comparison; no real-camera validation"
+}

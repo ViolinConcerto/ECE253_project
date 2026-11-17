@@ -107,3 +107,28 @@ python -m ocr253.run --manifest data/synthetic/noise_v1/manifest.csv --methods-c
 结果与局限见 [results/B1_noise_adaptive_synth_2026-11-14/NOTES.md](results/B1_noise_adaptive_synth_2026-11-14/NOTES.md)。
 
 **K 校准 v2：按模糊类型分别设 K**（失焦、水平、垂直、斜向运动，用 `noise.psf_family` 判断）。命令是 `python -m ocr253.noise calibrate-k --k-form table`，在两张校准页上运行，生成 [configs/noise_map_synth_v2.json](configs/noise_map_synth_v2.json)。新评估页的数据集是 `python -m ocr253.synth --set eval2_v1`（syn_p002），对照配置是 [configs/b1_noise_k_v2.json](configs/b1_noise_k_v2.json)。结果见 [results/B1_noise_k_v2_synth_2026-11-15/NOTES.md](results/B1_noise_k_v2_synth_2026-11-15/NOTES.md)。
+
+## 7. L1：低光 Gamma／CLAHE（Wen-Chieh）
+
+使用 `environment-l1.yml` 建立 `ece253-l1` 環境。此分支新增 OpenCV、
+圖表及簡報依賴；原有 B1／E1 的方法行為不變。
+
+本輪為 10 頁／60 張的**合成診斷實驗**，按原始頁固定拆成 4 頁開發、
+6 頁留出；尚未驗證真實手機照片及 SmartDoc-QA。
+
+- 設計與參數：[docs/l1/PROTOCOL.md](docs/l1/PROTOCOL.md)
+- 實驗結果：[results/L1_synthetic_2026-11-16/NOTES.md](results/L1_synthetic_2026-11-16/NOTES.md)
+- 重現與安裝：[docs/l1/REPRODUCE.md](docs/l1/REPRODUCE.md)
+- 方法說明：[docs/l1/TUTORIAL_zh-TW.md](docs/l1/TUTORIAL_zh-TW.md)
+- Progress update：[PowerPoint](results/L1_synthetic_2026-11-16/presentation/L1_progress_update.pptx)、[PDF](results/L1_synthetic_2026-11-16/presentation/L1_progress_update.pdf)、[中文講稿](results/L1_synthetic_2026-11-16/presentation/SPEAKER_NOTES_zh-TW.md)
+
+完整重跑請選新的空白資料／結果目錄，避免改寫既有圖像或凍結紀錄：
+
+```bash
+conda activate ece253-l1
+bash scripts/run_l1.sh data/synthetic/l1_repro results/L1_repro
+```
+
+共同 runner 的方法名：`gamma`、`clahe`、`adaptive_gamma`、
+`adaptive_clahe`、`l1_system`。配置在 `configs/l1_*.json`。
+CLI 及輸出格式與 E1 相同；自適應參數、門控與 fallback 在 `method_info`。

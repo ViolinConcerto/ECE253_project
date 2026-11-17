@@ -1,0 +1,5 @@
+cuca includes a location code, a time, and the instrument setting. The
+___ printed instructions explain how long to wait before reading the display. Students work in
+___ airs so one person can hold the probe while the other writes the result. At the end of the
+"session they photograph the worksheet for their report. A weak ceiling lamp can make
+__ the smaller labels difficult to read. Accurate copies must preserve decimal points and

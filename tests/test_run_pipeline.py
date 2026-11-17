@@ -47,9 +47,17 @@ class TestRunNoOcr(unittest.TestCase):
 class TestRunOcrSmoke(unittest.TestCase):
     def test_synthetic_clear_page(self):
         with tempfile.TemporaryDirectory() as tmp:
+            # Generate a private fixture: clone excludes PNGs, and regenerating
+            # pilot_v1 in place would overwrite teammates' recorded data metadata.
+            from ocr253.synth import PASSAGE, render_page, capture_rgb
+            lines, coverage, _ = render_page(PASSAGE)
+            image = Path(tmp) / "clear.png"
+            ref = Path(tmp) / "reference.txt"
+            Image.fromarray(capture_rgb(coverage, None, 2, np.random.default_rng(253))).save(image)
+            ref.write_text("\n".join(lines) + "\n", encoding="utf-8")
             out = Path(tmp) / "out"
-            code = run_main(["--image", str(SYN / "syn_p001_clear.png"),
-                             "--ref", str(SYN / "syn_p001.txt"),
+            code = run_main(["--image", str(image),
+                             "--ref", str(ref),
                              "--source", "synthetic", "--out", str(out)])
             self.assertEqual(code, 0)
             with (out / "results.csv").open() as fh:

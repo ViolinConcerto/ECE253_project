@@ -1,0 +1,7 @@
+{
+  "raw_text_scores_verified": 540,
+  "no_final_errors": true,
+  "bootstrap_unit": "original page; all six conditions resampled together",
+  "caveat": "Six synthetic holdout pages: exploratory intervals, not evidence for real camera transfer",
+  "config_sha256": "deccc825a406d2570b7750130c16e195aed9610ebef5e705733e2fee6999ba5e"
+}

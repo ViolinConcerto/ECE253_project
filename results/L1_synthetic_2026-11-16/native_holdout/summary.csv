@@ -1,0 +1,2 @@
+source,method_label,n_ok,n_skipped,n_error,n_ocr_not_run,pooled_cer,pooled_wer,mean_cer,mean_wer,n_cer_worse_than_untreated,n_cer_better_than_untreated,mean_method_wall_ms,mean_ocr_wall_ms
+synthetic,Native_Sauvola,36,0,0,0,0.0235,0.0707,0.0238,0.0709,0,0,4.0,324.0

@@ -1,0 +1,41 @@
+l1_p05_normal                Native_Sauvola     CER=0.0000 WER=0.0000  method 6 ms
+l1_p05_dim                   Native_Sauvola     CER=0.0000 WER=0.0000  method 8 ms
+l1_p05_very_dim              Native_Sauvola     CER=0.0015 WER=0.0096  method 4 ms
+l1_p05_dim_high_noise        Native_Sauvola     CER=0.0015 WER=0.0096  method 4 ms
+l1_p05_very_dim_high_noise   Native_Sauvola     CER=0.1345 WER=0.3654  method 4 ms
+l1_p05_dim_shadow            Native_Sauvola     CER=0.0088 WER=0.0577  method 2 ms
+l1_p06_normal                Native_Sauvola     CER=0.0000 WER=0.0000  method 4 ms
+l1_p06_dim                   Native_Sauvola     CER=0.0000 WER=0.0000  method 4 ms
+l1_p06_very_dim              Native_Sauvola     CER=0.0000 WER=0.0000  method 4 ms
+l1_p06_dim_high_noise        Native_Sauvola     CER=0.0029 WER=0.0094  method 3 ms
+l1_p06_very_dim_high_noise   Native_Sauvola     CER=0.1055 WER=0.2642  method 6 ms
+l1_p06_dim_shadow            Native_Sauvola     CER=0.0058 WER=0.0377  method 3 ms
+l1_p07_normal                Native_Sauvola     CER=0.0000 WER=0.0000  method 6 ms
+l1_p07_dim                   Native_Sauvola     CER=0.0000 WER=0.0000  method 6 ms
+l1_p07_very_dim              Native_Sauvola     CER=0.0000 WER=0.0000  method 4 ms
+l1_p07_dim_high_noise        Native_Sauvola     CER=0.0000 WER=0.0000  method 5 ms
+l1_p07_very_dim_high_noise   Native_Sauvola     CER=0.2917 WER=0.4038  method 8 ms
+l1_p07_dim_shadow            Native_Sauvola     CER=0.0154 WER=0.0962  method 5 ms
+l1_p08_normal                Native_Sauvola     CER=0.0000 WER=0.0000  method 2 ms
+l1_p08_dim                   Native_Sauvola     CER=0.0000 WER=0.0000  method 3 ms
+l1_p08_very_dim              Native_Sauvola     CER=0.0000 WER=0.0000  method 3 ms
+l1_p08_dim_high_noise        Native_Sauvola     CER=0.0000 WER=0.0000  method 2 ms
+l1_p08_very_dim_high_noise   Native_Sauvola     CER=0.0666 WER=0.3143  method 2 ms
+l1_p08_dim_shadow            Native_Sauvola     CER=0.0127 WER=0.0857  method 2 ms
+l1_p09_normal                Native_Sauvola     CER=0.0000 WER=0.0000  method 2 ms
+l1_p09_dim                   Native_Sauvola     CER=0.0000 WER=0.0000  method 2 ms
+l1_p09_very_dim              Native_Sauvola     CER=0.0031 WER=0.0097  method 4 ms
+l1_p09_dim_high_noise        Native_Sauvola     CER=0.0000 WER=0.0000  method 2 ms
+l1_p09_very_dim_high_noise   Native_Sauvola     CER=0.1217 WER=0.4951  method 3 ms
+l1_p09_dim_shadow            Native_Sauvola     CER=0.0078 WER=0.0388  method 2 ms
+l1_p10_normal                Native_Sauvola     CER=0.0000 WER=0.0000  method 11 ms
+l1_p10_dim                   Native_Sauvola     CER=0.0000 WER=0.0000  method 3 ms
+l1_p10_very_dim              Native_Sauvola     CER=0.0056 WER=0.0374  method 2 ms
+l1_p10_dim_high_noise        Native_Sauvola     CER=0.0000 WER=0.0000  method 7 ms
+l1_p10_very_dim_high_noise   Native_Sauvola     CER=0.0578 WER=0.2430  method 3 ms
+l1_p10_dim_shadow            Native_Sauvola     CER=0.0155 WER=0.0748  method 5 ms
+
+source     method               n  pooledCER  pooledWER  worse  better  method_ms   ocr_ms
+synthetic  Native_Sauvola      36     0.0235     0.0707      0       0        4.0    324.0
+
+wrote results/L1_synthetic_2026-11-16/native_holdout/results.csv, summary.csv, run_info.json
