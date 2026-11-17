@@ -110,8 +110,9 @@ python -m ocr253.run --manifest data/synthetic/noise_v1/manifest.csv --methods-c
 
 ## 7. L1：低光 Gamma／CLAHE（Wen-Chieh）
 
-使用 `environment-l1.yml` 建立 `ece253-l1` 環境。此分支新增 OpenCV、
-圖表及簡報依賴；原有 B1／E1 的方法行為不變。
+所有實驗統一使用 `environment.yml` 建立 `ece253-ocr` 環境，包含 OCR、
+OpenCV、圖表、簡報及 PDF 驗證依賴。若已有此環境，可執行
+`conda env update -f environment.yml` 更新套件。
 
 本輪為 10 頁／60 張的**合成診斷實驗**，按原始頁固定拆成 4 頁開發、
 6 頁留出；尚未驗證真實手機照片及 SmartDoc-QA。
@@ -125,7 +126,7 @@ python -m ocr253.run --manifest data/synthetic/noise_v1/manifest.csv --methods-c
 完整重跑請選新的空白資料／結果目錄，避免改寫既有圖像或凍結紀錄：
 
 ```bash
-conda activate ece253-l1
+conda activate ece253-ocr
 bash scripts/run_l1.sh data/synthetic/l1_repro results/L1_repro
 ```
 

@@ -6,11 +6,14 @@ SmartDoc-QA，尚未整合 Bako 與 deblur。研究設計見 [PROTOCOL.md](PROTO
 ## 安裝與完整重跑
 
 ```bash
-conda env create -f environment-l1.yml
-conda activate ece253-l1
+conda env create -f environment.yml
+conda activate ece253-ocr
 python -m unittest discover -s tests -v
 bash scripts/run_l1.sh data/synthetic/l1_repro results/L1_repro
 ```
+
+所有實驗與簡報共用此環境；已有 `ece253-ocr` 時，改用
+`conda env update -f environment.yml` 更新套件。
 
 兩個輸出目錄請選**尚不存在或空白**的路徑。完整腳本會依序生成資料、
 校準正常亮度、開發集網格、凍結、開發／留出最終實驗、原生 Sauvola、

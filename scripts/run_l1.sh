@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Activate environment-l1.yml first. New output directories are required.
+# Create environment.yml and activate ece253-ocr first. New output directories are required.
 set -euo pipefail
 DATA=${1:-data/synthetic/l1_repro}
 ROOT=${2:-results/L1_repro}
