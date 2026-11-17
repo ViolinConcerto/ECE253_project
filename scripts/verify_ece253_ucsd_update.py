@@ -5,13 +5,17 @@ from collections import Counter
 from pypdf import PdfReader
 from pptx import Presentation
 root=Path(__file__).resolve().parents[1];out=root/'presentations/ece253_update_2026-11-16'
-ppt=root/'ECE253_Project_Update_UCSD.pptx';pdf=out/'ECE253_Project_Update_UCSD.pdf'
+ppt=root/'ECE253_Project_Update.pptx';pdf=out/'ECE253_Project_Update_UCSD.pdf'
 prs=Presentation(ppt);r=PdfReader(pdf);ev=json.loads((out/'evidence.json').read_text())
 assert len(prs.slides)==len(r.pages)==10
 assert ev['total_seconds']==480
 assert Counter(x['category'] for x in ev['slides'])==Counter(['Title','Objective','Artifact: low light','Artifact: shadows','Artifact: blur','Dataset','Results: low light','Results: shadows','Results: blur','Next steps'])
 assert {a['presenter'] for a in ev['slides']}=={'Wen-Chieh Lo','Jing-Hua Chang','Chaojie Ren'}
-assert hashlib.sha256((root/'Group_9_Presentation.pptx').read_bytes()).hexdigest()==ev['template_sha256']
+# The obsolete talk was removed; verify the retained UCSD artwork directly.
+branding=[out/'assets/ucsd_TITLE_19.png',out/'assets/ucsd_OBJECT_30.png']
+with zipfile.ZipFile(ppt) as z:
+ media_hashes={hashlib.sha256(z.read(n)).hexdigest() for n in z.namelist() if n.startswith('ppt/media/')}
+assert all(hashlib.sha256(p.read_bytes()).hexdigest() in media_hashes for p in branding)
 for item in ev['sources'].values():assert hashlib.sha256(Path(item['path']).read_bytes()).hexdigest()==item['sha256']
 charts=sum(sh.has_chart for slide in prs.slides for sh in slide.shapes)
 tables=sum(sh.has_table for slide in prs.slides for sh in slide.shapes)
@@ -32,7 +36,7 @@ for p in sorted(Path('/tmp').glob('ece253-ucsd-slide-*.png')):shutil.copy2(p,pre
 shutil.copy2('/tmp/ece253-ucsd-contact.png',out/'Preview_All_Slides.png')
 validation=dict(slides=10,pdf_pages=10,total_planned_seconds=480,native_editable_charts=charts,native_editable_tables=tables,
     all_three_presenters=True,all_slides_have_English_and_Chinese_notes=True,
-    original_template_unchanged=True,stale_TVM_and_course_content_removed=True,
+    ucsd_branding_preserved=True,stale_TVM_and_course_content_removed=True,
     decorative_shadow_effects_removed=True,
     source_hashes_match=True,displayed_numbers_match_source=True,
     pdf_rendered_from_actual_pptx=True,all_slide_previews_visually_reviewed=True,

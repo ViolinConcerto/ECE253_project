@@ -28,7 +28,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 OUT=ROOT/'presentations/ece253_update_2026-11-16'
 ASSETS=OUT/'assets'
-TEMPLATE=ROOT/'Group_9_Presentation.pptx'
+TEMPLATE=ROOT/'ECE253_Project_Update.pptx'
 SHADOW=Path('/home/laurentlo/ECE253_project-shadow-review')
 NAVY='182B49';BLUE='2F5597';GOLD='C69214';TEAL='007C91';INK='243746';MUTED='526579';PALE='EEF3F8';WHITE='FFFFFF';RED='A44736'
 
@@ -195,7 +195,7 @@ def build():
     prs.core_properties.subject='Handout 4 — 8-minute project update, November 2026'
     prs.core_properties.author='Wen-Chieh Lo; Jing-Hua Chang; Chaojie Ren'
     prs.core_properties.keywords='ECE253, UCSD, OCR, low light, shadows, blur, synthetic preliminary results'
-    prs.core_properties.comments='Based on supplied Group_9_Presentation.pptx; original preserved.'
+    prs.core_properties.comments='UCSD layout reused from ECE253_Project_Update.pptx.'
     agenda=[];evidence=[]
     def slide(title,category,presenter,seconds,source='',english='',chinese='',title_slide=False):
         layout=prs.slide_layouts[0 if title_slide else 1]
@@ -353,7 +353,7 @@ def build():
              'L1_native':cer(l1native,'Native_Sauvola'),
              'S1':{m:cer(s1,m) for m in ['untreated','Fixed_Bako_tuned','S2_sauvola_fixed','S5_gated_fixed','S6_gated_adaptive']},
              'B1':{m:cer(b1,m) for m in ['untreated','wiener_edge','wiener_edge_auto_v1','wiener_edge_auto_v2']}}
-    (OUT/'evidence.json').write_text(json.dumps(dict(template_sha256=original_hash,pptx=str(target),sources=sources,
+    (OUT/'evidence.json').write_text(json.dumps(dict(template_filename=TEMPLATE.name,template_sha256=original_hash,pptx=str(target),sources=sources,
         results=summary,slides=[{k:v for k,v in a.items() if k not in ['english','chinese']} for a in agenda],
         total_seconds=480,scope='Three distinct synthetic experiments; no pooled cross-artifact comparison; no real-camera validation'),indent=2))
     notes=['ECE 253 PROJECT UPDATE — UCSD TEMPLATE','',
