@@ -7,3 +7,6 @@ __pycache__/
 # Regenerable large files (deterministic: python -m ocr253.synth --set <set>; re-run ocr253.run)
 data/synthetic/**/*.png
 results/**/prepared/
+
+# real20: regenerable from ECE253_20_image_transcripts_png (python -m ocr253.real_degrade generate)
+data/real20_v1/real_p*/*.png

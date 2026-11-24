@@ -1,0 +1,53 @@
+{
+  "version": "real20_conditions_v1",
+  "status": "CANDIDATE - pending team confirmation. No file in the repository lists '14 conditions'. This list is the union of the conditions used by the three existing synthetic experiments (L1 ocr253/lowlight_synth.py on origin/feature/low-light; S1 ocr253/shadow_synth.py on origin/feature/shadow-removal; B1 data/synthetic/pilot_v1 via ocr253/synth.py on main): one shared normal/original plus 5 + 3 + 5 degradations = 14. Change this file and re-run if the team's list differs.",
+  "description": "Real photographed base pages + synthetic degradations. Every condition is applied to the unmodified 2048x1536 RGB photo (no resize, no crop). C00 is the original photo itself (byte-identical copy); C01-C13 are degraded copies.",
+  "master_seed": 20261123,
+  "seed_rule": "seed = int(sha256(f'{master_seed}|{source_id}|{condition_id}|{purpose}')[:16 hex], 16) mod 2**63; purpose 'noise' per condition, 'geometry_l1' / 'geometry_s1' per source (shared by all shadow conditions of that family on the same page).",
+  "value_domain": "8-bit RGB values used directly (no sRGB linearization), as in the L1/S1/B1 generators. L1 ops work on value/255, S1/B1 ops on 0-255 floats. Output: round, clip to [0,255], uint8 PNG.",
+  "text_scale": {
+    "factor": 1.3478,
+    "applies_to": "blur PSF sizes only (disk radius, motion length). Shadows use normalized image coordinates; gain and noise are per pixel and are not scaled.",
+    "basis": "median x-height of the 20 photos (31 px, ocr253.textscale.estimate_xheight) / x-height of the B1 reference page syn_p001 (Times New Roman 48 px, 23 px with the same estimator) = 31/23. Fixed here so it does not change with the input order or estimator noise; per-photo x-heights are recorded in the manifest."
+  },
+  "conditions": [
+    {"id": "C00", "name": "normal", "origin": "L1/S1 'normal', B1 'clear'", "is_original": true,
+     "ops": [],
+     "note": "Unmodified photo. The synthetic generators add mild sensor noise to their 'normal' renders; a real photo already contains real noise, so nothing is added."},
+
+    {"id": "C01", "name": "dim", "origin": "L1 lowlight_synth.CONDITIONS ('dim', .20, 2., 0.)",
+     "ops": [{"op": "l1_capture", "gain": 0.20, "read_sigma": 2.0, "photon_scale": 4000, "shadow_strength": 0.0}]},
+    {"id": "C02", "name": "very_dim", "origin": "L1 ('very_dim', .06, 3., 0.)",
+     "ops": [{"op": "l1_capture", "gain": 0.06, "read_sigma": 3.0, "photon_scale": 4000, "shadow_strength": 0.0}]},
+    {"id": "C03", "name": "dim_high_noise", "origin": "L1 ('dim_high_noise', .20, 8., 0.)",
+     "ops": [{"op": "l1_capture", "gain": 0.20, "read_sigma": 8.0, "photon_scale": 4000, "shadow_strength": 0.0}]},
+    {"id": "C04", "name": "very_dim_high_noise", "origin": "L1 ('very_dim_high_noise', .06, 6., 0.)",
+     "ops": [{"op": "l1_capture", "gain": 0.06, "read_sigma": 6.0, "photon_scale": 4000, "shadow_strength": 0.0}]},
+    {"id": "C05", "name": "dim_shadow", "origin": "L1 ('dim_shadow', .20, 2., .55)",
+     "ops": [{"op": "l1_capture", "gain": 0.20, "read_sigma": 2.0, "photon_scale": 4000, "shadow_strength": 0.55}]},
+
+    {"id": "C06", "name": "mild_shadow", "origin": "S1 shadow_synth.CONDITIONS ('mild_shadow', 0.35)",
+     "ops": [{"op": "s1_shadow", "strength": 0.35}, {"op": "gaussian_noise", "sigma": 1.5}]},
+    {"id": "C07", "name": "strong_shadow", "origin": "S1 ('strong_shadow', 0.78)",
+     "ops": [{"op": "s1_shadow", "strength": 0.78}, {"op": "gaussian_noise", "sigma": 1.5}]},
+    {"id": "C08", "name": "shadow_defocus", "origin": "S1 ('shadow_defocus', 0.65); disk radius 2*font_size/34 = 2.8235 px at the 48 px reference font",
+     "ops": [{"op": "s1_shadow", "strength": 0.65}, {"op": "blur", "psf": {"type": "disk", "radius": 2.8235}, "scale_with_text": true}, {"op": "gaussian_noise", "sigma": 1.5}]},
+
+    {"id": "C09", "name": "defocus_r3", "origin": "B1 pilot_v1 defocus_r3 (disk r=3 px at reference, noise 2)",
+     "ops": [{"op": "blur", "psf": {"type": "disk", "radius": 3}, "scale_with_text": true}, {"op": "gaussian_noise", "sigma": 2.0}]},
+    {"id": "C10", "name": "defocus_r5", "origin": "B1 pilot_v1 defocus_r5",
+     "ops": [{"op": "blur", "psf": {"type": "disk", "radius": 5}, "scale_with_text": true}, {"op": "gaussian_noise", "sigma": 2.0}]},
+    {"id": "C11", "name": "motion_l15_a0", "origin": "B1 pilot_v1 motion_l15_a0 (15 px at reference, 0 deg)",
+     "ops": [{"op": "blur", "psf": {"type": "motion", "length": 15, "angle_deg": 0}, "scale_with_text": true}, {"op": "gaussian_noise", "sigma": 2.0}]},
+    {"id": "C12", "name": "motion_l15_a45", "origin": "B1 pilot_v1 motion_l15_a45",
+     "ops": [{"op": "blur", "psf": {"type": "motion", "length": 15, "angle_deg": 45}, "scale_with_text": true}, {"op": "gaussian_noise", "sigma": 2.0}]},
+    {"id": "C13", "name": "defocus_r5_noise6", "origin": "B1 pilot_v1 defocus_r5_noise6",
+     "ops": [{"op": "blur", "psf": {"type": "disk", "radius": 5}, "scale_with_text": true}, {"op": "gaussian_noise", "sigma": 6.0}]}
+  ],
+  "operator_definitions": {
+    "l1_capture": "s = (I/255) * gain * (1 - shadow_strength * shape_l1[...,None]); out = Poisson(s * photon_scale) / photon_scale + Normal(0, read_sigma/255); shape_l1 = 1/(1+exp((x/(W-1) - cx)/0.08)), cx ~ U(0.35, 0.65) from geometry_l1 seed (identical to L1 generator).",
+    "s1_shadow": "I * (1 - strength * shape_s1[...,None] * [1.0, 0.95, 0.87]); shape_s1 = clip(0.75*sigmoid(-((x-cx)cos a + (y-cy) sin a)/0.045) + 0.25*exp(-0.5*(((x-0.65)/0.2)^2 + ((y-0.45)/0.35)^2)), 0, 1); x, y normalized to [0,1]; cx, cy ~ U(0.35,0.65), a ~ U(-0.7,0.7) from geometry_s1 seed (identical to S1 generator).",
+    "blur": "per-channel 'same' convolution with symmetric boundary (ocr253.psf.convolve); PSF from ocr253.psf.make_psf; sizes multiplied by text_scale.factor when scale_with_text is true.",
+    "gaussian_noise": "+ Normal(0, sigma) per pixel and channel, 8-bit units."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checked": "2026-11-23T21:15:18-08:00",
+  "n_sources": 20,
+  "n_rows": 280,
+  "expected_rows": 280,
+  "conditions_per_source": 14,
+  "includes_original": true,
+  "inputs_unchanged": true,
+  "problems": [],
+  "ok": true
+}

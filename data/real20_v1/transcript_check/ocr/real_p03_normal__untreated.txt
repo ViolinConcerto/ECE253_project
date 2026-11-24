@@ -1,0 +1,11 @@
+The next-generation EUV lithography tools would therefore be
+mostly assembled abroad, though some components continued to be
+built in a facility in Connecticut. Anyone who raised the question of how
+the U.S. could guarantee access to EUV tools was accused of retain-
+ing a Cold War mindset in a globalizing world. Yet the business gurus
+who spoke about technology spreading globally misrepresented the
+dynamic at play. The scientific networks that produced EUV spanned
+the world, bringing together scientists from countries as diverse as
+America, Japan, Slovenia, and Greece. However, the manufacturing
+of EUV wasn’t globalized, it was monopolized. A single supply chain
+managed by a single company would control the future of lithography.

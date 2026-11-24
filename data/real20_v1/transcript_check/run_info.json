@@ -1,0 +1,433 @@
+{
+  "created": "2026-11-23T20:57:50-08:00",
+  "argv": [
+    "python3",
+    "-m",
+    "ocr253.run",
+    "--manifest",
+    "data/real20_v1/manifest.csv",
+    "--only",
+    "real_p01_normal,real_p02_normal,real_p03_normal,real_p04_normal,real_p05_normal,real_p06_normal,real_p07_normal,real_p08_normal,real_p09_normal,real_p10_normal,real_p11_normal,real_p12_normal,real_p13_normal,real_p14_normal,real_p15_normal,real_p16_normal,real_p17_normal,real_p18_normal,real_p19_normal,real_p20_normal",
+    "--out",
+    "data/real20_v1/transcript_check",
+    "--no-save-images"
+  ],
+  "ocr253_version": "0.1.0",
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "tesseract": {
+    "version_line": "tesseract 5.5.4",
+    "version_full": "tesseract 5.5.4\n leptonica-1.87.0\n  libgif 6.1.3 : libjpeg 8d (libjpeg-turbo 3.2.1) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.3.2 : libwebp 1.6.0 : libopenjp2 2.5.4\n Found NEON\n Found OpenMP 202011\n Found libarchive 3.8.11 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.11.1 libzstd/1.5.7 liblzo2/2.10 libxml2/2.15.4 CommonCrypto/system libb2/bundled\n Found libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.3.2 zstd/1.5.7 libpsl/0.23.1 libssh2/1.11.1 nghttp2/1.71.0 mit-krb5/1.22.2",
+    "tessdata_dir": "/Users/admin/miniforge3/envs/ece253-ocr/share/tessdata",
+    "languages": [
+      "afr",
+      "amh",
+      "ara",
+      "asm",
+      "aze",
+      "aze_cyrl",
+      "bel",
+      "ben",
+      "bod",
+      "bos",
+      "bre",
+      "bul",
+      "cat",
+      "ceb",
+      "ces",
+      "chi_sim",
+      "chi_sim_vert",
+      "chi_tra",
+      "chi_tra_vert",
+      "chr",
+      "cos",
+      "cym",
+      "dan",
+      "deu",
+      "div",
+      "dzo",
+      "ell",
+      "eng",
+      "enm",
+      "epo",
+      "equ",
+      "est",
+      "eus",
+      "fao",
+      "fas",
+      "fil",
+      "fin",
+      "fra",
+      "frk",
+      "frm",
+      "fry",
+      "gla",
+      "gle",
+      "glg",
+      "grc",
+      "guj",
+      "hat",
+      "heb",
+      "hin",
+      "hrv",
+      "hun",
+      "hye",
+      "iku",
+      "ind",
+      "isl",
+      "ita",
+      "ita_old",
+      "jav",
+      "jpn",
+      "jpn_vert",
+      "kan",
+      "kat",
+      "kat_old",
+      "kaz",
+      "khm",
+      "kir",
+      "kmr",
+      "kor",
+      "kor_vert",
+      "lao",
+      "lat",
+      "lav",
+      "lit",
+      "ltz",
+      "mal",
+      "mar",
+      "mkd",
+      "mlt",
+      "mon",
+      "mri",
+      "msa",
+      "mya",
+      "nep",
+      "nld",
+      "nor",
+      "oci",
+      "ori",
+      "osd",
+      "pan",
+      "pol",
+      "por",
+      "pus",
+      "que",
+      "ron",
+      "rus",
+      "san",
+      "sin",
+      "slk",
+      "slv",
+      "snd",
+      "spa",
+      "spa_old",
+      "sqi",
+      "srp",
+      "srp_latn",
+      "sun",
+      "swa",
+      "swe",
+      "syr",
+      "tam",
+      "tat",
+      "tel",
+      "tgk",
+      "tha",
+      "tir",
+      "ton",
+      "tur",
+      "uig",
+      "ukr",
+      "urd",
+      "uzb",
+      "uzb_cyrl",
+      "vie",
+      "yid",
+      "yor"
+    ],
+    "model": {
+      "path": "/Users/admin/miniforge3/envs/ece253-ocr/share/tessdata/eng.traineddata",
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    }
+  },
+  "ocr_config": {
+    "_comment": "Shared OCR setting for E1 (pilot). PSM 6 assumes one uniform block of text and is a PILOT choice for single-region crops; re-confirm before the 11/18-11/20 freeze. OEM 1 = LSTM only. DPI is fixed so Tesseract never estimates resolution per image (estimates could differ between methods). OMP_THREAD_LIMIT=1 keeps OCR timing comparable (it was also faster: 0.8 s vs 1.5 s wall on the 2140x890 test page). KMP_WARNINGS=0 only silences the LLVM OpenMP notice 'Cannot form a team with 4 threads' that conda-forge Tesseract prints under the limit; OCR text is identical.",
+    "tesseract_cmd": "tesseract",
+    "require_major_version": 5,
+    "lang": "eng",
+    "oem": 1,
+    "psm": 6,
+    "dpi": 300,
+    "config_vars": {
+      "thresholding_method": "0"
+    },
+    "env": {
+      "OMP_THREAD_LIMIT": "1",
+      "KMP_WARNINGS": "0"
+    }
+  },
+  "ocr_config_path": "configs/ocr_pilot.json",
+  "tesseract_command_template": "tesseract <prepared.png> stdout -l eng --oem 1 --psm 6 --dpi 300 -c thresholding_method=0",
+  "methods_config_path": "configs/e1_untreated.json",
+  "methods": [
+    {
+      "label": "untreated",
+      "method": "untreated",
+      "params": {}
+    }
+  ],
+  "shared_prep": "EXIF transpose -> crop -> RGB -> luma (0.299, 0.587, 0.114) -> float; method -> round/clip uint8 PNG",
+  "normalization": "unicode NFKC; whitespace runs -> single space; strip; case and punctuation preserved; quotes not folded",
+  "metrics": "CER = char Levenshtein / ref chars (spaces count); WER = word Levenshtein / ref words; pooled = sum edits / sum ref length",
+  "manifest": {
+    "path": "data/real20_v1/manifest.csv",
+    "sha256": "66a9e086f11f6eb15674cb9b02a408d854e836799a5a83ef5dcfd5e8229a2845"
+  },
+  "inputs": [
+    {
+      "image_id": "real_p01_normal",
+      "image_path": "data/real20_v1/real_p01/real_p01_normal.png",
+      "image_sha256": "c8c4287cfa47c7a02cf76ae13724d423e6cb9a4a6911c54755b99e335ec1b9f6",
+      "transcript_path": "data/real20_v1/real_p01/real_p01.txt",
+      "transcript_sha256": "40441a060d30549140c484449b9469b011424a3c491c3290f6fb0e02fa401025",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p02_normal",
+      "image_path": "data/real20_v1/real_p02/real_p02_normal.png",
+      "image_sha256": "abcbe2ad3b52ef5a45b63c380d88d48c7f1962cea18594174ff92b08b0a49ad1",
+      "transcript_path": "data/real20_v1/real_p02/real_p02.txt",
+      "transcript_sha256": "815151ff2cc1cfe7acea5cbc13a072ee8d372e285e97e3d899fd0aab31f83db8",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p03_normal",
+      "image_path": "data/real20_v1/real_p03/real_p03_normal.png",
+      "image_sha256": "f155281d9c8edd8ad2898e717dc1d3968aace21c1c9da141a91419027ca2d7a0",
+      "transcript_path": "data/real20_v1/real_p03/real_p03.txt",
+      "transcript_sha256": "a69136887eec275ff49dbbffe5839e49d75f56049cc03512f2bb620cffacefd2",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p04_normal",
+      "image_path": "data/real20_v1/real_p04/real_p04_normal.png",
+      "image_sha256": "799c54786425256d5736e1fe72484144d615c757a23d0bdc7c746a43e9d7edfb",
+      "transcript_path": "data/real20_v1/real_p04/real_p04.txt",
+      "transcript_sha256": "26273a9a1768e9a3cbfce09dadcd21e6af6a9c66f6fe5576d313e46bf7add94c",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p05_normal",
+      "image_path": "data/real20_v1/real_p05/real_p05_normal.png",
+      "image_sha256": "3176cf00e4be81849fd20a0c693c25617977965efe3f2468584baa14159b9a4c",
+      "transcript_path": "data/real20_v1/real_p05/real_p05.txt",
+      "transcript_sha256": "b850a07a526a9ddac486de3b40f346d71c8ae6212f08dc95f7ce94b8c230245d",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p06_normal",
+      "image_path": "data/real20_v1/real_p06/real_p06_normal.png",
+      "image_sha256": "2514de25de31998916946426d925b7d03562fa22f5b86e204e0f8b83a0f4a905",
+      "transcript_path": "data/real20_v1/real_p06/real_p06.txt",
+      "transcript_sha256": "8c422142e75b2d63cbda997cddd56985cfebbb40b1697cd5cf5d3c1be413819c",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p07_normal",
+      "image_path": "data/real20_v1/real_p07/real_p07_normal.png",
+      "image_sha256": "17d143a75c47a4526cfd317b8c056bf3946fd65f5c3cad46df2244fd039654e0",
+      "transcript_path": "data/real20_v1/real_p07/real_p07.txt",
+      "transcript_sha256": "26c90161bc3b4efbcdc77822fe4c7289a332c22cc1c73e8312e639336bab3aa6",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p08_normal",
+      "image_path": "data/real20_v1/real_p08/real_p08_normal.png",
+      "image_sha256": "0e85dbcce76e3add9f8ef2b2aff38e51bd53b3407629acd420975911d452f53a",
+      "transcript_path": "data/real20_v1/real_p08/real_p08.txt",
+      "transcript_sha256": "7391d4fcc36471f4e7989c48682a1933cc0b0b65f462325db05d94b267ac7388",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p09_normal",
+      "image_path": "data/real20_v1/real_p09/real_p09_normal.png",
+      "image_sha256": "7fd326d58a7f103ea907b8804b8817bc2658cc1d8951cdcdefd385982c86d683",
+      "transcript_path": "data/real20_v1/real_p09/real_p09.txt",
+      "transcript_sha256": "8073bf7df3b95b64b2584ea8f560a7a9233aa52e8d3c4c26971e9f7121a003e7",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p10_normal",
+      "image_path": "data/real20_v1/real_p10/real_p10_normal.png",
+      "image_sha256": "6236e6beddd5f81125c9b4daebe08f45a6feaef848a3ed1e6de015e1b7e75cf7",
+      "transcript_path": "data/real20_v1/real_p10/real_p10.txt",
+      "transcript_sha256": "0c378dc074e0dd65619216ff306369debbb6d3774d308f560ce0cefa480b4669",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p11_normal",
+      "image_path": "data/real20_v1/real_p11/real_p11_normal.png",
+      "image_sha256": "817135d2292ad8a8a32883ddcb71da9fc48d1f4109042e1b377cb25128fcce2e",
+      "transcript_path": "data/real20_v1/real_p11/real_p11.txt",
+      "transcript_sha256": "a2ec888e7b9249dbc3cfd5ab3e783f347247604ecbf8a74500e40ee1372d2e5c",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p12_normal",
+      "image_path": "data/real20_v1/real_p12/real_p12_normal.png",
+      "image_sha256": "a3651af439aca355c12e8cd5fe266511d0f631e62b7e5b5abd20753d93895761",
+      "transcript_path": "data/real20_v1/real_p12/real_p12.txt",
+      "transcript_sha256": "206e4e59aea3087aeaefd8bbae7bb6d023f0f6dee00440f937074c5fcf6d8b68",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p13_normal",
+      "image_path": "data/real20_v1/real_p13/real_p13_normal.png",
+      "image_sha256": "7dadd95b7659bd9b1d0591d30a54deaa7d30bb1a8f50f399b3b5965ab0649203",
+      "transcript_path": "data/real20_v1/real_p13/real_p13.txt",
+      "transcript_sha256": "923b63075ad0e6e5ff493fb6a0c9e1ae04c1944bf019a6ef02aa006442717641",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p14_normal",
+      "image_path": "data/real20_v1/real_p14/real_p14_normal.png",
+      "image_sha256": "ccfa9cb9dd96b4451d74b7e8a4d03220e6c83f656d8e634087f616d25c4b7131",
+      "transcript_path": "data/real20_v1/real_p14/real_p14.txt",
+      "transcript_sha256": "f5b0cf83f13db60f105a3c78b7ec3e18620fc9131d0d84b8e7c097b24ebaa23b",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p15_normal",
+      "image_path": "data/real20_v1/real_p15/real_p15_normal.png",
+      "image_sha256": "d59143e1b0efe1ca454efb7280c36ab6ea936b78159ecc4dc15c316a1d258c5f",
+      "transcript_path": "data/real20_v1/real_p15/real_p15.txt",
+      "transcript_sha256": "a5dd887a8a54cb89205ba0ad851f1ce78e33f2acb982bef5d9548b7682d29e82",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p16_normal",
+      "image_path": "data/real20_v1/real_p16/real_p16_normal.png",
+      "image_sha256": "65b7821fe6a867e0801bb1324b2df1ff05d8e3f7b73c182e93054972f31204be",
+      "transcript_path": "data/real20_v1/real_p16/real_p16.txt",
+      "transcript_sha256": "9fc00933d33ca4268098bbb3aed60eb29a26c72f2746997263c04631b577d4fb",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p17_normal",
+      "image_path": "data/real20_v1/real_p17/real_p17_normal.png",
+      "image_sha256": "9b20134a2548eb34813b899c4cadf1df99e84e3cdf32b894b73aaad026ed42bb",
+      "transcript_path": "data/real20_v1/real_p17/real_p17.txt",
+      "transcript_sha256": "0e81a4e45cac36e9327262abecdbb7b603b52f8160fe82d0b2fe7c58df5c1b17",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p18_normal",
+      "image_path": "data/real20_v1/real_p18/real_p18_normal.png",
+      "image_sha256": "a2deed9fca4bac298e8d0473b2328801cb46639e27f7a60e51a12ffc6df5e43b",
+      "transcript_path": "data/real20_v1/real_p18/real_p18.txt",
+      "transcript_sha256": "55d3461fa9d8fa6981ea742ab6dbc783a154678475fcd2e17d8f5924823b3753",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p19_normal",
+      "image_path": "data/real20_v1/real_p19/real_p19_normal.png",
+      "image_sha256": "a0ff3576337c274c11ac5e441fdde17dd979e577837543d80d0b1f4a7fe11749",
+      "transcript_path": "data/real20_v1/real_p19/real_p19.txt",
+      "transcript_sha256": "878ac59934075c26f7e7c4b95e5f3be1e28c879cbd63271a7c85b99f0877a1bf",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    },
+    {
+      "image_id": "real_p20_normal",
+      "image_path": "data/real20_v1/real_p20/real_p20_normal.png",
+      "image_sha256": "b420ef325ff2d29dd18d990427072e95ecae87f4acfa60b07f3ecfca8b2aa055",
+      "transcript_path": "data/real20_v1/real_p20/real_p20.txt",
+      "transcript_sha256": "16d54b72faefbdf57adfef1cd998c3edcc0ef4634a8edf493885c7b5a0740837",
+      "crop": "",
+      "prepared_size_wh": [
+        2048,
+        1536
+      ]
+    }
+  ],
+  "tesseract_stderr": {}
+}

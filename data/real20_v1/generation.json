@@ -1,0 +1,349 @@
+{
+  "created": "2026-11-23T20:49:32-08:00",
+  "argv": [
+    "python",
+    "-m",
+    "ocr253.real_degrade",
+    "generate",
+    "--out",
+    "data/real20_v1",
+    "--workers",
+    "6"
+  ],
+  "data_description": "real photographed base pages + synthetic degradations",
+  "config_path": "configs/real20_conditions_v1.json",
+  "config_sha256": "060b7fb855155d390e9bad33c4f69830b3850892a334920041457efe05d8d520",
+  "config": {
+    "version": "real20_conditions_v1",
+    "status": "CANDIDATE - pending team confirmation. No file in the repository lists '14 conditions'. This list is the union of the conditions used by the three existing synthetic experiments (L1 ocr253/lowlight_synth.py on origin/feature/low-light; S1 ocr253/shadow_synth.py on origin/feature/shadow-removal; B1 data/synthetic/pilot_v1 via ocr253/synth.py on main): one shared normal/original plus 5 + 3 + 5 degradations = 14. Change this file and re-run if the team's list differs.",
+    "description": "Real photographed base pages + synthetic degradations. Every condition is applied to the unmodified 2048x1536 RGB photo (no resize, no crop). C00 is the original photo itself (byte-identical copy); C01-C13 are degraded copies.",
+    "master_seed": 20261123,
+    "seed_rule": "seed = int(sha256(f'{master_seed}|{source_id}|{condition_id}|{purpose}')[:16 hex], 16) mod 2**63; purpose 'noise' per condition, 'geometry_l1' / 'geometry_s1' per source (shared by all shadow conditions of that family on the same page).",
+    "value_domain": "8-bit RGB values used directly (no sRGB linearization), as in the L1/S1/B1 generators. L1 ops work on value/255, S1/B1 ops on 0-255 floats. Output: round, clip to [0,255], uint8 PNG.",
+    "text_scale": {
+      "factor": 1.3478,
+      "applies_to": "blur PSF sizes only (disk radius, motion length). Shadows use normalized image coordinates; gain and noise are per pixel and are not scaled.",
+      "basis": "median x-height of the 20 photos (31 px, ocr253.textscale.estimate_xheight) / x-height of the B1 reference page syn_p001 (Times New Roman 48 px, 23 px with the same estimator) = 31/23. Fixed here so it does not change with the input order or estimator noise; per-photo x-heights are recorded in the manifest."
+    },
+    "conditions": [
+      {
+        "id": "C00",
+        "name": "normal",
+        "origin": "L1/S1 'normal', B1 'clear'",
+        "is_original": true,
+        "ops": [],
+        "note": "Unmodified photo. The synthetic generators add mild sensor noise to their 'normal' renders; a real photo already contains real noise, so nothing is added."
+      },
+      {
+        "id": "C01",
+        "name": "dim",
+        "origin": "L1 lowlight_synth.CONDITIONS ('dim', .20, 2., 0.)",
+        "ops": [
+          {
+            "op": "l1_capture",
+            "gain": 0.2,
+            "read_sigma": 2.0,
+            "photon_scale": 4000,
+            "shadow_strength": 0.0
+          }
+        ]
+      },
+      {
+        "id": "C02",
+        "name": "very_dim",
+        "origin": "L1 ('very_dim', .06, 3., 0.)",
+        "ops": [
+          {
+            "op": "l1_capture",
+            "gain": 0.06,
+            "read_sigma": 3.0,
+            "photon_scale": 4000,
+            "shadow_strength": 0.0
+          }
+        ]
+      },
+      {
+        "id": "C03",
+        "name": "dim_high_noise",
+        "origin": "L1 ('dim_high_noise', .20, 8., 0.)",
+        "ops": [
+          {
+            "op": "l1_capture",
+            "gain": 0.2,
+            "read_sigma": 8.0,
+            "photon_scale": 4000,
+            "shadow_strength": 0.0
+          }
+        ]
+      },
+      {
+        "id": "C04",
+        "name": "very_dim_high_noise",
+        "origin": "L1 ('very_dim_high_noise', .06, 6., 0.)",
+        "ops": [
+          {
+            "op": "l1_capture",
+            "gain": 0.06,
+            "read_sigma": 6.0,
+            "photon_scale": 4000,
+            "shadow_strength": 0.0
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "name": "dim_shadow",
+        "origin": "L1 ('dim_shadow', .20, 2., .55)",
+        "ops": [
+          {
+            "op": "l1_capture",
+            "gain": 0.2,
+            "read_sigma": 2.0,
+            "photon_scale": 4000,
+            "shadow_strength": 0.55
+          }
+        ]
+      },
+      {
+        "id": "C06",
+        "name": "mild_shadow",
+        "origin": "S1 shadow_synth.CONDITIONS ('mild_shadow', 0.35)",
+        "ops": [
+          {
+            "op": "s1_shadow",
+            "strength": 0.35
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 1.5
+          }
+        ]
+      },
+      {
+        "id": "C07",
+        "name": "strong_shadow",
+        "origin": "S1 ('strong_shadow', 0.78)",
+        "ops": [
+          {
+            "op": "s1_shadow",
+            "strength": 0.78
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 1.5
+          }
+        ]
+      },
+      {
+        "id": "C08",
+        "name": "shadow_defocus",
+        "origin": "S1 ('shadow_defocus', 0.65); disk radius 2*font_size/34 = 2.8235 px at the 48 px reference font",
+        "ops": [
+          {
+            "op": "s1_shadow",
+            "strength": 0.65
+          },
+          {
+            "op": "blur",
+            "psf": {
+              "type": "disk",
+              "radius": 2.8235
+            },
+            "scale_with_text": true
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 1.5
+          }
+        ]
+      },
+      {
+        "id": "C09",
+        "name": "defocus_r3",
+        "origin": "B1 pilot_v1 defocus_r3 (disk r=3 px at reference, noise 2)",
+        "ops": [
+          {
+            "op": "blur",
+            "psf": {
+              "type": "disk",
+              "radius": 3
+            },
+            "scale_with_text": true
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 2.0
+          }
+        ]
+      },
+      {
+        "id": "C10",
+        "name": "defocus_r5",
+        "origin": "B1 pilot_v1 defocus_r5",
+        "ops": [
+          {
+            "op": "blur",
+            "psf": {
+              "type": "disk",
+              "radius": 5
+            },
+            "scale_with_text": true
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 2.0
+          }
+        ]
+      },
+      {
+        "id": "C11",
+        "name": "motion_l15_a0",
+        "origin": "B1 pilot_v1 motion_l15_a0 (15 px at reference, 0 deg)",
+        "ops": [
+          {
+            "op": "blur",
+            "psf": {
+              "type": "motion",
+              "length": 15,
+              "angle_deg": 0
+            },
+            "scale_with_text": true
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 2.0
+          }
+        ]
+      },
+      {
+        "id": "C12",
+        "name": "motion_l15_a45",
+        "origin": "B1 pilot_v1 motion_l15_a45",
+        "ops": [
+          {
+            "op": "blur",
+            "psf": {
+              "type": "motion",
+              "length": 15,
+              "angle_deg": 45
+            },
+            "scale_with_text": true
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 2.0
+          }
+        ]
+      },
+      {
+        "id": "C13",
+        "name": "defocus_r5_noise6",
+        "origin": "B1 pilot_v1 defocus_r5_noise6",
+        "ops": [
+          {
+            "op": "blur",
+            "psf": {
+              "type": "disk",
+              "radius": 5
+            },
+            "scale_with_text": true
+          },
+          {
+            "op": "gaussian_noise",
+            "sigma": 6.0
+          }
+        ]
+      }
+    ],
+    "operator_definitions": {
+      "l1_capture": "s = (I/255) * gain * (1 - shadow_strength * shape_l1[...,None]); out = Poisson(s * photon_scale) / photon_scale + Normal(0, read_sigma/255); shape_l1 = 1/(1+exp((x/(W-1) - cx)/0.08)), cx ~ U(0.35, 0.65) from geometry_l1 seed (identical to L1 generator).",
+      "s1_shadow": "I * (1 - strength * shape_s1[...,None] * [1.0, 0.95, 0.87]); shape_s1 = clip(0.75*sigmoid(-((x-cx)cos a + (y-cy) sin a)/0.045) + 0.25*exp(-0.5*(((x-0.65)/0.2)^2 + ((y-0.45)/0.35)^2)), 0, 1); x, y normalized to [0,1]; cx, cy ~ U(0.35,0.65), a ~ U(-0.7,0.7) from geometry_s1 seed (identical to S1 generator).",
+      "blur": "per-channel 'same' convolution with symmetric boundary (ocr253.psf.convolve); PSF from ocr253.psf.make_psf; sizes multiplied by text_scale.factor when scale_with_text is true.",
+      "gaussian_noise": "+ Normal(0, sigma) per pixel and channel, 8-bit units."
+    }
+  },
+  "code_sha256": {
+    "real_degrade.py": "ce4187b7d1e8c65857b80c5b2f5b3b60a540b384e344675c2bed13036c92c9b8",
+    "psf.py": "78bc19a8b367f5c0de49620f82e19ce999753aa371dce8c4c1662cb598e3cabd",
+    "textscale.py": "c4dfd5b38e5bbf62a6e3ce38c04ff7c7370c1241ecdc74a55d30deb4b3e7dba0",
+    "prep.py": "b8def45eb3ca3fe22adec85109f21d79273e4f1e6077397da39f33fdb69d52e5"
+  },
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "n_sources": 20,
+  "n_conditions": 14,
+  "n_rows": 280,
+  "n_generated_images": 260,
+  "photo_xheight_px": {
+    "values_sorted": [
+      29.0,
+      29.0,
+      29.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      31.0,
+      31.0,
+      31.0,
+      31.0,
+      31.0,
+      32.0,
+      32.0,
+      32.0,
+      32.0,
+      32.0,
+      33.0,
+      33.0,
+      34.0
+    ],
+    "median": 31.0
+  },
+  "input_sha256": {
+    "ECE253_20_image_transcripts_png/1/1.png": "c8c4287cfa47c7a02cf76ae13724d423e6cb9a4a6911c54755b99e335ec1b9f6",
+    "ECE253_20_image_transcripts_png/1/1.txt": "40441a060d30549140c484449b9469b011424a3c491c3290f6fb0e02fa401025",
+    "ECE253_20_image_transcripts_png/2/2.png": "abcbe2ad3b52ef5a45b63c380d88d48c7f1962cea18594174ff92b08b0a49ad1",
+    "ECE253_20_image_transcripts_png/2/2.txt": "815151ff2cc1cfe7acea5cbc13a072ee8d372e285e97e3d899fd0aab31f83db8",
+    "ECE253_20_image_transcripts_png/3/3.png": "f155281d9c8edd8ad2898e717dc1d3968aace21c1c9da141a91419027ca2d7a0",
+    "ECE253_20_image_transcripts_png/3/3.txt": "a69136887eec275ff49dbbffe5839e49d75f56049cc03512f2bb620cffacefd2",
+    "ECE253_20_image_transcripts_png/4/4.png": "799c54786425256d5736e1fe72484144d615c757a23d0bdc7c746a43e9d7edfb",
+    "ECE253_20_image_transcripts_png/4/4.txt": "26273a9a1768e9a3cbfce09dadcd21e6af6a9c66f6fe5576d313e46bf7add94c",
+    "ECE253_20_image_transcripts_png/5/5.png": "3176cf00e4be81849fd20a0c693c25617977965efe3f2468584baa14159b9a4c",
+    "ECE253_20_image_transcripts_png/5/5.txt": "b850a07a526a9ddac486de3b40f346d71c8ae6212f08dc95f7ce94b8c230245d",
+    "ECE253_20_image_transcripts_png/6/6.png": "2514de25de31998916946426d925b7d03562fa22f5b86e204e0f8b83a0f4a905",
+    "ECE253_20_image_transcripts_png/6/6.txt": "8c422142e75b2d63cbda997cddd56985cfebbb40b1697cd5cf5d3c1be413819c",
+    "ECE253_20_image_transcripts_png/7/7.png": "17d143a75c47a4526cfd317b8c056bf3946fd65f5c3cad46df2244fd039654e0",
+    "ECE253_20_image_transcripts_png/7/7.txt": "26c90161bc3b4efbcdc77822fe4c7289a332c22cc1c73e8312e639336bab3aa6",
+    "ECE253_20_image_transcripts_png/8/8.png": "0e85dbcce76e3add9f8ef2b2aff38e51bd53b3407629acd420975911d452f53a",
+    "ECE253_20_image_transcripts_png/8/8.txt": "7391d4fcc36471f4e7989c48682a1933cc0b0b65f462325db05d94b267ac7388",
+    "ECE253_20_image_transcripts_png/9/9.png": "7fd326d58a7f103ea907b8804b8817bc2658cc1d8951cdcdefd385982c86d683",
+    "ECE253_20_image_transcripts_png/9/9.txt": "8073bf7df3b95b64b2584ea8f560a7a9233aa52e8d3c4c26971e9f7121a003e7",
+    "ECE253_20_image_transcripts_png/10/10.png": "6236e6beddd5f81125c9b4daebe08f45a6feaef848a3ed1e6de015e1b7e75cf7",
+    "ECE253_20_image_transcripts_png/10/10.txt": "0c378dc074e0dd65619216ff306369debbb6d3774d308f560ce0cefa480b4669",
+    "ECE253_20_image_transcripts_png/11/11.png": "817135d2292ad8a8a32883ddcb71da9fc48d1f4109042e1b377cb25128fcce2e",
+    "ECE253_20_image_transcripts_png/11/11.txt": "a2ec888e7b9249dbc3cfd5ab3e783f347247604ecbf8a74500e40ee1372d2e5c",
+    "ECE253_20_image_transcripts_png/12/12.png": "a3651af439aca355c12e8cd5fe266511d0f631e62b7e5b5abd20753d93895761",
+    "ECE253_20_image_transcripts_png/12/12.txt": "206e4e59aea3087aeaefd8bbae7bb6d023f0f6dee00440f937074c5fcf6d8b68",
+    "ECE253_20_image_transcripts_png/13/13.png": "7dadd95b7659bd9b1d0591d30a54deaa7d30bb1a8f50f399b3b5965ab0649203",
+    "ECE253_20_image_transcripts_png/13/13.txt": "923b63075ad0e6e5ff493fb6a0c9e1ae04c1944bf019a6ef02aa006442717641",
+    "ECE253_20_image_transcripts_png/14/14.png": "ccfa9cb9dd96b4451d74b7e8a4d03220e6c83f656d8e634087f616d25c4b7131",
+    "ECE253_20_image_transcripts_png/14/14.txt": "f5b0cf83f13db60f105a3c78b7ec3e18620fc9131d0d84b8e7c097b24ebaa23b",
+    "ECE253_20_image_transcripts_png/15/15.png": "d59143e1b0efe1ca454efb7280c36ab6ea936b78159ecc4dc15c316a1d258c5f",
+    "ECE253_20_image_transcripts_png/15/15.txt": "a5dd887a8a54cb89205ba0ad851f1ce78e33f2acb982bef5d9548b7682d29e82",
+    "ECE253_20_image_transcripts_png/16/16.png": "65b7821fe6a867e0801bb1324b2df1ff05d8e3f7b73c182e93054972f31204be",
+    "ECE253_20_image_transcripts_png/16/16.txt": "9fc00933d33ca4268098bbb3aed60eb29a26c72f2746997263c04631b577d4fb",
+    "ECE253_20_image_transcripts_png/17/17.png": "9b20134a2548eb34813b899c4cadf1df99e84e3cdf32b894b73aaad026ed42bb",
+    "ECE253_20_image_transcripts_png/17/17.txt": "0e81a4e45cac36e9327262abecdbb7b603b52f8160fe82d0b2fe7c58df5c1b17",
+    "ECE253_20_image_transcripts_png/18/18.png": "a2deed9fca4bac298e8d0473b2328801cb46639e27f7a60e51a12ffc6df5e43b",
+    "ECE253_20_image_transcripts_png/18/18.txt": "55d3461fa9d8fa6981ea742ab6dbc783a154678475fcd2e17d8f5924823b3753",
+    "ECE253_20_image_transcripts_png/19/19.png": "a0ff3576337c274c11ac5e441fdde17dd979e577837543d80d0b1f4a7fe11749",
+    "ECE253_20_image_transcripts_png/19/19.txt": "878ac59934075c26f7e7c4b95e5f3be1e28c879cbd63271a7c85b99f0877a1bf",
+    "ECE253_20_image_transcripts_png/20/20.png": "b420ef325ff2d29dd18d990427072e95ecae87f4acfa60b07f3ecfca8b2aa055",
+    "ECE253_20_image_transcripts_png/20/20.txt": "16d54b72faefbdf57adfef1cd998c3edcc0ef4634a8edf493885c7b5a0740837"
+  },
+  "inputs_unchanged_after_generation": true,
+  "resize_or_crop": "none (native 2048x1536 kept for every condition)",
+  "split": "unassigned for all images (no split exists for these photos yet)"
+}

@@ -3,7 +3,7 @@
 **项目** · Adaptive Document Image Preprocessing for Robust OCR under Low Light, Local Shadows, and Blur  
 **成员** · Wen-Chieh Lo · Jing-Hua Chang · Chaojie Ren  
 **基准文档** · Fall 2026 Revised Project Proposal，§4–6  
-**最近更新** · 2026-11-15（Pacific Time）  
+**最近更新** · 2026-11-23（Pacific Time）  
 **当前阶段** · Pilot 与数据准备。E1 共用评测入口已在合成页上跑通 OCR，B1 固定基线已有第一轮合成 CER/WER。真实试拍待采集。其余成员的进度待首次登记。  
 **团队共享位置** · 待填团队可共同编辑的位置。若使用 Git，建议将本文件放在仓库根目录，作为三人共用的交接入口。
 
@@ -89,13 +89,14 @@
 | B1 | Unsharp、Wiener、PSF 实验 | Chaojie | 进行中 | 第一轮合成 CER/WER 见 `results/B1_fixed_synth_2026-11-14/`。两种固定基线都能修好失焦，但都让运动模糊变差；固定 Wiener 让清晰页 CER 增加 0.68 个百分点，超过 0.5 的约束；已知 PSF 的 Wiener 几乎全部恢复。每张图耗时（3 次取最小，M1，接电源，低电量模式关）：unsharp 0.14 s、Wiener 0.23 s、OCR 约 0.42–0.46 s。边缘估计 PSF（`wiener_edge`）已实现：6 张试点图 CER 与已知 PSF 相同（pooled 0.0011，清晰页不变）；58 例偏离网格的校验中，σ=2 时有 5/29 例比 Untreated 差，长运动模糊的长度估计会饱和。见 `results/B1_edge_psf_synth_2026-11-14/`。按噪声调节 K 已实现（共用模块 `ocr253/noise.py`）：在 15 张高噪声图上，对失焦和 45° 运动有帮助，对水平运动有害，整体好坏参半；门控 unsharp（`unsharp_edge`）优于固定 unsharp。见 `results/B1_noise_adaptive_synth_2026-11-14/`。11-15：按模糊类型分别校准 K（v2）。在新评估页 syn_p002 上，用真实 PSF 时 v2 最好（CER 0.0046，v1 是 0.0126）；用估计 PSF 时 v2 不如 v1（0.094 对 0.070），原因是 PSF 估计误差。见 `results/B1_noise_k_v2_synth_2026-11-15/`。下一步：把 PSF 估计放进 K 的校准流程、解决水平运动长度饱和、用真实开发页重新校准 |
 | P1 | 组合管线与冻结 | 全组 | 待回填 | 等 D1、E1 和各方法的开发对照 |
 | P2 | 最终评测、报告和展示 | 全组 | 待回填 | 用冻结版本跑留出、外部和消融 |
+| R1 | 实拍底图＋合成退化数据（20 底图 × 14 条件，补充实验） | Chaojie | 进行中 | 数据已生成并验收：`data/real20_v1/`，280 行，check 通过，抽查重跑逐字节一致。14 个条件为候选清单（L1/S1/B1 现有条件的并集），**待全组确认**；12 处 TXT 直引号待对照原书。见 `data/real20_v1/README.md`、`DATA_CHECK.md` |
 
 ## 5. 共享入口与待定事项
 
 | 需要团队填入的信息 | 当前值 |
 | --- | --- |
 | 共享 Markdown、代码仓库、默认分支、数据目录 | GitHub 私有仓库 https://github.com/ViolinConcerto/ECE253_project ，默认分支 `main`，本文件在仓库根目录。合成 PNG 和 `results/*/prepared/` 不入库（可用 `python -m ocr253.synth --set <set>` 逐位重新生成）；真实试拍存放位置待 D1 确定 |
-| 采集分配、命名和 manifest 位置 | 采集分配和命名待填（D1）。manifest 列定义见 README §2，示例 `data/synthetic/pilot_v1/manifest.csv` |
+| 采集分配、命名和 manifest 位置 | 采集分配和命名待填（D1）。manifest 列定义见 README §2，示例 `data/synthetic/pilot_v1/manifest.csv`。20 张实拍底图：输入 `ECE253_20_image_transcripts_png/<N>/`，合成退化数据集 `data/real20_v1/`（`real_pNN`，manifest `data/real20_v1/manifest.csv`，split 全部为 unassigned） |
 | 环境安装、OCR 运行命令与准确版本、模型、PSM | 安装与命令见 README §1–2。Pilot 建议：conda-forge `ece253-ocr` 环境（`environment.yml`）、`eng`、OEM 1、PSM 6、`--dpi 300`、`thresholding_method=0`，环境变量 `OMP_THREAD_LIMIT=1 KMP_WARNINGS=0`。2026-11-14 在 Chaojie 机器（M1）实测：Tesseract 5.5.4、Leptonica 1.87.0，`eng.traineddata` 4,113,088 字节，sha256 `7d4322bd2a77…70b2`（全文见 `run_info.json`），Python 3.11.18、numpy 2.4.6、Pillow 13.0.0 |
 | 结果表、样例图、报告和幻灯片位置 | 每次运行输出到 `results/<run名>/`（`results.csv`、`summary.csv`、`run_info.json`、`compare_*.png`）。报告和幻灯片位置待填 |
 | 冻结记录对应的 commit、配置、数据清单版本 | 待填，11/18–11/20 记录 |
@@ -116,6 +117,16 @@
 | 2026-11-14 | 建议，待确认 | 自适应参数（K、强度、阈值、clip limit 等）应**直接用 OCR CER 校准**，并且只在校准页或开发页上进行，不用 MAE、PSNR、二值化错误率等图像指标代替。B1 实测：这些代理指标选出的参数与按 CER 选的相差一个数量级以上，二值化错误率选的参数甚至让 CER 高达 80%。某张评估页一旦影响过设计判断，之后的评估要换新页面或新种子。 | `ocr253/noise.py`、`results/B1_noise_adaptive_synth_2026-11-14/NOTES.md` |
 
 ### 交接日志（最新在上）
+
+#### 2026-11-23 · Chaojie Ren · R1（实拍底图＋合成退化数据）
+
+- **状态与变更** · 按最新小组会议的决定，在 20 张实拍英文书页上加入现有实验的条件，生成补充实验数据。数据的准确描述是「实拍底图＋合成退化」。新增 `ocr253/real_degrade.py`（generate／preview／check 三个子命令）、`ocr253/textscale.py`（x-height 估计）、`configs/real20_conditions_v1.json`、`tests/test_real_degrade.py`；`.gitignore` 排除了可重新生成的 `data/real20_v1/real_p*/*.png`。没有改动任何已有方法、评分代码或数据。
+- **条件定义的来源** · main 和两个组员分支里都**没有**明确的「14 种条件」清单；旧提案的 10 种条件不适用。采用三套现有合成实验条件的并集：normal（原图）、L1 `lowlight_synth.py` 的 5 种（dim、very_dim、dim_high_noise、very_dim_high_noise、dim_shadow）、S1 `shadow_synth.py` 的 3 种（mild_shadow、strong_shadow、shadow_defocus）、B1 `pilot_v1` 的 5 种（defocus_r3、defocus_r5、motion_l15_a0、motion_l15_a45、defocus_r5_noise6），共 14 个，**含原图**。这份清单**待全组确认**。
+- **文件／分支／commit 或 PR** · 在 main 工作区，尚未提交。数据在 `data/real20_v1/`（README、DATA_CHECK、manifest、generation.json、check_report.json、previews、transcript_check）；输入 `ECE253_20_image_transcripts_png/` 也尚未入库，约 70 MB。
+- **实验与复跑** · conda 环境 `ece253-ocr`。命令：`python -m ocr253.real_degrade generate --out data/real20_v1 --workers 6`，然后运行 `preview` 和 `check`。原图不缩放、不裁剪（2048×1536）。模糊 PSF 统一乘以文字尺度因子 1.3478（照片 x-height 中位数 31 px ÷ B1 参考页 23 px）。种子由「主种子 20261123、底图 ID、条件 ID」经 sha256 得出。阴影几何、PSF、种子和实际参数逐张写在 manifest 里。
+- **结果与证据** · manifest 280 行（20 张原图逐字节拷贝 + 260 张退化图），全部可读，没有缺失或重复。原图和 TXT 在生成前后 SHA-256 一致。抽查两次重跑（70 张）均逐字节一致。31 项测试通过。20 张原图的 OCR 与 TXT 对照：pooled CER 0.17%，没有缺行或多行。**退化图没有跑 OCR 评测**，也没有根据 OCR 结果调整任何退化强度。
+- **发现与失败** · (1) 原图不是理想的参考：有透印、页边残行（未转录）、局部阴影（14 号最明显）、5 号和 6 号的桌面背景、1 号的页面弯曲，以及手机锐化和降噪痕迹。(2) 9 个 TXT 里有 12 处直引号，与弯引号混用；评分不折叠引号，需要对照原书或由全组决定口径。(3) x-height 估计器第一版在实拍衬线字上出现双峰（9 px 和 32 px），改为「首个到末个半峰位置」后稳定在 29–34 px。(4) 预览图的 1:1 裁剪框第一版落在 5 号的深色桌面上，已改为按边缘强度选择窗口。
+- **下一步或阻塞** · 全组：确认 14 个条件、原图作为 normal、模糊按 1.3478 倍换算这三项；对照原书核对 12 处直引号；决定 split 和是否需要共用裁剪框。确认之后，各分支就可以用 `data/real20_v1/manifest.csv` 接入现有实验。如果条件有变，改配置后重跑即可（约 3.5 分钟）。
 
 #### 2026-11-15 · Chaojie Ren · B1（K 校准 v2：按模糊类型）
 

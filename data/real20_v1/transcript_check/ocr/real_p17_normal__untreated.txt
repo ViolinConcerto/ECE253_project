@@ -1,0 +1,17 @@
+Shockley was furious that his colleagues had discovered an exper-
+iment to prove his theories, and he was committed to outdoing them.
+He locked himself in a Chicago hotel room for two weeks over Christ-
+mas and began imagining different transistor structures, based on his
+unparalleled understanding of semiconductor physics. By January 1948,
+
+_ he’d conceptualized a new type of transistor, made up of three chunks
+of semiconductor material. The outer two chunks would have a surplus
+of electrons; the piece sandwiched between them would have a deficit.
+If a tiny current was applied to the middle layer in the sandwich, it set
+a much larger current flowing across the entire device. This conversion
+of asmall current into a large one was the same amplification process
+that Brattain and Bardeen’s transistor had demonstrated. But Shockley
+began to perceive other uses, along the lines of the “solid state valve”
+he'd previously theorized. He could turn the larger current on and off by
+manipulating the small current applied to the middle of this transistor
+sandwich. On, off. On, off. Shockley had designed a switch.
