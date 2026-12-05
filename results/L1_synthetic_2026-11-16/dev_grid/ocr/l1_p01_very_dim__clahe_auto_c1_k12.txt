@@ -1,9 +1,0 @@
-_ The town library keeps a printed list of books that need small repairs. Each entry includes the title,
-_ shelf number, date, and a short note about the damage. Volunteers inspect loose pages and tom =
-covers before the library opens on Saturday. They place completed forms in atray nearthe window.  ——-
-
-_. During winter the room becomes dark before the afternoon work is finished.A phone photograph
-
-helps the evening stalff read the list from another desk. The original paper remains available for ee
-checking uncertain words. Clear copies save time and reduce the chance thata damaged book returns
-Ce r—“<i—i‘“—i‘“‘“‘“‘“‘i‘i‘i‘“‘“‘“‘<‘<‘i<i‘i‘i‘“‘CSS@C]

@@ -1,9 +1,0 @@
-source,method_label,n_ok,n_skipped,n_error,n_ocr_not_run,pooled_cer,pooled_wer,mean_cer,mean_wer,n_cer_worse_than_untreated,n_cer_better_than_untreated,mean_method_wall_ms,mean_ocr_wall_ms
-synthetic,untreated,36,0,0,0,0.2513,0.4679,0.2517,0.4676,0,0,3.9,473.2
-synthetic,Gamma_fixed,36,0,0,0,0.0841,0.1052,0.0845,0.1056,0,20,13.3,305.9
-synthetic,CLAHE_fixed,36,0,0,0,0.2542,0.4788,0.2546,0.4788,14,10,10.3,476.1
-synthetic,Gamma_adaptive,36,0,0,0,0.0841,0.1052,0.0845,0.1056,0,20,43.0,298.2
-synthetic,CLAHE_noise_adaptive,36,0,0,0,0.2414,0.4966,0.2432,0.4971,20,9,112.8,534.3
-synthetic,L1_Fixed,36,0,0,0,0.0841,0.1052,0.0845,0.1056,0,20,47.7,299.0
-synthetic,L1_Gated,36,0,0,0,0.0841,0.1052,0.0845,0.1056,0,20,41.7,299.5
-synthetic,L1_Adaptive,36,0,0,0,0.0841,0.1052,0.0845,0.1056,0,20,66.9,297.9

@@ -1,8 +1,0 @@
-A neighborhood kitchen prints a checklist for volunteers who prepare meals each Friday. The
-first section lists ingredients and the number of portions required. Later sections describe
-cleaning tasks and storage temperatures. The coordinator checks each delivery against the list
-before cooking begins. Volunteers sometimes photograph the sheet in a hallway with poor
-lighting. Small letters near the bottom can become hard to distinguish from random spots. The
-paper remains the authoritative record when a digital copy is unclear. Keeping names,
-quantities, and punctuation intact helps the next shift continue the work. Changes to the menu
-are recorded on a separate sheet with a new date.

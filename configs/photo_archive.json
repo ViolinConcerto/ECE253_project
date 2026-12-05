@@ -1,0 +1,312 @@
+{
+  "archive": "data/pic.zip",
+  "sha256": "972a734f12582ddf872412744c1a5439f89e6dbb3f32fecf799d6f23bb21c56d",
+  "original_private_archive_sha256": "92cae3092f4c770028acc7cedd0b913488bea28c62f255bd770b8566f0167bb9",
+  "files": 60,
+  "evaluation_images": 55,
+  "setup_images": 5,
+  "metadata_policy": "JPEG EXIF contains orientation only; other EXIF, XMP, IPTC, comments and nonessential APP metadata removed. JFIF, ICC color profile and Adobe color transform segments retained. JPEG scan bytes are not recompressed.",
+  "pixel_verification": "All 60 oriented RGB arrays and all 55 normalized RGB arrays exactly match the private originals.",
+  "members": [
+    {
+      "path": "pic/IMG20261202182450.jpg",
+      "sha256": "df5f8ae8135257ab87b8e1d1da01b279bd7860b7f807323677cbc166c693ce3c",
+      "oriented_rgb_sha256": "2da0b14387fdff39d6e513619ea483d8dcd8d012c0e7dba439f92cadd32ddbd6"
+    },
+    {
+      "path": "pic/IMG20261202182516.jpg",
+      "sha256": "85b316a5fd4dc4be7e161416df2318d65ed8a2ea11f7fd8e1fd04b17d3b96f80",
+      "oriented_rgb_sha256": "27bce0c2390fa401336ee51e141bdf7a0ddecc23415186bb7895074f48ead50d"
+    },
+    {
+      "path": "pic/IMG_6444.JPG",
+      "sha256": "65b8d419447f6211216500b96a2431793fcb652a22a74d3d952d0b2e5f202824",
+      "oriented_rgb_sha256": "4f435313e2f1bc60ad87dca326035049ab50dbb7c21d173018e569eee006dcb5"
+    },
+    {
+      "path": "pic/IMG_6445.JPG",
+      "sha256": "959a643c3c9cb8be59f93302cad5bb4c212a28af22dceefb5af1ad2eeac89d1a",
+      "oriented_rgb_sha256": "c86dfd4f6e31a2bda1b7dda868b76761c684e4bd1d743ab3da104628eda773c0"
+    },
+    {
+      "path": "pic/IMG_6446.JPG",
+      "sha256": "3a1c5bc5e42a7b018219e9894a1ddb80fff999973984dab09931a2a0d6dcf826",
+      "oriented_rgb_sha256": "432a5445aa1dbca6c5dc33f44c9d7e27131bf1e377c5ba97305f320e5edf0a91"
+    },
+    {
+      "path": "pic/real_txt_img/1/blur.jpg",
+      "sha256": "faca5f4b89b2c11863582c5646e1bfa2610bb7ee8bf2092b33f05219793433a8",
+      "oriented_rgb_sha256": "aeecf389ade4922121d73dbaca1a6be2b9c742976c34d801a4592d3a7457654e"
+    },
+    {
+      "path": "pic/real_txt_img/1/blur_ll_sha.jpg",
+      "sha256": "de488b0b2135770bdc19592c5a8ef21a15a1c27929934c235d1668f9c6d77f83",
+      "oriented_rgb_sha256": "ac6f798cb11133f71313c734123af7f022657be140f2165e65f10e5ea31b7b75"
+    },
+    {
+      "path": "pic/real_txt_img/1/local_shadow.JPG",
+      "sha256": "db5d10aff27a9072f998bcc34801fffb3cdc02bd01b92e6b1fbc0fab1df32667",
+      "oriented_rgb_sha256": "8fb1e5598c827323067640aac61f19ef8213746718a9ae9c924670d086ec2ced"
+    },
+    {
+      "path": "pic/real_txt_img/1/low_light.JPG",
+      "sha256": "729023f699e16a64898a878e825476ae96350d654b7280efe41e4abe33db7299",
+      "oriented_rgb_sha256": "de03bd028ac67ea298bc47a2e34cb90a4d8f8372b6d17c7a49a29c6aebe41174"
+    },
+    {
+      "path": "pic/real_txt_img/1/normal.JPG",
+      "sha256": "046e63681387abc2bbd199a5045a637afd36f9840d134b1f2de1e5b5dd40b3a3",
+      "oriented_rgb_sha256": "386b37b68832e3ef630e3746b1e22ee07c05aa652e67f66b6c8676e6465feb70"
+    },
+    {
+      "path": "pic/real_txt_img/10/blur.jpg",
+      "sha256": "0e1fa04be3b1c0a3402ae7bdd88ddde74b471a59d5714781dec31273478dd25b",
+      "oriented_rgb_sha256": "8d8a4719b5122aafa2045ca3d778b478e313e5c31aac2617ebbb24eb2b4d395a"
+    },
+    {
+      "path": "pic/real_txt_img/10/blur_ll_sha.jpg",
+      "sha256": "adc850f7e82e22971a3f3548359d1f830b6bdfc4dee552b299dbb1bce23d5cd5",
+      "oriented_rgb_sha256": "e7044199946c3464aa1792ff7da5d7612efd8921d1119b0daae49b615c8d2fae"
+    },
+    {
+      "path": "pic/real_txt_img/10/low_light.JPG",
+      "sha256": "d924c79c71eda348b2719e1f9fc16a03d393aa60aa26c5930af50c06d0027046",
+      "oriented_rgb_sha256": "e224e177cc0a246b90c63cd953e6638083366ffd72204722e8bdd4027987da1f"
+    },
+    {
+      "path": "pic/real_txt_img/10/normal.JPG",
+      "sha256": "6ef85bc5eb7237f170fa930234a0b5cca284ed576fead9e02733c23d0868e985",
+      "oriented_rgb_sha256": "129e6425579134a13c9505f00237372095ac3403e4fe1f25fdb80a6f7a04a679"
+    },
+    {
+      "path": "pic/real_txt_img/10/shadow.JPG",
+      "sha256": "6eb623ce592f9adf3682c2e1b3c1ebb737f9d92741dc33035f8ac475205b1591",
+      "oriented_rgb_sha256": "e2eab66aad95d735401f8a053efa77e2a69ecc8a69ac134e95b12964c8184302"
+    },
+    {
+      "path": "pic/real_txt_img/11/blur.jpg",
+      "sha256": "dbb9f6e9c541d2fdefb3f4ee4fd30cd1ad53a2ca5c070f5809023b1c9e7b8c0e",
+      "oriented_rgb_sha256": "262279922450f62e7d773c305b69aae527c165b506086d62e4f41d61c44ffb9c"
+    },
+    {
+      "path": "pic/real_txt_img/11/blur_ll_sha.jpg",
+      "sha256": "f6d25a8af269ac2bcbcc446b3f47ace2c7689c4fb3c0b91ffa9a567bc9fd097b",
+      "oriented_rgb_sha256": "1cd687f59c4a44f4b685c15e586ac8dbb436ecf7ef2f2fd52406b836af5a7afc"
+    },
+    {
+      "path": "pic/real_txt_img/11/low_light.JPG",
+      "sha256": "73e3acdfdf289a8653e73ce1728801864b9ae28546fa8582721b52c0354cd2f7",
+      "oriented_rgb_sha256": "1eff6a722fb64fee2392c31c570e76aef3e403e82db46f64f6f6a298308b4499"
+    },
+    {
+      "path": "pic/real_txt_img/11/normal.JPG",
+      "sha256": "a8a85d72239aff3b2729b1a44f3ec4f6683875b8e40ba8f39d84b4da0c3432aa",
+      "oriented_rgb_sha256": "1f1b2bb77d79987762716a853b9691daf28de8eef53afee152bbb09e9fe4311a"
+    },
+    {
+      "path": "pic/real_txt_img/11/shadow.JPG",
+      "sha256": "36969c3b9a5bc29b789c23bbf6057065a1a64bcc3c9cebd145693ac5b9ff3b3e",
+      "oriented_rgb_sha256": "b7ba442929ad7f6971091352241579277399088522d0f00a9a1fc88a6b508f4d"
+    },
+    {
+      "path": "pic/real_txt_img/2/blur.jpg",
+      "sha256": "826a615a0a3794a51e2c6dcd4191109bf179ee3ae562b36220eb855f2d7e5e7a",
+      "oriented_rgb_sha256": "6f3518873d2ba6a383df4404bef6c7f42d98ce24c1c4c8051ddc91994f2500bb"
+    },
+    {
+      "path": "pic/real_txt_img/2/blur_ll_sha.jpg",
+      "sha256": "e92c3163c425f2b42899efcad938e4dc6b35e64ed0de449feabaeb28a4728c0a",
+      "oriented_rgb_sha256": "ac51a288cb63899d09e1fea9383ceb677e1ec20848da229ebd232c45c3d76a49"
+    },
+    {
+      "path": "pic/real_txt_img/2/low_lgiht.JPG",
+      "sha256": "1bdd7be6b84ed2721a5f58530966c74a712d736bc2b3c1e20ca364ed5fff22f6",
+      "oriented_rgb_sha256": "e62b0b1cfe9450ede87a9dc8e7119e67df1c6e441fb76901f71d8a31e4800cea"
+    },
+    {
+      "path": "pic/real_txt_img/2/normal.JPG",
+      "sha256": "764b0df00ea3e6876fe7584990fd987a7ae66b1be7f256fa9bf9d51fc1677bb0",
+      "oriented_rgb_sha256": "e88de6b28382107ccd267889d8553d9dff2ee0eadf1d04744303600a07252182"
+    },
+    {
+      "path": "pic/real_txt_img/2/shadow.JPG",
+      "sha256": "d0187d2e6fe9e867aaee2fd4728725a2027ab53884ec050e0072cb605d3e58eb",
+      "oriented_rgb_sha256": "6a528cd4016fd9d2d6a9e87f12f14b1621943d63853029a5d8743b19166459ae"
+    },
+    {
+      "path": "pic/real_txt_img/3/blur.jpg",
+      "sha256": "0689791dda02e1b8cb6f44f54c5d7b1daa1576dc4b493732484e4c42825348ab",
+      "oriented_rgb_sha256": "af008baaceb02def0982c4fea0d58417cd13090f21a9a7e29f6951c09cdb9507"
+    },
+    {
+      "path": "pic/real_txt_img/3/blur_ll_sha.jpg",
+      "sha256": "1bc251020f8a2292d7b72dbd22d44a52ca0bb59ad92981bf8bde0b1e8148026e",
+      "oriented_rgb_sha256": "b8cafc28febdec3892da01a09295674eb1dcaf66254b30c71fb5bf839616a757"
+    },
+    {
+      "path": "pic/real_txt_img/3/low_light.JPG",
+      "sha256": "a39ee01b01df41ff25a07cabf7517e6cf7ec55a6bde8ef09801b5aa7018a8e0a",
+      "oriented_rgb_sha256": "fbc84103e40f45e3bf8c932e40762f679ac5a7f653569cacd9b9c41ebde5eff2"
+    },
+    {
+      "path": "pic/real_txt_img/3/normal.JPG",
+      "sha256": "f5a66584dd89313f77c324ed6fc599e2759aafcb0552d59a19b602fb3dcdb57c",
+      "oriented_rgb_sha256": "831a4d58af4121d6a0045e3b4f28025f06116bc60922475133525a7afab7744f"
+    },
+    {
+      "path": "pic/real_txt_img/3/shadow.JPG",
+      "sha256": "64e67f86080e7291506a6a4dc94c9625526fdf8161105eae7ceb6d92a823ceea",
+      "oriented_rgb_sha256": "b4508016048eb6fe7004ca9987371cce6097e08270101e7ece9059b2a4b53225"
+    },
+    {
+      "path": "pic/real_txt_img/4/blur.jpg",
+      "sha256": "e9758b88819372de2c67735a92eb12833eb9b01b93168ed908801e535350a480",
+      "oriented_rgb_sha256": "48b8b536015a28afa517ab79fba7c2737b801fd7d9a1c2926f8bdf51f6139a4b"
+    },
+    {
+      "path": "pic/real_txt_img/4/blur_ll_sha.jpg",
+      "sha256": "f1abb3ad23f231f101d699788e7e3ed83cf5fb751d58b8c8f3c9a10f7176f793",
+      "oriented_rgb_sha256": "c7a2f317a7f4f4c23e3833ca87af400b43edf95cf4f4f41379c519dc3d1f350e"
+    },
+    {
+      "path": "pic/real_txt_img/4/low_light.JPG",
+      "sha256": "0f149d9face6ab4ba4a456ee0912090fcc1948ed0976365a7748caef759d802b",
+      "oriented_rgb_sha256": "53d38a1f6adceda8b03d96ac25992e0c5c2fef4179d34eff0f7d8b376cb3b1dc"
+    },
+    {
+      "path": "pic/real_txt_img/4/normal.JPG",
+      "sha256": "ca4e2a310e1af9c604e28424311e708bd37da5bf11e057314e49ce4cdc8a9a8f",
+      "oriented_rgb_sha256": "f38536b401051d6ebbf1fc34ed6781b0d5060681ddf6d75a6078a423b49a35a9"
+    },
+    {
+      "path": "pic/real_txt_img/4/shadow.JPG",
+      "sha256": "a12b40b5ed43941301ab2f0598096458a52ff5e5ae16058a0a4f455816b98b1a",
+      "oriented_rgb_sha256": "d6aac13cb5141ec95e2ee5535ea9063153fa059f603d4ac1cf61eb9f82043843"
+    },
+    {
+      "path": "pic/real_txt_img/5/blur.jpg",
+      "sha256": "779b6d511f43188ba31989c508583d09971a577a167d42df13d9c3f1a043b0c9",
+      "oriented_rgb_sha256": "61dd67961aa732e45d488a9b34eed4bc079519301cac87fef6c2635165532af7"
+    },
+    {
+      "path": "pic/real_txt_img/5/blur_ll_sha.jpg",
+      "sha256": "bc18accaee0563860e3618349063d419dccb02973698885b00fe01c264b0e7b7",
+      "oriented_rgb_sha256": "448762d60c513faee4e34a68a497b896dbadd43c513f3593e237478e6879b5ca"
+    },
+    {
+      "path": "pic/real_txt_img/5/low_light.JPG",
+      "sha256": "f989bff8c67cf696660cc9d4e750e015b056228d828f3f6cbd0d4f80c6ae9192",
+      "oriented_rgb_sha256": "0382adf257edbbdba3e3902b315f94d89921a8df1de983c1e521fad16d67fe33"
+    },
+    {
+      "path": "pic/real_txt_img/5/normal.JPG",
+      "sha256": "90fa38e657bac7c9a73730ebae504aac1867d7c92e1ede9e4a4a19b6cc7ae07d",
+      "oriented_rgb_sha256": "fb7fd10bb3a1a9fa46d96d0ddf9178c23776227f9dceed595e0cd611e799feba"
+    },
+    {
+      "path": "pic/real_txt_img/5/shadow.JPG",
+      "sha256": "c593b7d05d93a4aaf9b4a96d500f4589ba5b16a46a6c419540b095b632458ee2",
+      "oriented_rgb_sha256": "237199e2d8c541c3337e396a75b5e3e9bdc9c50a1565ce0e0baf031b73b379e4"
+    },
+    {
+      "path": "pic/real_txt_img/6/blur.jpg",
+      "sha256": "f556c77d4bc2188efb9b98959926092d2a0a15ecc17256f2462c0d2983582b4a",
+      "oriented_rgb_sha256": "e163bbc51101eaefdc7f136bfeab39c63ee0ef6317633317e0ba663a65d22f73"
+    },
+    {
+      "path": "pic/real_txt_img/6/blur_ll_sha.jpg",
+      "sha256": "c022943485bff844919af998e255e05f29363404afd7f84abe122cc6e791fc72",
+      "oriented_rgb_sha256": "956d388fe296d770ff98b9468449c344622f9360d891b6bfe056002c433234f3"
+    },
+    {
+      "path": "pic/real_txt_img/6/low_light.JPG",
+      "sha256": "ad4a3cc81f9afe813942b277e23adef53749b442c03051fd4f3c5384892a5527",
+      "oriented_rgb_sha256": "19a4d67510af014b0851d03f9b54049f6c659b6fe8c62ee56140ea82c5ea785c"
+    },
+    {
+      "path": "pic/real_txt_img/6/normal.JPG",
+      "sha256": "84337203d1a0611531f37206a3dec8a14977d1aa1243e2e1bbcc53b173f3f06d",
+      "oriented_rgb_sha256": "3fab0d0d1f7b50ae114da3cedbc65fe6bb977b8eee2deb5f69e3757eb4ec3358"
+    },
+    {
+      "path": "pic/real_txt_img/6/shadow.JPG",
+      "sha256": "198cbb1d9748be12f61f3d52d1adeb887ee53360691de475b8eb1227761e6f43",
+      "oriented_rgb_sha256": "6eefcd7bc497dc1d258c41647a3a2f65cfcb3e1a9f7239b699e08c31b512aeb2"
+    },
+    {
+      "path": "pic/real_txt_img/7/blur.jpg",
+      "sha256": "f3354d2b4a05a4b9277025b811fd885d36bf5801f6f6b63c1259d2c2cb259f17",
+      "oriented_rgb_sha256": "d84aeeaf67cfb5b281972a3e09603a790028238045c12bc8b5d9dd15ba1a6d00"
+    },
+    {
+      "path": "pic/real_txt_img/7/blur_ll_sha.jpg",
+      "sha256": "4efb64d0188af7e10003286babe2ef25b8a69d9982db8b0b60fac04df852c9dc",
+      "oriented_rgb_sha256": "db4aea05ab51f4cde853155bd78334938a8a29bff080f572010cb91d2f96a051"
+    },
+    {
+      "path": "pic/real_txt_img/7/low_light.JPG",
+      "sha256": "28f7b1f48fa31e6380023fc561fbbb087ca08686072c88dd9086bd2b855e8e08",
+      "oriented_rgb_sha256": "a391c2fd1f54dd2467f0162ef0ce35c7cf32aa93907f6760c8ab522e7086aec2"
+    },
+    {
+      "path": "pic/real_txt_img/7/normal.JPG",
+      "sha256": "31778f9936351dfea706c46057782dc28d129a8920a7e0af1f5e9482eee7026f",
+      "oriented_rgb_sha256": "ee1c70dbfc4e92f87b82bb29863cab8b1931176e7ecd7d8683d70c7278e9db59"
+    },
+    {
+      "path": "pic/real_txt_img/7/shadow.JPG",
+      "sha256": "b1af827bc4ca038518f6a56adeb81c658593a52f24e846d56ff483290a319914",
+      "oriented_rgb_sha256": "01e4e3a718fd026e3a030356b4fbeeee42e2089c3a38f2f0dc34471b131932d6"
+    },
+    {
+      "path": "pic/real_txt_img/8/blur.jpg",
+      "sha256": "eab5b495262f602405cb781131c888b4918112e271cbc1ea1b550527a81f1199",
+      "oriented_rgb_sha256": "8f9b89f25b1ea26b7ffe7749347a3c0f57aaff876d7d1aad8acea0f8774baf94"
+    },
+    {
+      "path": "pic/real_txt_img/8/blur_ll_sha.jpg",
+      "sha256": "2d0ec7d0db51f9b901630628a94cef357f2a4107a883eee313f937865693f8d1",
+      "oriented_rgb_sha256": "76b1cdc5f0bea8d24cb610be3a382d39261ea5cdc01a3c01ac880f0436fcaa1a"
+    },
+    {
+      "path": "pic/real_txt_img/8/low_light.JPG",
+      "sha256": "85e2f9078dd8b81f743581028609e43557ad58e347b10a3cac6bfb26a35c2291",
+      "oriented_rgb_sha256": "aee7405744da811e5eb12d61662b76dfd4488b28d03d83ac2d9477a76202c159"
+    },
+    {
+      "path": "pic/real_txt_img/8/normal.JPG",
+      "sha256": "36d66b704c5b7461dbab5907177c1da46107a14b224a8f85b4ee3ad191e1b3cb",
+      "oriented_rgb_sha256": "3f21ecd559c81c0ce7238bb496c01330f1a40c9dcc325240b554f90e99f6137a"
+    },
+    {
+      "path": "pic/real_txt_img/8/shadow.JPG",
+      "sha256": "adde9352bceb96e55036f5fa93289864691f63ceb9ed028b8f7d339573f6c793",
+      "oriented_rgb_sha256": "d9aa733c4399c6d2fa6af9b0382fcec911857a4a086ffe3c3ecb7c0f22e30d63"
+    },
+    {
+      "path": "pic/real_txt_img/9/blur.jpg",
+      "sha256": "af8426ecfee389aba1938338ed71e7dea6408a6a6d9fca25be5eda6cfd997a4b",
+      "oriented_rgb_sha256": "36bac50ff2ad373e6c782689b34e8e4ee495938d0236646fb67fea37cbf630a5"
+    },
+    {
+      "path": "pic/real_txt_img/9/blur_ll_sha.jpg",
+      "sha256": "e39166399a9d53f8267cfbfb5f69c1f937f8d0f08043ad2e2d50b913222decd5",
+      "oriented_rgb_sha256": "3497df3100ad54f78e5b09f4128dd0f4b882a46834638edda1208c8a46410ebc"
+    },
+    {
+      "path": "pic/real_txt_img/9/low_light.JPG",
+      "sha256": "7ad10da3bd993d272ca6ee0a00a65d3d2bca61860efb645541710f95bd0c65cb",
+      "oriented_rgb_sha256": "f480c0bfabb5d3cbace852ddf997b0d8a23c87a9e13ba7ee61f102d20468ec61"
+    },
+    {
+      "path": "pic/real_txt_img/9/normal.JPG",
+      "sha256": "27b0aea31f14e8623281a18ed01d9be9b4eb7b63013ec4a2b5752db01a1f08c8",
+      "oriented_rgb_sha256": "5f4b556212d754c0f7ce0323102d763ed5570f75db1cea7b05a9a0aef0f71e0b"
+    },
+    {
+      "path": "pic/real_txt_img/9/shadow.JPG",
+      "sha256": "209af98fa13d8c2e24e3fcba1e5346471c847edad500f4dfc38eb847f13bd882",
+      "oriented_rgb_sha256": "40ac53b7899cad2af77c7ebfb23ddc4ccb9ffcde94798bed44f5f44cecffe211"
+    }
+  ]
+}

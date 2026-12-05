@@ -1,2 +1,0 @@
-image_id,page_id,source,condition,split,method,method_label,params,status,cer,wer,char_edits,ref_chars,hyp_chars,word_edits,ref_words,hyp_words,delta_cer_vs_untreated,delta_wer_vs_untreated,method_wall_ms,method_cpu_ms,ocr_wall_ms,prepared_image,ocr_text
-syn_p001_clear,syn_p001,synthetic,clear,pilot,untreated,untreated,{},ok,0.001130,0.007194,1,885,885,1,139,139,0.000000,0.000000,41.8,34.7,1447.4,prepared/syn_p001_clear__untreated.png,ocr/syn_p001_clear__untreated.txt

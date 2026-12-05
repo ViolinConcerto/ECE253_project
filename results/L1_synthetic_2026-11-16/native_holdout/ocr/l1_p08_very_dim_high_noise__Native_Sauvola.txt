@@ -1,7 +1,0 @@
-= A botanical garden keeps pritted descriptions of plants ina small research greenhouse The labelstecord the
-| species, planting date, and preferred watering schedule. Visitors mey photograph the descriptions forlater =
-| feeding. On cloudy afternoons the available light is low even when the text appears clear to a person nearby,
-| Photographs can centein dark backgrounds and visible noise around thin characters. The garden stafi maintain,
-_ | verified text for each description, They use those references to check the accliracy Of digital records.Good
-| © yesults should preserve unfamiliar names as carefully as common words. The study keeps difficult examples
-father than removing them alter ertors ae diccnvered, 7

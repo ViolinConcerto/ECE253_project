@@ -1,0 +1,33 @@
+{
+  "source": "User-supplied capture and editing description, 2026-12-05",
+  "reporting_archive": "data/pic.zip",
+  "excerpts": 11,
+  "conditions_per_excerpt": 5,
+  "evaluated_images": 55,
+  "camera": "iPhone 13 Pro",
+  "camera_choice": "The initially planned camera lens/working-distance setup was unsuitable, so the team used a smartphone instead.",
+  "normal": "Photograph under the better-lit setup, with three desk lamps available.",
+  "low_light": "Turn off the three desk lamps for capture.",
+  "shadow": "Use a badminton shuttlecock tube to cast a shadow during capture.",
+  "blur": {
+    "creation": "Lightroom editing of a phone photograph",
+    "settings_as_reported": {
+      "Texture": -100,
+      "Clarity": -100,
+      "Sharpness": -100,
+      "Lens Blur": 5
+    },
+    "parameter_units": "Editor slider values, not a measured optical PSF or pixel radius"
+  },
+  "compound": "Combine low-light capture, tube-cast shadow and the reported Lightroom blur editing.",
+  "setup_photographs": "Five supplied scene/setup images are excluded from OCR evaluation.",
+  "not_recorded": [
+    "Exact illuminance and lamp locations",
+    "Exact phone-to-page distance and viewing angle",
+    "Exact spatial shadow geometry",
+    "Calibrated blur PSF",
+    "Precise editing operation order and whether the slider labeled Sharpness is a global or local control"
+  ],
+  "interpretation": "Photographic-source transfer benchmark with physically captured illumination/shadows and digitally edited blur; it does not independently validate optical camera defocus or motion blur.",
+  "human_transcript_signoff": false
+}

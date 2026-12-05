@@ -1,9 +1,0 @@
-An engineering team records water temperatures at several points along a cooling pipe.
-
-_ Every measurement includes a location code, a time, and the instrument setting. The
-printed instructions explain how long to wait before reading the display. Students work in — on
-- . pairs so one person can hold the probe while the other writes the result. At the end of the - oS
-
-~ session they photograph the worksheet for their report. A weak ceiling lamp can make oe oS
-- the smaller labels difficult to read. Accurate copies must preserve decimal pointsand :
-oo. ee a ee

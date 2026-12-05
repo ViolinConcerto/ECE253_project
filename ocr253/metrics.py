@@ -1,4 +1,4 @@
-"""Text normalization and CER/WER (E1).
+"""Text normalization and CER/WER.
 
 Normalization (applied identically to the reference and the OCR output):
   1. Unicode NFKC (e.g. the ligature "ﬁ" -> "fi", NBSP -> space, fullwidth -> ASCII).
@@ -49,7 +49,9 @@ def edit_distance(a: Sequence, b: Sequence) -> int:
             sub = prev[j - 1] + (ca != cb)
             dele = prev[j] + 1
             ins = cur[j - 1] + 1
-            cur_append(sub if sub < dele and sub < ins else (dele if dele < ins else ins))
+            cur_append(
+                sub if sub < dele and sub < ins else (dele if dele < ins else ins)
+            )
         prev = cur
     return prev[-1]
 
@@ -76,14 +78,62 @@ def score(reference: str, hypothesis: str) -> Dict[str, float]:
 
 
 def main(argv=None) -> None:
-    ap = argparse.ArgumentParser(description="Score an OCR text file against a reference.")
-    ap.add_argument("--ref", required=True, type=Path, help="reference transcript (UTF-8)")
+    ap = argparse.ArgumentParser(
+        description="Score an OCR text file against a reference."
+    )
+    ap.add_argument(
+        "--ref", required=True, type=Path, help="reference transcript (UTF-8)"
+    )
     ap.add_argument("--hyp", required=True, type=Path, help="OCR output (UTF-8)")
     args = ap.parse_args(argv)
-    result = score(args.ref.read_text(encoding="utf-8"), args.hyp.read_text(encoding="utf-8"))
+    result = score(
+        args.ref.read_text(encoding="utf-8"), args.hyp.read_text(encoding="utf-8")
+    )
     result["normalization"] = NORMALIZATION
     print(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":
     main()
+
+
+def distance(reference, hypothesis):
+    """Exact bit-vector Levenshtein; checked against edit_distance dynamic programming."""
+    if not reference:
+        return len(hypothesis)
+    masks = {}
+    for index, token in enumerate(reference):
+        masks[token] = masks.get(token, 0) | (1 << index)
+    mask = (1 << len(reference)) - 1
+    top = 1 << (len(reference) - 1)
+    positive, negative, edits = mask, 0, len(reference)
+    for token in hypothesis:
+        equal = masks.get(token, 0)
+        vertical = equal | negative
+        horizontal = (((equal & positive) + positive) ^ positive) | equal
+        plus = negative | ~(horizontal | positive)
+        minus = positive & horizontal
+        edits += int(bool(plus & top)) - int(bool(minus & top))
+        plus = ((plus << 1) | 1) & mask
+        minus = (minus << 1) & mask
+        positive = (minus | ~(vertical | plus)) & mask
+        negative = plus & vertical
+    return edits
+
+
+def exact_score(reference, hypothesis):
+    r, h = normalize_text(reference), normalize_text(hypothesis)
+    if not r:
+        raise ValueError("empty normalized reference")
+    rw, hw = r.split(), h.split()
+    ce, we = distance(r, h), distance(rw, hw)
+    return dict(
+        cer=ce / len(r),
+        wer=we / len(rw),
+        char_edits=ce,
+        ref_chars=len(r),
+        hyp_chars=len(h),
+        word_edits=we,
+        ref_words=len(rw),
+        hyp_words=len(hw),
+    )

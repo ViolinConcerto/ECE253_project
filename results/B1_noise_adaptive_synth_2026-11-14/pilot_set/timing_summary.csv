@@ -1,9 +1,0 @@
-method_label,n_images,n_runs,median_min_method_wall_ms,median_min_method_cpu_ms,median_min_ocr_wall_ms
-untreated,6,3,11.8,11.8,435.3
-unsharp,6,3,131.4,131.4,410.3
-unsharp_edge,6,3,385.5,381.7,417.6
-wiener_fixed,6,3,225.4,225.4,411.5
-wiener_edge,6,3,523.9,519.8,416.8
-wiener_edge_auto,6,3,720.0,720.0,418.4
-wiener_known_psf,5,3,253.6,222.8,416.7
-wiener_known_auto,5,3,401.9,401.9,414.9

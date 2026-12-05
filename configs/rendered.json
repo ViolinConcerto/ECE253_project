@@ -1,0 +1,430 @@
+{
+  "pages": [
+    {
+      "page_id": "u_p01",
+      "split": "dev",
+      "font": "data/fonts/DejaVuSerif.ttf",
+      "font_sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+      "font_size": 22,
+      "width": 1200,
+      "margin": 64,
+      "source_text": "A bicycle workshop keeps a service card for every machine left overnight. The mechanic records the frame number, checks the brakes, and measures the tire pressure before beginning a repair. Replacement parts are listed beside their prices so the customer can review the total. A second mechanic signs the card after a short test ride. The office photographs completed cards before placing them in monthly folders. These copies help answer questions about earlier repairs and identify parts covered by a warranty. Small numbers and punctuation must remain readable because an incorrect size can lead to an unsuitable replacement. The paper card is retained whenever a digital entry needs checking.",
+      "transcript_sha256": "dfc5b0e5ccc56fcb17feddb3109be176a65183ca3883ab0fbb0dc3e729fe562d",
+      "clean_sha256": "185126dd287e291a412e3641688682e2e6307ef2eb854ec85d1a0d078c4efe04"
+    },
+    {
+      "page_id": "u_p02",
+      "split": "dev",
+      "font": "data/fonts/DejaVuSans.ttf",
+      "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "font_size": 22,
+      "width": 1200,
+      "margin": 64,
+      "source_text": "The school planetarium prepares a printed program for each visiting class. It lists the starting time, room number, demonstration topics, and names of the supervising teachers. Students first learn how to find north before discussing the changing positions of the planets. A volunteer checks the projector settings against a short instruction sheet. After the session, staff record equipment faults and collect suggestions for the next visit. Photographs of the forms allow the coordinator to review them from another building. Accurate dates are useful when the same class returns later in the year. Every correction is checked against the original sheet before the attendance register is updated.",
+      "transcript_sha256": "59c13828b019a08282af137b3bf243a7962bb5fa379b2d9025c091d5cbd043d6",
+      "clean_sha256": "d95daa47387b6b9c00bb8e730a4103eac6058fcfa2a7d45053cd0aa889323847"
+    },
+    {
+      "page_id": "u_p03",
+      "split": "dev",
+      "font": "data/fonts/DejaVuSerif.ttf",
+      "font_sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+      "font_size": 34,
+      "width": 1800,
+      "margin": 96,
+      "source_text": "A textile laboratory labels fabric samples before testing their resistance to water. Each label identifies the supplier, batch number, treatment temperature, and date received. An assistant arranges the pieces on numbered trays and copies the measurements onto a printed worksheet. The supervisor checks that all values use the same units before comparing the results. At the end of the afternoon the worksheets are photographed for an internal report. A missing decimal point can change an otherwise reasonable measurement into an impossible value. Staff therefore preserve the paper sheets alongside the image files. The archive also records which instrument was used and when its calibration was last checked.",
+      "transcript_sha256": "3ff2371b6818fee97acca8579a187264dbaa460addb95b5f3e6aa34aee98d515",
+      "clean_sha256": "f5e3a5d70f91e7b6310797c3f3da67a0a68538a212febca876f7e89b04db43f1"
+    },
+    {
+      "page_id": "u_p04",
+      "split": "dev",
+      "font": "data/fonts/DejaVuSans.ttf",
+      "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "font_size": 34,
+      "width": 1800,
+      "margin": 96,
+      "source_text": "A mountain bus operator posts a weekly inspection list inside the maintenance garage. Drivers check the lights, emergency exits, mirrors, and passenger seats before the first departure. They write a brief note whenever a component requires attention. The evening team photographs each list and compares it with the repairs entered in the workshop register. Route numbers distinguish vehicles that serve different villages, while dates identify repeated faults. Clear text makes it easier to notice a problem before it becomes serious. The manager asks a second reader to verify uncertain entries. Original sheets remain available until the scheduled inspection has been completed and the vehicle is returned to service.",
+      "transcript_sha256": "d8dc9589df3439d09cc4018a5bed62baaa95df0fc57c4d035b876ec67cb04002",
+      "clean_sha256": "a2c2e6b54081a0f8687e52fa3d932a75497ed4b15b8316c93cb2b49eff0b8aef"
+    },
+    {
+      "page_id": "u_p05",
+      "split": "holdout",
+      "font": "data/fonts/DejaVuSerif.ttf",
+      "font_sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+      "font_size": 22,
+      "width": 1200,
+      "margin": 64,
+      "source_text": "The municipal seed exchange prepares a printed inventory at the beginning of each season. Every packet receives a code that links its plant name, collection date, storage location, and estimated quantity. Volunteers count the packets before opening the exchange to visitors. A coordinator checks donated material and adds a short note when information is missing. Photographs preserve the inventory while the paper copy travels between the storage room and the front desk. Similar names make accurate recognition especially useful. A single incorrect digit may identify a different shelf or year. The team reviews uncertain text against the original sheet before issuing replacement labels for the remaining packets.",
+      "transcript_sha256": "cde29f64f774fc79b394570836351ae3361243b56f5271d850d59982cfe084d2",
+      "clean_sha256": "be50c87006f7d4b5bf822f550cf08797908823e936af8f63253fbe3faa7b7458"
+    },
+    {
+      "page_id": "u_p06",
+      "split": "holdout",
+      "font": "data/fonts/DejaVuSans.ttf",
+      "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "font_size": 22,
+      "width": 1200,
+      "margin": 64,
+      "source_text": "A ceramics studio tracks the contents of each kiln with a separate loading sheet. The sheet lists the shelf position, clay type, glaze code, and name of the person who made the object. Before heating begins, an instructor checks that the pieces have enough space around them. The final temperature and cooling schedule are recorded after the firing cycle. Photographs help students compare their work with earlier batches without handling the paper archive. Codes and decimal values need careful checking because similar glazes can behave differently. The studio keeps the original loading sheets for future reference and marks any unreadable entry for discussion at the next class.",
+      "transcript_sha256": "c2fa0b2c0b87ea73baf86e2b11bfd820b71ffb6799cf3281f6b065369991209a",
+      "clean_sha256": "b1a82058eec794c1c39807987ef0f8bf63d39623599b594a3a0c6deee2f95636"
+    },
+    {
+      "page_id": "u_p07",
+      "split": "holdout",
+      "font": "data/fonts/DejaVuSerif.ttf",
+      "font_sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+      "font_size": 28,
+      "width": 1500,
+      "margin": 80,
+      "source_text": "The harbor office checks its radio equipment at the start of every shift. An operator records the channel number, signal strength, battery status, and time of the test on a printed form. Another operator confirms that the emergency instructions are visible beside the control panel. Completed forms are photographed and sent to the maintenance desk before being filed. These records help distinguish an equipment fault from a temporary problem with reception. Clear labels are essential when several units have similar identification codes. The supervisor reviews doubtful readings against the original paper. No value is changed until the person responsible for the test has confirmed the correction.",
+      "transcript_sha256": "386f6c87680bb7b93fa766b62ab5ae66f09e833e25346befb0dc22a8859a7f57",
+      "clean_sha256": "a77bc02823c2e21dc379b1fe242bd2c8539beb33fc67f4eb0681cc9762600111"
+    },
+    {
+      "page_id": "u_p08",
+      "split": "holdout",
+      "font": "data/fonts/DejaVuSans.ttf",
+      "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "font_size": 28,
+      "width": 1500,
+      "margin": 80,
+      "source_text": "A language center lends listening equipment to small study groups during the week. Staff prepare a checkout form containing the headset number, room assignment, collection time, and expected return time. Borrowers read the cleaning instructions before signing the bottom line. At closing time, an assistant compares the returned items with the printed list and notes any damage. Photographs allow the coordinator to prepare the following schedule from home. Accurate text prevents the same headset from being assigned to two groups. The original forms remain in a drawer until all entries have been checked. Uncertain names or numbers are verified before the monthly summary is prepared.",
+      "transcript_sha256": "f419eb9757164768aa566eadde466ef58453ac73caba0def3b4790024ab31c4d",
+      "clean_sha256": "68ab6e94666c752050c091e024755dafb6391d4e66cb2fd91cc5a937da5f2f84"
+    },
+    {
+      "page_id": "u_p09",
+      "split": "holdout",
+      "font": "data/fonts/DejaVuSerif.ttf",
+      "font_sha256": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+      "font_size": 34,
+      "width": 1800,
+      "margin": 96,
+      "source_text": "An ecological survey team marks sample containers with printed identification labels. A field assistant records the site code, collection time, container number, and planned laboratory test on a checklist. The team checks the list before leaving each location so missing samples can be found immediately. At the station, photographs of the checklists accompany the containers to the laboratory. Clear dates and codes help maintain the connection between a measurement and its source. The laboratory clerk compares every uncertain entry with the paper record. Original sheets are stored in order of collection date, while digital copies support searches across several trips during the same research season.",
+      "transcript_sha256": "c6f4c2a928e90038d4cad9b3d89ce59c96be20845f4f4045276f690ee6aadb0e",
+      "clean_sha256": "4a254790fda7129bc3e14c811b7890e1cc8fdb5386c5753600ff4873759b3ded"
+    },
+    {
+      "page_id": "u_p10",
+      "split": "holdout",
+      "font": "data/fonts/DejaVuSans.ttf",
+      "font_sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "font_size": 34,
+      "width": 1800,
+      "margin": 96,
+      "source_text": "A print shop records adjustments made to its binding equipment on a daily worksheet. The first section identifies the machine and the order being processed. Later sections list paper thickness, temperature, pressure, and the number of copies checked. An operator measures a sample before beginning the full run and signs the sheet when the result is acceptable. The office photographs completed worksheets to help investigate questions about earlier orders. Reliable text recognition preserves small units and product codes that are easy to confuse. The original page stays with the order until delivery is confirmed. Any doubtful measurement is reviewed before the equipment settings are reused.",
+      "transcript_sha256": "95fd044e9bd2bae36d463ca170d29f406467a409bb9eb4d671122b46609b06e5",
+      "clean_sha256": "6a1f8be1bfdc204986f3e5d6e93b7e48bca04e66fdce0f82b1fa7c59e73242f2"
+    }
+  ],
+  "conditions": [
+    {
+      "gain": 1,
+      "name": "normal",
+      "noise": 2,
+      "psf": null,
+      "shadow": 0
+    },
+    {
+      "gain": 0.2,
+      "name": "dim",
+      "noise": 2,
+      "psf": null,
+      "shadow": 0
+    },
+    {
+      "gain": 0.06,
+      "name": "very_dim",
+      "noise": 3,
+      "psf": null,
+      "shadow": 0
+    },
+    {
+      "gain": 0.2,
+      "name": "dim_high_noise",
+      "noise": 8,
+      "psf": null,
+      "shadow": 0
+    },
+    {
+      "gain": 0.06,
+      "name": "very_dim_high_noise",
+      "noise": 6,
+      "psf": null,
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "mild_shadow",
+      "noise": 2,
+      "psf": null,
+      "shadow": 0.35
+    },
+    {
+      "gain": 1,
+      "name": "strong_shadow",
+      "noise": 2,
+      "psf": null,
+      "shadow": 0.78
+    },
+    {
+      "gain": 1,
+      "name": "defocus_r3_noise6",
+      "noise": 6,
+      "psf": {
+        "radius": 3,
+        "type": "disk"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "defocus_r3_noise12",
+      "noise": 12,
+      "psf": {
+        "radius": 3,
+        "type": "disk"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "defocus_r5_noise6",
+      "noise": 6,
+      "psf": {
+        "radius": 5,
+        "type": "disk"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "defocus_r5_noise12",
+      "noise": 12,
+      "psf": {
+        "radius": 5,
+        "type": "disk"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l9_a0",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 0,
+        "length": 9,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l15_a0",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 0,
+        "length": 15,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l21_a0",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 0,
+        "length": 21,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l9_a45",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 45,
+        "length": 9,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l15_a45",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 45,
+        "length": 15,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l21_a45",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 45,
+        "length": 21,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l9_a90",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 90,
+        "length": 9,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l15_a90",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 90,
+        "length": 15,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l21_a90",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 90,
+        "length": 21,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l9_a135",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 135,
+        "length": 9,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l15_a135",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 135,
+        "length": 15,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "motion_l21_a135",
+      "noise": 10,
+      "psf": {
+        "angle_deg": 135,
+        "length": 21,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 0.2,
+      "name": "dim_shadow",
+      "noise": 2,
+      "psf": null,
+      "shadow": 0.55
+    },
+    {
+      "gain": 0.2,
+      "name": "dim_defocus",
+      "noise": 4,
+      "psf": {
+        "radius": 3,
+        "type": "disk"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "shadow_defocus",
+      "noise": 2,
+      "psf": {
+        "radius": 3,
+        "type": "disk"
+      },
+      "shadow": 0.65
+    },
+    {
+      "gain": 0.2,
+      "name": "dim_motion",
+      "noise": 4,
+      "psf": {
+        "angle_deg": 45,
+        "length": 15,
+        "type": "motion"
+      },
+      "shadow": 0
+    },
+    {
+      "gain": 1,
+      "name": "shadow_motion",
+      "noise": 2,
+      "psf": {
+        "angle_deg": 45,
+        "length": 15,
+        "type": "motion"
+      },
+      "shadow": 0.65
+    },
+    {
+      "gain": 0.2,
+      "name": "dim_shadow_defocus",
+      "noise": 4,
+      "psf": {
+        "radius": 3,
+        "type": "disk"
+      },
+      "shadow": 0.55
+    },
+    {
+      "gain": 0.2,
+      "name": "dim_shadow_motion",
+      "noise": 4,
+      "psf": {
+        "angle_deg": 45,
+        "length": 15,
+        "type": "motion"
+      },
+      "shadow": 0.55
+    }
+  ],
+  "geometry_seed": 253190,
+  "condition_seed": 25322000,
+  "poisson_scale": 4000,
+  "paper_rgb": [
+    238,
+    234,
+    226
+  ],
+  "ink_rgb": [
+    32,
+    30,
+    36
+  ]
+}

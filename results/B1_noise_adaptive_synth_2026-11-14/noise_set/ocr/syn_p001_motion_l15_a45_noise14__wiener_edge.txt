@@ -1,8 +1,0 @@
-___ Mobile phones have become the most common way to capture printed documents, butthe =
-___ photographs they produce are rarely ideal. A page may be lit by a single desk lamp, partly covered
-by the shadow of a hand, or blurred because the camera moved during along exposure. Optical ==
-___ gortection, contrast-limited histogram equalization, shadow removal, binarization, unsharp masking,
-and Wiener deconvolution. Every method is scored with the same pipeline: the image is cropped,
-converted to grayscale, passed to the recognizer, and compared with a verified transcript. We report
-the character error rate (CER) and the word error rate (WER) for 24 pages and 240 photographs
-eee CC r.rrrrr—“_siCisisS

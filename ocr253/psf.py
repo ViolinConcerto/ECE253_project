@@ -1,4 +1,4 @@
-"""Point-spread functions and FFT convolution / Wiener deconvolution (B1).
+"""Point-spread functions and FFT convolution / Wiener deconvolution.
 
 Conventions
   * PSFs are odd-sized, centered, non-negative and sum to 1.
@@ -31,7 +31,7 @@ def disk_psf(radius: float, supersample: int = 8) -> np.ndarray:
     n = 2 * half + 1
     u = (np.arange(n * supersample) + 0.5) / supersample - 0.5 - half
     uu, vv = np.meshgrid(u, u, indexing="xy")
-    inside = (uu ** 2 + vv ** 2 <= r * r).astype(np.float64)
+    inside = (uu**2 + vv**2 <= r * r).astype(np.float64)
     k = inside.reshape(n, supersample, n, supersample).mean(axis=(1, 3))
     return k / k.sum()
 
@@ -67,7 +67,7 @@ def gaussian_kernel(sigma: float) -> np.ndarray:
         return delta_psf()
     half = int(math.ceil(3.0 * s))
     x = np.arange(-half, half + 1, dtype=np.float64)
-    g = np.exp(-(x ** 2) / (2.0 * s * s))
+    g = np.exp(-(x**2) / (2.0 * s * s))
     k = np.outer(g, g)
     return k / k.sum()
 
@@ -107,7 +107,9 @@ def convolve(img: np.ndarray, psf: np.ndarray) -> np.ndarray:
         return img.astype(np.float64) * float(psf[0, 0])
     pad = _pad_width(psf)
     padded = np.pad(img.astype(np.float64), pad, mode="symmetric")
-    out = np.fft.irfft2(np.fft.rfft2(padded) * psf2otf(psf, padded.shape), s=padded.shape)
+    out = np.fft.irfft2(
+        np.fft.rfft2(padded) * psf2otf(psf, padded.shape), s=padded.shape
+    )
     return out[pad:-pad, pad:-pad]
 
 
@@ -125,8 +127,7 @@ def wiener_deconvolve(img: np.ndarray, psf: np.ndarray, K: float) -> np.ndarray:
     Boundary: symmetric padding (2x PSF size), then an edge taper -- outside a
     ramp of half the PSF size the padding is replaced by its circularly blurred
     copy, so the FFT wrap-around agrees with the blur model. Without the taper,
-    small K amplified the border mismatch into image-wide ringing (a known-PSF
-    check got worse than the blurred input; see tests/test_prep_deblur.py).
+    small K amplifies the border mismatch into image-wide ringing.
     """
     return wiener_apply(wiener_prepare(img, psf), K)
 
@@ -138,7 +139,10 @@ def wiener_prepare(img: np.ndarray, psf: np.ndarray):
     H = psf2otf(psf, padded.shape)
     if psf.shape != (1, 1):
         width = max(1, max(psf.shape) // 2)
-        w = np.outer(_taper_1d(padded.shape[0], pad, width), _taper_1d(padded.shape[1], pad, width))
+        w = np.outer(
+            _taper_1d(padded.shape[0], pad, width),
+            _taper_1d(padded.shape[1], pad, width),
+        )
         blurred = np.fft.irfft2(np.fft.rfft2(padded) * H, s=padded.shape)
         padded = w * padded + (1.0 - w) * blurred
     return np.fft.rfft2(padded), H, pad, padded.shape

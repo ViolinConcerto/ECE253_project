@@ -1,9 +1,0 @@
-The railway maintenance office posts instructions beside a cabinet of measuring
-tools. Workers sign a printed form when they remove an instrument and again
-when it is returned. Each row contains a tool code, date, and inspection result.
-During overnight work the cabinet is lit by a small portable lamp. A photograph of
-the form gives the next team a quick record of missing equipment. The image must
-retain narrow strokes and short labels. Staff compare questionable entries with the
-original before ordering replacements. Accurate records prevent unnecessary
-purchases and help locate a tool that has been moved to another section of the
-station.

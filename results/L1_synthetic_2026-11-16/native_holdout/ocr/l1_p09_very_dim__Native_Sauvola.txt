@@ -1,9 +1,0 @@
-The repair shop issues a printed receipt for each bicycle brought in for service. It includes the
-owner's name, frame number, reported problem, and estimated completion date. Mechanics
-consult the receipt while inspecting brakes and wheels. A customer may take a quick picture
-
-in the dim entrance before leaving. Brightening the picture can make some letters easier to
-
-see, but it may also reveal noise. Staff check the final work against the original receipt. Every :
-change in cost is recorded with a date and initials. Keeping a faithful digital copy helps resolve
-questions without requiring the customer to return to the shop immediately.

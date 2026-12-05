@@ -1,17 +1,14 @@
-# Shared environment for OCR experiments, plots, presentations and PDF validation.
-# Versions match the L1 experiment environment; each run records the actual
-# Tesseract version and eng.traineddata sha256 in run_info.json for comparison.
-#   conda env create -f environment.yml && conda activate ece253-ocr
-#   (micromamba: micromamba create -f environment.yml && micromamba activate ece253-ocr)
+# Experiment-only environment. Document/PPT/LaTeX tools are intentionally local.
 name: ece253-ocr
 channels:
   - conda-forge
 dependencies:
+  - git-lfs
+  - unzip
   - python=3.11.18
   - numpy=2.4.6
   - pillow=13.0.0
   - tesseract=5.5.4
   - opencv=5.1.0
-  - matplotlib=3.11.2
-  - python-pptx=1.0.2
-  - pypdf
+  - scikit-image=0.25.2
+  - scipy=1.16.3

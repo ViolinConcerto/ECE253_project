@@ -1,0 +1,30 @@
+{
+  "current_photo_archive_sha256": "972a734f12582ddf872412744c1a5439f89e6dbb3f32fecf799d6f23bb21c56d",
+  "source_images": 55,
+  "setup_images_excluded": 5,
+  "rendered_dev": 120,
+  "rendered_eval": 180,
+  "measured_engine": "tesseract 5.5.4",
+  "english_model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+  "current_clahe": {
+    "label": "CLAHE_c0.5_t2",
+    "mode": "clahe_grid",
+    "clip": 0.5,
+    "tiles": [
+      2,
+      2
+    ]
+  },
+  "source_score_hashes": {
+    "controls.csv": "8783e7a117fce467f22606ba5b4458585b53705db8d09b69109cb87df7019193",
+    "development.csv": "a5fc119b2ffaca7b3cecbaca22e015433513624cecbcff0ef9237268429bc6e6",
+    "main_photographs.csv": "9d292d9811e2e4fe3bca9b3799ebee7fd10a76568efc9f45e7b23a26cb4ed91e",
+    "main_rendered.csv": "556ea5b455e2e489fd5a649ffda9fc7efa1d6f12fb836d39cb15f31652512047",
+    "pipeline_development.csv": "abb0ecd2f366694beeaad55af15785a53d568676c4130bf00e01cd5b56917d97",
+    "runtime.csv": "545d651a1076066b484f1bff8aaa16648f486693194ce6e929e70501b5fa3b93",
+    "summary.csv": "3a10ffa9515a79488f4a5a370ec055cf2ae2c3f7c594ea0b67258eafb4c9555e"
+  },
+  "human_gt_signoff": false,
+  "original_private_photo_archive_sha256": "92cae3092f4c770028acc7cedd0b913488bea28c62f255bd770b8566f0167bb9",
+  "photo_metadata_sanitized": true
+}

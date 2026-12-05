@@ -1,6 +1,6 @@
-"""Shared image preparation (E1).
+"""Shared image preparation.
 
-Every branch starts from the same RGB crop and the same luma conversion.
+Every method starts from the same source image and luma conversion.
 "Untreated" is exactly ``to_gray(load_rgb(path, crop))`` with no enhancement.
 """
 

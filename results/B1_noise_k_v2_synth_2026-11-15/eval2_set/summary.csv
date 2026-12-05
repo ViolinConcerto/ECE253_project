@@ -1,8 +1,0 @@
-source,method_label,n_ok,n_skipped,n_error,n_ocr_not_run,pooled_cer,pooled_wer,mean_cer,mean_wer,n_cer_worse_than_untreated,n_cer_better_than_untreated,mean_method_wall_ms,mean_ocr_wall_ms
-synthetic,untreated,21,0,0,0,0.2079,0.3795,0.2079,0.3795,0,0,15.4,404.7
-synthetic,wiener_edge,21,0,0,0,0.1275,0.2123,0.1275,0.2123,3,13,558.9,397.2
-synthetic,wiener_edge_auto_v1,21,0,0,0,0.0697,0.1439,0.0697,0.1439,1,14,711.9,399.0
-synthetic,wiener_edge_auto_v2,21,0,0,0,0.0944,0.1756,0.0944,0.1756,1,14,690.7,417.6
-synthetic,wiener_known_psf,18,3,0,0,0.0484,0.0623,0.0484,0.0623,2,14,256.8,400.8
-synthetic,wiener_known_auto_v1,18,3,0,0,0.0126,0.0246,0.0126,0.0246,0,15,415.3,415.7
-synthetic,wiener_known_auto_v2,18,3,0,0,0.0046,0.0161,0.0046,0.0161,0,15,460.0,415.0

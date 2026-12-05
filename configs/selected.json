@@ -1,0 +1,73 @@
+{
+  "methods": {
+    "Bako": {
+      "block": 21,
+      "label": "Bako_b21",
+      "mode": "bako"
+    },
+    "CLAHE": {
+      "label": "CLAHE_c0.5_t2",
+      "mode": "clahe_grid",
+      "clip": 0.5,
+      "tiles": [
+        2,
+        2
+      ]
+    },
+    "Gamma": {
+      "gamma": 0.25,
+      "label": "Gamma_g0.25",
+      "mode": "gamma"
+    },
+    "Sauvola": {
+      "k": 0.2,
+      "label": "Sauvola_w31_k0.2",
+      "mode": "sauvola",
+      "window": 31
+    },
+    "Unsharp": {
+      "amount": 2,
+      "label": "Unsharp_s2_a2",
+      "mode": "unsharp",
+      "sigma": 2
+    },
+    "WienerBank": {
+      "K_disk": 0.03,
+      "K_motion": 0.03,
+      "confidence_gain_threshold": 0,
+      "ringing_ratio_max": 2.0
+    }
+  },
+  "fixed_controls": {
+    "fixed_sameK": {
+      "K": 0.03,
+      "family": "disk",
+      "label": "Wiener_disk_r5_K0.03",
+      "mode": "wiener",
+      "psf": {
+        "radius": 5,
+        "type": "disk"
+      }
+    },
+    "fixed_tunedK": {
+      "K": 0.1,
+      "family": "disk",
+      "label": "Wiener_disk_r5_K0.1",
+      "mode": "wiener",
+      "psf": {
+        "radius": 5,
+        "type": "disk"
+      }
+    }
+  },
+  "normal_safety_pp": 0.5,
+  "compound_selected": "Full",
+  "compound_uses_normal_safety_constraint": false,
+  "native_sauvola": {
+    "thresholding_method": "2",
+    "thresholding_window_size": ".33",
+    "thresholding_kfactor": ".34"
+  },
+  "evaluation_previously_seen": true,
+  "human_gt_signoff": false
+}

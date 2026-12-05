@@ -1,0 +1,10 @@
+{
+  "mirror": "https://github.com/tigerdeeda/Removing-Shadows-from-Images-of-Documents-by-Steve-Bako",
+  "commit": "662a5fd7c0d72f8e5fd17beff32df3f0e42572b8",
+  "files_sha256": {
+    "README.md": "3d7da8fe2194abd9372148819119ea085886dc858433daa6e2e222a544e4f097",
+    "DocumentShadowRemoval/ShadowRemover.cpp": "39b70f11412f768a6dfc14fa912a4de3673de4ff6d067698198ba1a48a4fb9e0",
+    "DocumentShadowRemoval/ShadowRemover.h": "d02ff81d0433213a2d67aac6a0505a373c284f9f6b098e7e333e6de7e4bb0d37"
+  },
+  "note": "Author-attributed source mirrored by third party; not an authenticated author account. Non-commercial license in README.md. Used for a transparent Python port, not claimed binary-equivalent."
+}

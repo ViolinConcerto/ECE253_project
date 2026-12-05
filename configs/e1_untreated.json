@@ -1,6 +1,0 @@
-{
-  "_comment": "E1 default: shared crop + luma only, no enhancement.",
-  "methods": [
-    {"label": "untreated", "method": "untreated", "params": {}}
-  ]
-}

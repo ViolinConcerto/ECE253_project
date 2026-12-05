@@ -1,9 +1,35 @@
-__pycache__/
-*.pyc
-.tools/
-.venv/
-.DS_Store
+# Publish only the reproducible experiment and its source data.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/LICENSE.md
+!/README.md
+!/environment.yml
+!/pyproject.toml
+!/ocr253/
+!/configs/
+!/data/
+!/docs/
+!/tests/
+!/scripts/
+!/reference_results/
+!/third_party/
 
-# Regenerable large files (deterministic: python -m ocr253.synth --set <set>; re-run ocr253.run)
-data/synthetic/**/*.png
-results/**/prepared/
+/scripts/*
+!/scripts/reproduce.sh
+/data/*
+!/data/pic.zip
+!/data/fonts/
+!/data/photos/
+/data/photos/*
+!/data/photos/transcripts/
+
+# Rebuild these locally. Never publish OCR caches, reports or presentations.
+/data/rendered/
+/data/photos/processed/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/*.egg-info/
+**/.DS_Store

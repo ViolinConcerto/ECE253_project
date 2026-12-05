@@ -1,9 +1,0 @@
-rrr rr
-___An engineering team records water temperatures at several points along a cooling pipe.
-____ Every measurement includes a location code, a time, and the instrument setting. The =
-___ Printed instructions explain how jong to wait before reading the display. Students work in
-___ Pairs $0 one person can hold the probe while the other writes the result. At the end of the
-___ session they photograph the worksheet for their report. A weak ceiling lamp can make
-___ the smaller labels difficult to read. Accurate copies must presetve decimal points and
-Units as well as ordinary words. The supervisor compares unusual values with the paper
-/ fecord before approving tieresilts
