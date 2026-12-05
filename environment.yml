@@ -10,5 +10,10 @@ dependencies:
   - pillow=13.0.0
   - tesseract=5.5.4
   - opencv=5.1.0
-  - scikit-image=0.25.2
-  - scipy=1.16.3
+  # Match the measured environment: SciPy/skimage use PyPI wheels.
+  # Their Conda builds add conflicting imagecodecs/libjxl dependencies.
+  - pip
+  - pip:
+      - scipy==1.16.3
+      - scikit-image==0.25.2
+      - tifffile==2026.3.3

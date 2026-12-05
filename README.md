@@ -20,7 +20,7 @@ python -m unittest discover -s tests -v
 
 `data/pic.zip` is stored with Git LFS. `git lfs pull` downloads the archive after cloning; the archive command verifies all hashes and restores 55 evaluation photos plus five setup photos under `data/photos/source/pic/`. The metadata-sanitized ZIP SHA-256 is `972a734f12582ddf872412744c1a5439f89e6dbb3f32fecf799d6f23bb21c56d`. Extracted and processed photographs are ignored rather than stored twice in Git. The archive contains only orientation EXIF and essential color metadata; GPS and personal metadata have been removed without JPEG recompression. Manual extraction is also supported: `unzip -oq data/pic.zip -d data/photos/source`.
 
-`doctor` checks Tesseract 5.5.4 and the exact English model SHA-256 recorded in `configs/ocr.json`. A matching package version alone does not guarantee a matching trained model. Engine/model drift stops the run; use `--allow-engine-drift` only for a separately labeled new experiment. The environment pins the numerical and image libraries used for the recorded results. No PDF, PowerPoint, plotting or LaTeX dependency is needed.
+`doctor` checks Tesseract 5.5.4 and the exact English model SHA-256 recorded in `configs/ocr.json`. A matching package version alone does not guarantee a matching trained model. Engine/model drift stops the run; use `--allow-engine-drift` only for a separately labeled new experiment. The environment pins the numerical and image libraries used for the recorded results. SciPy, scikit-image and tifffile use pip wheels inside the Conda environment, matching the measured installation and avoiding conflicting Conda imagecodecs/libjxl requirements. No PDF, PowerPoint, plotting or LaTeX dependency is needed.
 
 ## Reproduce the final comparisons
 
