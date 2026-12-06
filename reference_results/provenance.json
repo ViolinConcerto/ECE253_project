@@ -21,8 +21,7 @@
     "main_photographs.csv": "9d292d9811e2e4fe3bca9b3799ebee7fd10a76568efc9f45e7b23a26cb4ed91e",
     "main_rendered.csv": "556ea5b455e2e489fd5a649ffda9fc7efa1d6f12fb836d39cb15f31652512047",
     "pipeline_development.csv": "abb0ecd2f366694beeaad55af15785a53d568676c4130bf00e01cd5b56917d97",
-    "runtime.csv": "545d651a1076066b484f1bff8aaa16648f486693194ce6e929e70501b5fa3b93",
-    "summary.csv": "3a10ffa9515a79488f4a5a370ec055cf2ae2c3f7c594ea0b67258eafb4c9555e"
+    "runtime.csv": "545d651a1076066b484f1bff8aaa16648f486693194ce6e929e70501b5fa3b93"
   },
   "human_gt_signoff": false,
   "original_private_photo_archive_sha256": "92cae3092f4c770028acc7cedd0b913488bea28c62f255bd770b8566f0167bb9",

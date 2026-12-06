@@ -63,11 +63,6 @@
   "normal_safety_pp": 0.5,
   "compound_selected": "Full",
   "compound_uses_normal_safety_constraint": false,
-  "native_sauvola": {
-    "thresholding_method": "2",
-    "thresholding_window_size": ".33",
-    "thresholding_kfactor": ".34"
-  },
   "evaluation_previously_seen": true,
   "human_gt_signoff": false
 }

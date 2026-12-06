@@ -56,7 +56,7 @@ For a short smoke test, add `--image-id u_p05_dim,pic_p01_low_light` and choose 
 | `tests/`, `.github/workflows/` | Unit tests and a reproducibility smoke check |
 | `docs/`, `third_party/` | Design, limitations, attribution and publication notes |
 
-This is a source-tree experiment. Use the Conda environment and run commands from the checkout; a standalone `pip install` does not install its external datasets/configuration.
+Run the module commands directly from the checkout in the Conda environment; no package installation is needed.
 
 ## Reproduce parameter selection
 
@@ -68,7 +68,7 @@ python -m ocr253.experiments select --results results/development/results.csv --
 
 The current development grid contains 4,600 rows; pipeline development adds 224. `configs/selected.json` records the frozen settings used in the final results. `select` also accepts the checked-in development CSVs, allowing a fast independent audit without rerunning OCR. New settings may be passed to `run --settings results/selected.json`; keep their output separate from the final reference comparison.
 
-See [experiment design](docs/EXPERIMENTS.md), [method details and attribution](docs/METHODS.md), and [capture protocol](configs/capture_protocol.json). The phone-source data are the 11-page, five-condition dataset supplied in `data/pic.zip`. Older Real20 data are not part of these experiments. Human transcript sign-off is still pending; the protocol and configuration record this limitation.
+See [experiment design](docs/EXPERIMENTS.md), [method details and attribution](docs/METHODS.md), and [capture protocol](configs/capture_protocol.json). The phone-source data are the 11-page, five-condition dataset supplied in `data/pic.zip`. Older Real20 data are not part of these experiments. The 11 reference transcripts were produced by Codex directly reading the normal photographs and performing one AI visual review. They were not supplied by the team or copied from the evaluated Tesseract output. Team human verification remains pending; the protocol records this limitation.
 
 ## Repository boundaries
 
@@ -78,4 +78,6 @@ Report/PPT products and authoring tools are local-only and unnecessary for repro
 
 ## Licensing and publication
 
-See [licensing status](LICENSE.md) and [publication notes](docs/PUBLICATION.md). Third-party Bako code is subject to its non-commercial conditions; font notices are preserved. No repository-wide open-source or dataset redistribution license is asserted. The photographed book passages require a separate rights review before a public dataset release.
+See [licensing status](LICENSE.md). Third-party Bako code is subject to its non-commercial conditions; font notices are preserved. No repository-wide open-source or dataset redistribution license is asserted. The photographed book passages require a separate rights review before a public dataset release.
+
+Before public release, document book-page/transcript redistribution permission, select the team code license, complete human transcript verification, and review other branches and Git history for retired assets. This cleanup does not change repository visibility or erase earlier commits.

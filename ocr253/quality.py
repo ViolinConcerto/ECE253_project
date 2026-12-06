@@ -1,7 +1,7 @@
 """PSNR and fixed 7x7 SSIM on ideal or reference-only registered images."""
 
 import json, math
-import cv2, numpy as np
+import numpy as np
 from PIL import Image
 from skimage.metrics import structural_similarity
 from .io import ROOT
@@ -10,7 +10,6 @@ from .prep import load_rgb, to_gray, to_uint8
 
 class Reference:
     def __init__(self, item):
-        self.item = item
         self.photo = item["dataset"] == "photographs"
         if self.photo:
             self.reference = np.asarray(Image.open(ROOT / item["reference_image"]))

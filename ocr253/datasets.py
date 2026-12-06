@@ -1,15 +1,13 @@
 from __future__ import annotations
 from pathlib import Path
-from typing import List, Optional
-import csv, json, hashlib, math
+from typing import List
+import json, math
 import numpy as np
 import cv2
 from PIL import Image, ImageDraw, ImageFont, ImageOps
-from skimage.metrics import structural_similarity
 from .prep import load_rgb, to_gray, to_uint8
-from .shadow import sauvola_gray
-
-ROOT = Path(__file__).resolve().parents[1]
+from .io import ROOT, read, load, save, sha
+from .psf import convolve, make_psf
 
 
 def wrap(text: str, font: ImageFont.FreeTypeFont, max_width: int) -> List[str]:
@@ -45,12 +43,12 @@ def render_page(
     margin: int = 110,
     line_spacing: float = 1.4,
 ):
-    """Render a passage; returns (lines, ink coverage in [0, 1], font path)."""
+    """Render a passage; return lines and ink coverage in [0, 1]."""
     fp = Path(font_path)
     font = ImageFont.truetype(str(fp), font_size)
     lines = wrap(passage, font, width - 2 * margin)
     line_h = int(round(font_size * line_spacing))
-    return lines, render_coverage(lines, font, width, margin, line_h), fp
+    return lines, render_coverage(lines, font, width, margin, line_h)
 
 
 def text_roi(gray):
@@ -137,10 +135,6 @@ def estimate_registration(reference, image):
     )
 
 
-from .io import read, write, load, save, sha
-from .psf import convolve, make_psf
-
-
 def manifest(dataset="all", split="all"):
     rows = []
     if dataset in ["all", "rendered"]:
@@ -165,7 +159,7 @@ def prepare_rendered(force=False):
         font = ROOT / page["font"]
         if sha(font) != page["font_sha256"]:
             raise RuntimeError("Bundled font hash mismatch")
-        lines, coverage, _ = render_page(
+        lines, coverage = render_page(
             page["source_text"],
             str(font),
             page["font_size"],
@@ -232,7 +226,8 @@ def prepare_rendered(force=False):
             pixels = np.clip(
                 np.rint(
                     (
-                        rng.poisson(signal * 4000) / 4000
+                        rng.poisson(signal * recipe["poisson_scale"])
+                        / recipe["poisson_scale"]
                         + rng.normal(0, spec["noise"] / 255, signal.shape)
                     )
                     * 255

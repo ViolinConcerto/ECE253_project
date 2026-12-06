@@ -12,11 +12,8 @@ Conventions
 from __future__ import annotations
 
 import math
-from typing import Dict, Union
 
 import numpy as np
-
-PsfSpec = Union[Dict, np.ndarray]
 
 
 def delta_psf() -> np.ndarray:
@@ -72,19 +69,13 @@ def gaussian_kernel(sigma: float) -> np.ndarray:
     return k / k.sum()
 
 
-def make_psf(spec: PsfSpec) -> np.ndarray:
+def make_psf(spec: dict) -> np.ndarray:
     """Build a PSF from a dict spec, e.g. {"type": "disk", "radius": 3}."""
-    if isinstance(spec, np.ndarray):
-        return spec / spec.sum()
     kind = spec.get("type")
     if kind == "disk":
         return disk_psf(spec["radius"])
     if kind == "motion":
         return motion_psf(spec["length"], spec.get("angle_deg", 0.0))
-    if kind == "gaussian":
-        return gaussian_kernel(spec["sigma"])
-    if kind in ("delta", "none"):
-        return delta_psf()
     raise ValueError(f"unknown PSF spec {spec!r}")
 
 
@@ -120,18 +111,6 @@ def _taper_1d(n: int, pad: int, width: int) -> np.ndarray:
     return 0.5 - 0.5 * np.cos(np.pi * t)
 
 
-def wiener_deconvolve(img: np.ndarray, psf: np.ndarray, K: float) -> np.ndarray:
-    """Wiener filter with constant noise-to-signal ratio K:
-    F = conj(H) / (|H|^2 + K) * G.  `img` should be scaled to [0, 1].
-
-    Boundary: symmetric padding (2x PSF size), then an edge taper -- outside a
-    ramp of half the PSF size the padding is replaced by its circularly blurred
-    copy, so the FFT wrap-around agrees with the blur model. Without the taper,
-    small K amplifies the border mismatch into image-wide ringing.
-    """
-    return wiener_apply(wiener_prepare(img, psf), K)
-
-
 def wiener_prepare(img: np.ndarray, psf: np.ndarray):
     """Padding, edge taper and FFTs; reuse the result for several K values."""
     pad = _pad_width(psf)
@@ -146,10 +125,3 @@ def wiener_prepare(img: np.ndarray, psf: np.ndarray):
         blurred = np.fft.irfft2(np.fft.rfft2(padded) * H, s=padded.shape)
         padded = w * padded + (1.0 - w) * blurred
     return np.fft.rfft2(padded), H, pad, padded.shape
-
-
-def wiener_apply(prepared, K: float) -> np.ndarray:
-    G, H, pad, shape = prepared
-    F = np.conj(H) / (np.abs(H) ** 2 + float(K)) * G
-    out = np.fft.irfft2(F, s=shape)
-    return out[pad:-pad, pad:-pad]

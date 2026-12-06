@@ -57,12 +57,7 @@ def recognize(pixels, folder, stem="output", native_sauvola=False):
     Image.fromarray(pixels).save(image)
     variables = dict(cfg["config_vars"])
     if native_sauvola:
-        variables.update(
-            thresholding_method="2",
-            thresholding_window_size=".33",
-            thresholding_kfactor=".34",
-            tessedit_write_images="1",
-        )
+        variables.update(cfg["native_sauvola"], tessedit_write_images="1")
     cmd = [
         cfg["tesseract_cmd"],
         str(image),

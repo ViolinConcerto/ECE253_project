@@ -2,7 +2,6 @@
 
 import itertools, json
 import numpy as np
-from .io import read, save
 
 LOW = ["dim", "very_dim"]
 STRESS = ["dim_high_noise", "very_dim_high_noise"]

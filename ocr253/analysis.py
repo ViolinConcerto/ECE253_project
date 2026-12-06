@@ -3,7 +3,7 @@
 from collections import defaultdict
 import math
 import numpy as np
-from .io import read, write, save
+from .io import read, write
 from .selection import LOW, STRESS, SHADOW, DEFOCUS, MOTION, COMPOUNDS, TRIPLES
 
 

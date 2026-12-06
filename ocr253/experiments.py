@@ -143,11 +143,14 @@ def worker(item, study, out, force=False, settings_path=None):
         pipeline = (
             item["dataset"] == "photographs" or item["condition"] in selection.COMPOUNDS
         )
-        need_bank = pipeline or "Wiener" in single
         outputs = {}
         trace = {}
-        if need_bank:
+        if pipeline:
             outputs, trace = operators.pipeline_outputs(rgb, methods, observe)
+        elif "Wiener" in single:
+            outputs["Wiener"], trace = operators.wiener_bank(
+                rgb, methods["WienerBank"], observe
+            )
         for method in single:
             if method not in outputs:
                 outputs[method] = operators.apply(
@@ -398,22 +401,14 @@ def benchmark(args):
         before = cpu()
         calls = 0
         if method == "Wiener":
-            candidates = []
-            for idx, spec in enumerate(operators.bank_settings(methods["WienerBank"])):
-                pixels = operators.apply(rgb, spec)
-                info = recognize(pixels, folder, str(idx))
+
+            def observe(pixels):
+                nonlocal calls
+                info = recognize(pixels, folder, str(calls))
                 calls += 1
-                candidates.append(
-                    dict(
-                        setting=spec,
-                        pixels=pixels,
-                        confidence=info["confidence"],
-                        highpass_std=operators.highpass_std(pixels),
-                    )
-                )
-            pixels = operators.choose_candidate(candidates, methods["WienerBank"])[
-                "pixels"
-            ]
+                return info
+
+            pixels, _ = operators.wiener_bank(rgb, methods["WienerBank"], observe)
         else:
             spec = (
                 dict(mode="identity")

@@ -1,5 +1,5 @@
 {
-  "source": "User-supplied capture and editing description, 2026-12-05",
+  "source": "Capture/editing description supplied by the user on 2026-12-05; transcript provenance verified against the archived Codex visual-transcription review.",
   "reporting_archive": "data/pic.zip",
   "excerpts": 11,
   "conditions_per_excerpt": 5,
@@ -29,5 +29,7 @@
     "Precise editing operation order and whether the slider labeled Sharpness is a global or local control"
   ],
   "interpretation": "Photographic-source transfer benchmark with physically captured illumination/shadows and digitally edited blur; it does not independently validate optical camera defocus or motion blur.",
-  "human_transcript_signoff": false
+  "human_transcript_signoff": false,
+  "transcript_method": "Codex directly read each normal photograph, transcribed legible printed text line by line and performed one AI visual review. The evaluated Tesseract output was not used as ground truth.",
+  "transcript_status": "AI-transcribed reference text; team human verification remains pending."
 }

@@ -1,17 +1,16 @@
 """Independent checks of scoring, study design, selection and portable inputs."""
 
-import hashlib, json, random, unittest
+import hashlib, random, unittest
 from zipfile import ZipFile
 from io import BytesIO
 from PIL import Image, ImageOps
 from collections import Counter
-from pathlib import Path
 import numpy as np
 from ocr253 import datasets, operators, selection
 from ocr253.analysis import paired
 from ocr253.experiments import jobs, single_methods
 from ocr253.io import ROOT, load, read, sha
-from ocr253.metrics import distance, edit_distance, exact_score, score
+from ocr253.metrics import distance, edit_distance, exact_score
 from ocr253.prep import to_gray, to_uint8
 
 
@@ -29,7 +28,7 @@ class Scoring(unittest.TestCase):
     def test_normalization_and_long_insertion(self):
         self.assertEqual(
             exact_score("ﬁ  CAT\nend.", "fi CAT end."),
-            score("ﬁ  CAT\nend.", "fi CAT end."),
+            exact_score("fi CAT end.", "fi CAT end."),
         )
         self.assertGreater(exact_score("a", "abcd")["cer"], 1)
         self.assertGreater(exact_score("CAT", "cat")["char_edits"], 0)

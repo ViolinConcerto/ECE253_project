@@ -1,24 +1,18 @@
-"""S1 shadow correction. Bako source-port attribution/license: third_party/bako.
+"""Document shadow correction. Bako source-port attribution/license: third_party/bako.
 
 The port follows the released algorithm, including its reference-field lookup
 (which differs from the paper's nearest input RGB description). It is not a
 bit-exact reproduction of the Windows/OpenCV 3 binary. See docs/METHODS.md for provenance.
-OpenCV is optional: existing B1/E1 imports do not require it.
 """
 
 from __future__ import annotations
 
 import threading
+import cv2 as cv
 import numpy as np
 from .prep import to_gray, to_uint8
 
 _CV_LOCK = threading.RLock()
-
-
-def _cv():
-    import cv2
-
-    return cv2
 
 
 def _rgb(image):
@@ -38,7 +32,6 @@ def _odd(value, name, minimum=3):
 
 def _cluster_background(samples, clusters, max_iters, em_eps, seed):
     """OpenCV diagonal GMM, k-means initialized, brightest RGB-sum mean."""
-    cv = _cv()
     data = np.ascontiguousarray(samples, dtype=np.float32).reshape(-1, 3)
     if len(data) < clusters:
         raise ValueError("too few samples for GMM")
@@ -71,7 +64,7 @@ def bako_rgb(
     seed=253,
     epsilon=1e-6,
 ):
-    """Return corrected RGB, alpha RGB map, and actual settings. No grayscale yet.
+    """Return corrected RGB before shared grayscale conversion.
 
     Full blocks reuse a deterministic without-replacement sample pattern;
     clipped border blocks use all pixels, matching the released source.
@@ -100,7 +93,6 @@ def bako_rgb(
     h, w = a.shape[:2]
     if min(h, w) < b:
         raise ValueError("image smaller than Bako block")
-    cv = _cv()
     rng = np.random.default_rng(seed)
     indices = rng.choice(b * b, local_samples, replace=False)
     ys, xs = range(0, h, stride), range(0, w, stride)
@@ -140,44 +132,18 @@ def bako_rgb(
     corrected = np.clip(a / alpha, 0, 255)
     if not np.isfinite(corrected).all():
         raise ValueError("nonfinite correction")
-    return (
-        corrected,
-        alpha,
-        {
-            "algorithm": "Bako released-source Python/OpenCV port",
-            "block_size": b,
-            "stride": stride,
-            "overlap_pixels": b - stride,
-            "clusters": clusters,
-            "local_samples": local_samples,
-            "global_samples": global_samples,
-            "max_iters": max_iters,
-            "em_eps": em_eps,
-            "seed": seed,
-            "reference_rgb": reference.tolist(),
-            "reference_index": ref_index,
-            "median_kernel": 3,
-            "gaussian_kernel": 3,
-            "gaussian_sigma": 2.5,
-            "resize": "Lanczos4",
-            "epsilon": epsilon,
-        },
-    )
+    return corrected
 
 
 def bako(rgb, **params):
     """Shared pipeline adapter; numerical/data failure falls back to Untreated."""
     _rgb(rgb)  # reject corrupt inputs instead of hiding them as successful OCR
     try:
-        corrected, _, info = bako_rgb(rgb, **params)
+        corrected = bako_rgb(rgb, **params)
         # Shared to_gray expects integer RGB; explicitly quantize RGB once.
-        return to_gray(to_uint8(corrected)), {**info, "applied": True}
-    except (ValueError, RuntimeError, _cv().error) as exc:
-        return to_gray(rgb), {
-            "applied": False,
-            "fallback": str(exc),
-            "requested": params,
-        }
+        return to_gray(to_uint8(corrected))
+    except (ValueError, RuntimeError, cv.error):
+        return to_gray(rgb)
 
 
 def sauvola_gray(gray, window=51, k=0.34):
@@ -194,21 +160,9 @@ def sauvola_gray(gray, window=51, k=0.34):
         or g.max() > 1
     ):
         raise ValueError("gray must be nonempty, finite, in [0,255]")
-    cv = _cv()
     mean = cv.boxFilter(g, -1, (window, window), borderType=cv.BORDER_REFLECT_101)
     sq = cv.boxFilter(g * g, -1, (window, window), borderType=cv.BORDER_REFLECT_101)
     std = np.sqrt(np.maximum(sq - mean * mean, 0))
     threshold = mean * (1 + k * (std / 0.5 - 1))
     # Equality is foreground, matching the usual threshold definition.
     return np.where(g > threshold, 255.0, 0.0).astype(np.float32)
-
-
-def sauvola(rgb, window=51, k=0.34):
-    return sauvola_gray(to_gray(rgb), window, k), {
-        "window": window,
-        "k": k,
-        "R_normalized": 0.5,
-        "border": "reflect101",
-        "terminal": True,
-        "applied": True,
-    }

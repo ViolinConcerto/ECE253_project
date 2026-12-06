@@ -6,18 +6,14 @@
 !/LICENSE.md
 !/README.md
 !/environment.yml
-!/pyproject.toml
 !/ocr253/
 !/configs/
 !/data/
 !/docs/
 !/tests/
-!/scripts/
 !/reference_results/
 !/third_party/
 
-/scripts/*
-!/scripts/reproduce.sh
 /data/*
 !/data/pic.zip
 !/data/fonts/

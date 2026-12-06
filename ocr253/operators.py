@@ -8,18 +8,18 @@ import cv2
 import numpy as np
 from .prep import to_gray, to_uint8
 from .psf import convolve, gaussian_kernel, make_psf, wiener_prepare
-from .shadow import bako, sauvola
+from .shadow import bako, sauvola_gray
 
-COMBOS = {
-    "Untreated": (),
-    "Gamma": ("Gamma",),
-    "Bako": ("Bako",),
-    "Wiener": ("Wiener",),
-    "Bako_Wiener": ("Bako", "Wiener"),
-    "Bako_Gamma": ("Bako", "Gamma"),
-    "Wiener_Gamma": ("Wiener", "Gamma"),
-    "Full": ("Bako", "Wiener", "Gamma"),
-}
+COMBOS = (
+    "Untreated",
+    "Gamma",
+    "Bako",
+    "Wiener",
+    "Bako_Wiener",
+    "Bako_Gamma",
+    "Wiener_Gamma",
+    "Full",
+)
 
 
 def apply(rgb, setting):
@@ -39,9 +39,9 @@ def apply(rgb, setting):
     elif mode == "bako":
         output = bako(
             rgb, block_size=setting["block"], stride=setting["block"] - 1, seed=253
-        )[0]
+        )
     elif mode == "sauvola":
-        output = sauvola(rgb, window=setting["window"], k=setting["k"])[0]
+        output = sauvola_gray(gray, window=setting["window"], k=setting["k"])
     elif mode == "unsharp":
         g = gray.astype(np.float64)
         output = g + float(setting["amount"]) * (
@@ -114,9 +114,10 @@ def choose_candidate(candidates, policy):
     )
 
 
-def pipeline_outputs(rgb, methods, observe):
+def wiener_bank(rgb, policy, observe):
+    """Select a deconvolution using image statistics and OCR confidence."""
     candidates = []
-    for setting in bank_settings(methods["WienerBank"]):
+    for setting in bank_settings(policy):
         pixels = apply(rgb, setting)
         info = observe(pixels)
         candidates.append(
@@ -127,12 +128,17 @@ def pipeline_outputs(rgb, methods, observe):
                 highpass_std=highpass_std(pixels),
             )
         )
-    chosen = choose_candidate(candidates, methods["WienerBank"])
-    native = {"Untreated": to_uint8(to_gray(rgb)), "Wiener": chosen["pixels"]}
+    chosen = choose_candidate(candidates, policy)
+    return chosen["pixels"], {k: v for k, v in chosen.items() if k != "pixels"}
+
+
+def pipeline_outputs(rgb, methods, observe):
+    wiener, trace = wiener_bank(rgb, methods["WienerBank"], observe)
+    native = {"Untreated": to_uint8(to_gray(rgb)), "Wiener": wiener}
     for method in ["Gamma", "Bako"]:
         native[method] = apply(rgb, methods[method])
     expand = lambda x: np.stack([x, x, x], -1)
-    bw = apply(expand(native["Bako"]), chosen["setting"])
+    bw = apply(expand(native["Bako"]), trace["setting"])
     gamma = lambda x: apply(expand(x), methods["Gamma"])
     outputs = {
         **native,
@@ -141,5 +147,4 @@ def pipeline_outputs(rgb, methods, observe):
         "Wiener_Gamma": gamma(native["Wiener"]),
         "Full": gamma(bw),
     }
-    trace = {k: v for k, v in chosen.items() if k != "pixels"}
     return outputs, trace
