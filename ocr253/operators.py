@@ -23,8 +23,14 @@ COMBOS = (
 
 
 def apply(rgb, setting):
-    gray = to_gray(rgb)
     mode = setting["mode"]
+    if mode == "bako":
+        return to_uint8(
+            bako(
+                rgb, block_size=setting["block"], stride=setting["block"] - 1, seed=253
+            )
+        )
+    gray = to_gray(rgb)
     if mode == "identity":
         return to_uint8(gray)
     if mode == "gamma":
@@ -35,10 +41,6 @@ def apply(rgb, setting):
     elif mode == "clahe_grid":
         return cv2.createCLAHE(float(setting["clip"]), tuple(setting["tiles"])).apply(
             to_uint8(gray)
-        )
-    elif mode == "bako":
-        output = bako(
-            rgb, block_size=setting["block"], stride=setting["block"] - 1, seed=253
         )
     elif mode == "sauvola":
         output = sauvola_gray(gray, window=setting["window"], k=setting["k"])
@@ -137,9 +139,8 @@ def pipeline_outputs(rgb, methods, observe):
     native = {"Untreated": to_uint8(to_gray(rgb)), "Wiener": wiener}
     for method in ["Gamma", "Bako"]:
         native[method] = apply(rgb, methods[method])
-    expand = lambda x: np.stack([x, x, x], -1)
-    bw = apply(expand(native["Bako"]), trace["setting"])
-    gamma = lambda x: apply(expand(x), methods["Gamma"])
+    bw = apply(native["Bako"], trace["setting"])
+    gamma = lambda x: apply(x, methods["Gamma"])
     outputs = {
         **native,
         "Bako_Wiener": bw,

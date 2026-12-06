@@ -20,7 +20,7 @@ python -m unittest discover -s tests -v
 
 `data/pic.zip` is stored with Git LFS. `git lfs pull` downloads the archive after cloning; the archive command verifies all hashes and restores 55 evaluation photos plus five setup photos under `data/photos/source/pic/`. The metadata-sanitized ZIP SHA-256 is `972a734f12582ddf872412744c1a5439f89e6dbb3f32fecf799d6f23bb21c56d`. Extracted and processed photographs are ignored rather than stored twice in Git. The archive contains only orientation EXIF and essential color metadata; GPS and personal metadata have been removed without JPEG recompression. Manual extraction is also supported: `unzip -oq data/pic.zip -d data/photos/source`.
 
-`doctor` checks Tesseract 5.5.4 and the exact English model SHA-256 recorded in `configs/ocr.json`. A matching package version alone does not guarantee a matching trained model. Engine/model drift stops the run; use `--allow-engine-drift` only for a separately labeled new experiment. The environment pins the numerical and image libraries used for the recorded results. SciPy, scikit-image and tifffile use pip wheels inside the Conda environment, matching the measured installation and avoiding conflicting Conda imagecodecs/libjxl requirements. No PDF, PowerPoint, plotting or LaTeX dependency is needed.
+`doctor` checks Tesseract 5.5.4 and the exact English model SHA-256 recorded in `configs/ocr.json`. A matching package version alone does not guarantee a matching trained model. Engine/model drift stops the run; reproduction always requires the recorded engine and model. The environment pins the numerical and image libraries used for the recorded results. SciPy, scikit-image and tifffile use pip wheels inside the Conda environment, matching the measured installation and avoiding conflicting Conda imagecodecs/libjxl requirements. No PDF, PowerPoint, plotting or LaTeX dependency is needed.
 
 ## Reproduce the final comparisons
 
@@ -40,7 +40,7 @@ python -m ocr253.experiments verify --results results/controls/results.csv --str
 python -m ocr253.experiments benchmark --out results/runtime --repeats 3
 ```
 
-The main comparison produces 1,360 rows (744 rendered, 616 photographic-source). Controls produce 573 rows. Results include prepared pixels, raw OCR TXT/TSV, CER/WER, PSNR, global/text SSIM, per-image selection traces and provenance. CSV analysis runs automatically; repeat it with `analyze --results results/main/results.csv --out results/main`. Exact pixel/edit/quality matching is checked against the small, frozen `reference_results/` tables. Timing depends on the machine.
+The main comparison produces 1,360 rows (744 rendered, 616 photographic-source). Controls produce 573 rows. Results include prepared pixels, raw OCR TXT/TSV, CER/WER, PSNR, global/text SSIM, per-image selection traces and provenance. CSV analysis runs automatically and writes only nonempty tables; repeat it with `analyze --results results/main/results.csv --out results/main`. Exact pixel/edit/quality matching is checked against the small, frozen `reference_results/` tables. Timing depends on the machine.
 
 For a short smoke test, add `--image-id u_p05_dim,pic_p01_low_light` and choose a new output directory. Use `--workers 1` to minimize memory use. Independent runs need separate output directories; checkpoint reuse rejects changed code/configuration. Partially completed runs can resume the exact same command.
 

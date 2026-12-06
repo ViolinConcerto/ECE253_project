@@ -50,11 +50,11 @@ def jobs(study, dataset, split):
             raise ValueError("Pipeline selection requires rendered development only")
         return [i for i in items if i["condition"] in selection.COMPOUNDS]
     if study in ["main", "controls"]:
-        if split == "dev":
+        if split != "eval":
             raise ValueError(
                 "Main/control comparisons are evaluation only; use sweep or pipeline-dev for development"
             )
-        return [i for i in items if i["split"] == "eval"]
+        return items
     raise ValueError(study)
 
 
@@ -207,7 +207,7 @@ def worker(item, study, out, force=False, settings_path=None):
 
 def run(args):
     initialize()
-    engine = preflight(args.allow_engine_drift)
+    engine = preflight()
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     selected = jobs(args.study, args.dataset, args.split)
@@ -216,8 +216,6 @@ def run(args):
         selected = [i for i in selected if i["image_id"] in requested]
         if {i["image_id"] for i in selected} != requested:
             raise ValueError("Unknown or out-of-scope image ID")
-    if args.limit:
-        selected = selected[: args.limit]
     if not selected:
         raise ValueError("No inputs selected")
     token = dict(
@@ -293,6 +291,7 @@ def verify(args):
     rows = read(args.results)
     seen = set()
     checked = 0
+    items = {(item["dataset"], item["image_id"]): item for item in datasets.manifest()}
     references = []
     for name in [
         "main_rendered.csv",
@@ -317,11 +316,7 @@ def verify(args):
         pixels = np.asarray(Image.open(image))
         assert hashlib.sha256(pixels.tobytes()).hexdigest() == row["prepared_sha256"]
         assert sha(ROOT / row["ocr_text"]) == row["ocr_sha256"]
-        item = next(
-            i
-            for i in datasets.manifest(row["dataset"])
-            if i["image_id"] == row["image_id"]
-        )
+        item = items[row["dataset"], row["image_id"]]
         truth = normalize_text((ROOT / item["transcript_path"]).read_text())
         hyp = normalize_text((ROOT / row["ocr_text"]).read_text())
         if row["ocr_text"] not in seen:
@@ -464,7 +459,6 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="command", required=True)
     s = sub.add_parser("doctor")
-    s.add_argument("--allow-engine-drift", action="store_true")
     s = sub.add_parser("prepare")
     s.add_argument(
         "--dataset", choices=["all", "rendered", "photographs"], default="all"
@@ -478,13 +472,11 @@ def main():
     s.add_argument(
         "--dataset", choices=["all", "rendered", "photographs"], default="all"
     )
-    s.add_argument("--split", choices=["dev", "eval", "all"], default="eval")
+    s.add_argument("--split", choices=["dev", "eval"], default="eval")
     s.add_argument("--out", type=Path, required=True)
     s.add_argument("--workers", type=int, default=4)
     s.add_argument("--image-id")
-    s.add_argument("--limit", type=int)
     s.add_argument("--force", action="store_true")
-    s.add_argument("--allow-engine-drift", action="store_true")
     s.add_argument("--settings", type=Path, default=ROOT / "configs/selected.json")
     s = sub.add_parser("select")
     s.add_argument("--results", type=Path, required=True)
@@ -502,7 +494,7 @@ def main():
     s.add_argument("--repeats", type=int, default=3)
     args = p.parse_args()
     if args.command == "doctor":
-        print(json.dumps(preflight(args.allow_engine_drift), indent=2))
+        print(json.dumps(preflight(), indent=2))
     elif args.command == "prepare":
         datasets.prepare(args.dataset, args.force, args.recompute_registration)
     elif args.command == "run":

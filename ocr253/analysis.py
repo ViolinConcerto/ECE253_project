@@ -1,6 +1,7 @@
 """CSV aggregation, source-page bootstrap and paired fidelity differences."""
 
 from collections import defaultdict
+from pathlib import Path
 import math
 import numpy as np
 from .io import read, write
@@ -32,8 +33,6 @@ def summary(rows):
 
 
 def scopes(rows):
-    if not rows:
-        return {}
     if rows[0]["dataset"] == "photographs":
         output = {
             c: [r for r in rows if r["condition"] == c]
@@ -100,6 +99,8 @@ def paired(rows, method, baseline):
 
 def analyze(path, out):
     rows = read(path)
+    if not rows:
+        raise ValueError("Cannot analyze an empty experiment result")
     groups = defaultdict(list)
     for row in rows:
         groups[row["dataset"], row["study"]].append(row)
@@ -171,38 +172,45 @@ def analyze(path, out):
                             else None
                         )
                     differences.append(point)
-    write(out / "summary.csv", summaries)
-    write(out / "paired_comparisons.csv", pairs)
-    write(out / "fidelity_differences.csv", differences)
-    write(
-        out / "parameter_summary.csv",
-        [
-            dict(
-                dataset="rendered",
-                study="sweep",
-                method=m,
-                label=label,
-                **summary(
-                    [
-                        r
-                        for r in rows
-                        if r["study"] == "sweep"
-                        and r["method"] == m
-                        and r["method_label"] == label
-                    ]
-                )
+    parameters = [
+        dict(
+            dataset="rendered",
+            study="sweep",
+            method=method,
+            label=label,
+            **summary(
+                [
+                    row
+                    for row in rows
+                    if row["study"] == "sweep"
+                    and row["method"] == method
+                    and row["method_label"] == label
+                ]
             )
-            for m, label in sorted(
-                {
-                    (r["method"], r["method_label"])
-                    for r in rows
-                    if r["study"] == "sweep"
-                }
-            )
-        ],
-    )
-    print(
-        "Wrote summary, paired bootstrap, fidelity differences and parameter CSVs to",
-        out,
-        flush=True,
-    )
+        )
+        for method, label in sorted(
+            {
+                (row["method"], row["method_label"])
+                for row in rows
+                if row["study"] == "sweep"
+            }
+        )
+    ]
+    tables = {
+        "summary.csv": summaries,
+        "paired_comparisons.csv": pairs,
+        "fidelity_differences.csv": differences,
+        "parameter_summary.csv": parameters,
+    }
+    source = Path(path).resolve()
+    if any((out / name).resolve() == source for name in tables):
+        raise ValueError("Analysis outputs must not overwrite the input CSV")
+    written = []
+    for name, table in tables.items():
+        target = out / name
+        if table:
+            write(target, table)
+            written.append(name)
+        else:
+            target.unlink(missing_ok=True)
+    print("Wrote", ", ".join(written), "to", out, flush=True)

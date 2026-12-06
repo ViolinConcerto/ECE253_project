@@ -1,5 +1,4 @@
 from __future__ import annotations
-from pathlib import Path
 from typing import List
 import json, math
 import numpy as np
@@ -37,21 +36,21 @@ def render_coverage(
 
 def render_page(
     passage: str,
-    font_path=None,
-    font_size: int = 48,
-    width: int = 2140,
-    margin: int = 110,
+    font_path,
+    font_size: int,
+    width: int,
+    margin: int,
     line_spacing: float = 1.4,
 ):
     """Render a passage; return lines and ink coverage in [0, 1]."""
-    fp = Path(font_path)
-    font = ImageFont.truetype(str(fp), font_size)
+    font = ImageFont.truetype(str(font_path), font_size)
     lines = wrap(passage, font, width - 2 * margin)
     line_h = int(round(font_size * line_spacing))
     return lines, render_coverage(lines, font, width, margin, line_h)
 
 
 def text_roi(gray):
+    """Return [y0, y1, x0, x1] bounds in the normal reference image."""
     from .shadow import sauvola_gray
 
     binary = (sauvola_gray(gray, 51, 0.2) == 0).astype(np.uint8)
@@ -66,44 +65,35 @@ def text_roi(gray):
     ]
     h, w = gray.shape
     if len(good) < 10:
-        return [3, h - 3, 3, w - 3], len(good), True
+        return [3, h - 3, 3, w - 3]
     x0 = max(3, min(int(s[0]) for s in good) - 8)
     x1 = min(w - 3, max(int(s[0] + s[2]) for s in good) + 8)
     y0 = max(3, min(int(s[1]) for s in good) - 8)
     y1 = min(h - 3, max(int(s[1] + s[3]) for s in good) + 8)
-    return [y0, y1, x0, x1], len(good), False
+    return [y0, y1, x0, x1]
 
 
 def estimate_registration(reference, image):
+    """Return the accepted input-to-reference homography, or None."""
     h, w = reference.shape
     if np.array_equal(reference, image):
-        return np.eye(3), dict(
-            ok=True,
-            method="identity",
-            inliers=0,
-            matches=0,
-            inlier_fraction=1.0,
-            median_error_px=0.0,
-            corner_shift_px=0.0,
-        )
+        return np.eye(3)
     enhance = cv2.createCLAHE(2, (8, 8))
     sift = cv2.SIFT_create(nfeatures=5000, contrastThreshold=0.02)
     kr, dr = sift.detectAndCompute(enhance.apply(reference), None)
     ki, di = sift.detectAndCompute(enhance.apply(image), None)
     if dr is None or di is None:
-        return np.eye(3), dict(ok=False, reason="insufficient_features")
+        return None
     matches = cv2.BFMatcher().knnMatch(di, dr, k=2)
     good = [m for m, n in matches if m.distance < 0.70 * n.distance]
     if len(good) < 40:
-        return np.eye(3), dict(
-            ok=False, reason="insufficient_matches", matches=len(good)
-        )
+        return None
     a = np.float32([ki[m.queryIdx].pt for m in good])
     b = np.float32([kr[m.trainIdx].pt for m in good])
     cv2.setRNGSeed(253)
     H, mask = cv2.findHomography(a, b, cv2.RANSAC, 3, maxIters=10000, confidence=0.999)
     if H is None:
-        return np.eye(3), dict(ok=False, reason="homography_failed", matches=len(good))
+        return None
     inside = mask.ravel().astype(bool)
     projected = cv2.perspectiveTransform(a[:, None], H)[:, 0]
     error = np.linalg.norm(projected - b, axis=1)
@@ -124,15 +114,7 @@ def estimate_registration(reference, image):
         and spread[0] >= 0.5 * w
         and spread[1] >= 0.5 * h
     )
-    return H, dict(
-        ok=bool(ok),
-        method="SIFT_ratio0.70_RANSAC3px",
-        inliers=int(inside.sum()),
-        matches=len(good),
-        inlier_fraction=float(inside.mean()),
-        median_error_px=float(np.median(error[inside])),
-        corner_shift_px=shift,
-    )
+    return H if ok else None
 
 
 def manifest(dataset="all", split="all"):
@@ -279,17 +261,19 @@ def prepare_photos(force=False, recompute_registration=False):
         normal = next(r for r in group if r["condition"] == "normal")
         reference = to_uint8(to_gray(load_rgb(ROOT / normal["input_image"])))
         h, w = reference.shape
-        roi, _, _ = text_roi(reference)
+        roi = text_roi(reference)
         roi_mask = np.zeros_like(reference)
         y0, y1, x0, x1 = roi
         roi_mask[y0:y1, x0:x1] = 255
         for row in group:
             H = np.asarray(json.loads(row["input_to_normal_homography"]), dtype=float)
             if recompute_registration:
-                estimated, info = estimate_registration(
+                estimated = estimate_registration(
                     reference, to_uint8(to_gray(load_rgb(ROOT / row["input_image"])))
                 )
-                if not info["ok"] or not np.allclose(H, estimated, rtol=0, atol=1e-8):
+                if estimated is None or not np.allclose(
+                    H, estimated, rtol=0, atol=1e-8
+                ):
                     raise RuntimeError(
                         "Reference registration drift: " + row["image_id"]
                     )

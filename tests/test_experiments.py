@@ -1,15 +1,17 @@
 """Independent checks of scoring, study design, selection and portable inputs."""
 
 import hashlib, random, unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from io import BytesIO
 from PIL import Image, ImageOps
 from collections import Counter
 import numpy as np
 from ocr253 import datasets, operators, selection
-from ocr253.analysis import paired
+from ocr253.analysis import paired, analyze
 from ocr253.experiments import jobs, single_methods
-from ocr253.io import ROOT, load, read, sha
+from ocr253.io import ROOT, load, read, sha, write
 from ocr253.metrics import distance, edit_distance, exact_score
 from ocr253.prep import to_gray, to_uint8
 
@@ -168,6 +170,39 @@ class InputsAndSelection(unittest.TestCase):
                 operators.apply(x, {"mode": "identity"}), to_uint8(to_gray(x))
             )
         )
+
+
+class AnalysisOutputs(unittest.TestCase):
+    def test_control_analysis_removes_empty_and_stale_tables(self):
+        with TemporaryDirectory() as directory:
+            base = Path(directory)
+            source = base / "input.csv"
+            row = read(ROOT / "reference_results/controls.csv")[0]
+            write(source, [row])
+            out = base / "analysis"
+            out.mkdir()
+            (out / "parameter_summary.csv").write_text("obsolete result")
+            analyze(source, out)
+            self.assertEqual({path.name for path in out.iterdir()}, {"summary.csv"})
+            self.assertEqual(read(out / "summary.csv")[0]["images"], "1")
+
+    def test_analysis_preserves_input_when_output_name_collides(self):
+        with TemporaryDirectory() as directory:
+            out = Path(directory)
+            source = out / "parameter_summary.csv"
+            write(source, [read(ROOT / "reference_results/controls.csv")[0]])
+            original = source.read_bytes()
+            with self.assertRaisesRegex(ValueError, "overwrite the input"):
+                analyze(source, out)
+            self.assertEqual(source.read_bytes(), original)
+
+    def test_empty_experiment_is_rejected(self):
+        with TemporaryDirectory() as directory:
+            base = Path(directory)
+            source = base / "input.csv"
+            write(source, [])
+            with self.assertRaisesRegex(ValueError, "empty experiment"):
+                analyze(source, base / "analysis")
 
 
 if __name__ == "__main__":

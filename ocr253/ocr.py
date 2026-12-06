@@ -18,7 +18,7 @@ def config():
     return load(ROOT / "configs/ocr.json")
 
 
-def preflight(allow_engine_drift=False):
+def preflight():
     cfg = config()
     exe = cfg["tesseract_cmd"]
     env = {**os.environ, **cfg["env"]}
@@ -33,9 +33,7 @@ def preflight(allow_engine_drift=False):
         raise RuntimeError("Cannot locate tessdata; check tesseract --list-langs")
     model = Path(match.group(1)) / (cfg["lang"] + ".traineddata")
     digest = sha(model)
-    if not allow_engine_drift and (
-        version != cfg["expected_version"] or digest != cfg["expected_model_sha256"]
-    ):
+    if version != cfg["expected_version"] or digest != cfg["expected_model_sha256"]:
         raise RuntimeError(
             f"OCR engine/model drift: {version}, eng sha256={digest}. Activate the pinned environment."
         )
@@ -43,8 +41,6 @@ def preflight(allow_engine_drift=False):
         version_line=version,
         model_sha256=digest,
         model_path=str(model),
-        expected_match=version == cfg["expected_version"]
-        and digest == cfg["expected_model_sha256"],
     )
 
 
