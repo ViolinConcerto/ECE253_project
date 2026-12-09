@@ -9,7 +9,7 @@ This repository contains the final submission files and the code/data needed to 
 | [ECE253_Project_Report.pdf](ECE253_Project_Report.pdf) | Final report: 10 pages in the Handout 7 format |
 | [ECE253_Final_Presentation.pptx](ECE253_Final_Presentation.pptx) | Final presentation: 8 slides with speaker notes |
 
-The report pins computational snapshot [`ac971660`](https://github.com/ViolinConcerto/ECE253_project/tree/ac971660c9eaca4d90ebd10c8ce996123154ce8b). The current handoff adds the final documents and human-review records; experiment code, numerical parameters and reference score CSVs match that snapshot. Report/presentation authoring tools, intermediate outputs and retired experiments are excluded.
+Report/presentation authoring tools, intermediate outputs and retired experiments are excluded.
 
 A pinned GitHub Actions workflow checks the photo archive, tests, regenerated input hashes and a matched OCR smoke comparison on pushes and pull requests.
 
@@ -33,14 +33,7 @@ python -m unittest discover -s tests -v
 
 `doctor` checks Tesseract 5.5.4 and the exact English model SHA-256 recorded in `configs/ocr.json`. A matching package version alone does not guarantee a matching trained model. Engine/model drift stops the run; reproduction always requires the recorded engine and model. The environment pins the numerical and image libraries used for the recorded results. SciPy, scikit-image and tifffile use pip wheels inside the Conda environment, matching the measured installation and avoiding conflicting Conda imagecodecs/libjxl requirements. No PDF, PowerPoint, plotting or LaTeX dependency is needed.
 
-The shallow clone downloads the final snapshot without the retired Git history. The commands below reproduce this handoff. To inspect the report's archived computational snapshot instead, fetch it explicitly before following the report's commands:
-
-```bash
-git fetch --depth 1 origin ac971660c9eaca4d90ebd10c8ce996123154ce8b
-git checkout --detach FETCH_HEAD
-```
-
-That archived snapshot predates the final submission files and subsequent transcript-review metadata; its processing code, reference text and numerical scores are the same.
+The shallow clone downloads the final files without the retired Git history. The commands below reproduce the submitted experiments.
 
 ## Quick verification for the TA
 
