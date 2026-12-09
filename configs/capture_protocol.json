@@ -29,7 +29,9 @@
     "Precise editing operation order and whether the slider labeled Sharpness is a global or local control"
   ],
   "interpretation": "Photographic-source transfer benchmark with physically captured illumination/shadows and digitally edited blur; it does not independently validate optical camera defocus or motion blur.",
-  "human_transcript_signoff": false,
+  "human_transcript_signoff": true,
   "transcript_method": "Codex directly read each normal photograph, transcribed legible printed text line by line and performed one AI visual review. The evaluated Tesseract output was not used as ground truth.",
-  "transcript_status": "AI-transcribed reference text; team human verification remains pending."
+  "transcript_status": "All eleven reference transcripts manually reviewed and approved by Wen-Chieh Lo on 2026-12-06; no corrections.",
+  "human_review_record": "configs/transcript_review.json",
+  "human_review_date": "2026-12-06"
 }

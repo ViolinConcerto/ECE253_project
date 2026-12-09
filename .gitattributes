@@ -8,3 +8,6 @@ data/fonts/LICENSE.txt -whitespace
 data/photos/transcripts/*.txt -whitespace
 # Store the photo archive once, outside ordinary Git blobs.
 data/pic.zip filter=lfs diff=lfs merge=lfs -text
+# Final submission files remain ordinary Git binaries for direct download.
+ECE253_Project_Report.pdf binary
+ECE253_Final_Presentation.pptx binary

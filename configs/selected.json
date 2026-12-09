@@ -64,5 +64,7 @@
   "compound_selected": "Full",
   "compound_uses_normal_safety_constraint": false,
   "evaluation_previously_seen": true,
-  "human_gt_signoff": false
+  "human_gt_signoff": true,
+  "human_gt_review_record": "configs/transcript_review.json",
+  "human_gt_review_date": "2026-12-06"
 }

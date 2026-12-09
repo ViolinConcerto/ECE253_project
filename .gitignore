@@ -1,4 +1,4 @@
-# Publish only the reproducible experiment and its source data.
+# Publish reproducible experiments, source data and final submission files.
 /*
 !/.gitignore
 !/.gitattributes
@@ -13,6 +13,8 @@
 !/tests/
 !/reference_results/
 !/third_party/
+!/ECE253_Project_Report.pdf
+!/ECE253_Final_Presentation.pptx
 
 /data/*
 !/data/pic.zip
@@ -21,7 +23,7 @@
 /data/photos/*
 !/data/photos/transcripts/
 
-# Rebuild these locally. Never publish OCR caches, reports or presentations.
+# Rebuild these locally. Authoring tools, draft documents and OCR caches stay ignored.
 /data/rendered/
 /data/photos/processed/
 **/__pycache__/
