@@ -6,10 +6,10 @@ This repository contains the final submission files and the code/data needed to 
 
 | File | Purpose |
 |---|---|
-| [ECE253_Project_Report.pdf](ECE253_Project_Report.pdf) | Final report: 10 pages in the Handout 7 format |
+| [ECE253_Project_Report.pdf](ECE253_Project_Report.pdf) | Final report in the Handout 7 format; includes SmartDoc-QA external evaluation |
 | [ECE253_Final_Presentation.pptx](ECE253_Final_Presentation.pptx) | Final presentation: 8 slides with speaker notes |
 
-Report/presentation authoring tools, intermediate outputs and retired experiments are excluded.
+Report/presentation authoring tools, intermediate outputs and retired experiments are excluded. The presentation is the submitted version; the later SmartDoc-QA extension updates the report and experiment code.
 
 A pinned GitHub Actions workflow checks the photo archive, tests, regenerated input hashes and a matched OCR smoke comparison on pushes and pull requests.
 
@@ -38,7 +38,8 @@ The shallow clone downloads the final files without the retired Git history. The
 ## Quick verification for the TA
 
 ```bash
-python -m ocr253.experiments prepare --dataset all
+python -m ocr253.experiments prepare --dataset rendered
+python -m ocr253.experiments prepare --dataset photographs
 python -m ocr253.experiments run --study main --dataset all --split eval --out results/smoke --workers 2 --image-id u_p05_dim,pic_p01_shadow
 python -m ocr253.experiments verify --results results/smoke/results.csv --strict-reference
 ```
@@ -48,7 +49,11 @@ This checks two inputs and 14 method–image scores against the frozen results. 
 ## Reproduce the final comparisons
 
 ```bash
-# Regenerate 300 rendered inputs and prepare 55 phone-source inputs/references.
+# Download the pinned 120-capture public subset directly from its official ZIP.
+python -m ocr253.smartdoc fetch --workers 4
+
+# Prepare 300 rendered inputs, 55 self-collected inputs, 120 external captures
+# and 20 separately labeled noise-stress derivatives.
 python -m ocr253.experiments prepare --dataset all
 
 # Current frozen parameters, original inputs, new OCR and quality measurements.
@@ -60,7 +65,7 @@ python -m ocr253.experiments run --study controls --dataset all --split eval --o
 python -m ocr253.experiments verify --results results/controls/results.csv --strict-reference
 ```
 
-The main comparison produces 1,360 rows (744 rendered, 616 photographic-source). Controls produce 573 rows. Results include prepared pixels, raw OCR TXT/TSV, CER/WER, PSNR, global/text SSIM, per-image selection traces and provenance. CSV analysis runs automatically and writes only nonempty tables; repeat it with `analyze --results results/main/results.csv --out results/main`. Exact pixel/edit/quality matching is checked against the small, frozen `reference_results/` tables.
+The combined main comparison produces 2,296 rows (744 rendered, 616 self-collected photographic-source, 936 SmartDoc-QA). Controls produce 825 rows (573 original, 252 external). Results include prepared pixels, raw OCR TXT/TSV, CER/WER, PSNR, global/text SSIM, per-image selection traces and provenance. CSV analysis runs automatically and writes only nonempty tables; repeat it with `analyze --results results/main/results.csv --out results/main`. Exact pixel/edit/quality matching is checked against the small, frozen `reference_results/` tables.
 
 For a short smoke test, add `--image-id u_p05_dim,pic_p01_low_light` and choose a new output directory. Use `--workers 1` to minimize memory use. Independent runs need separate output directories; checkpoint reuse rejects changed code/configuration. Partially completed runs can resume the exact same command.
 
@@ -70,7 +75,7 @@ For a short smoke test, add `--image-id u_p05_dim,pic_p01_low_light` and choose 
 |---|---|
 | `ECE253_Project_Report.pdf`, `ECE253_Final_Presentation.pptx` | Final files to submit |
 | `ocr253/` | Corrections, OCR, data preparation, metrics and analysis |
-| `configs/` | Input recipes, hashes, capture protocol and frozen settings |
+| `configs/` | Input recipes, external source/split manifest, hashes, capture protocol and frozen settings |
 | `data/pic.zip` | Metadata-sanitized photographs in Git LFS |
 | `data/photos/transcripts/`, `data/fonts/` | Scoring text and exact rendering fonts |
 | `reference_results/` | Small frozen result tables for independent comparisons |
@@ -91,6 +96,35 @@ The current development grid contains 4,600 rows; pipeline development adds 224.
 
 See [experiment design](docs/EXPERIMENTS.md), [method details and attribution](docs/METHODS.md), and [capture protocol](configs/capture_protocol.json). The phone-source data are the 11-page, five-condition dataset supplied in `data/pic.zip`. The 11 reference transcripts were produced by Codex directly reading the normal photographs and performing one AI visual review. They were not copied from the evaluated Tesseract output. Wen-Chieh Lo manually checked and approved all eleven reference transcripts on 2026-12-06, with no corrections; [configs/transcript_review.json](configs/transcript_review.json) records the reviewed hashes.
 
+## SmartDoc-QA external experiments
+
+The [official SmartDoc-QA benchmark](https://smartdoc.univ-lr.fr/smartdoc-qa/) provides captured lighting, shadows, defocus and motion blur plus manually keyed English transcripts. Scoring uses its official `Ground_truth/page_*.txt` files; Tesseract is run anew on each prepared image. `configs/smartdoc.json` fixes 120 original captures: ten contemporary English pages, two phones and six capture conditions per page/phone. Pages 1–4 are development (48 captures); pages 5–10 are evaluation (72 captures). Both phones and every variant of a source page stay in one split. Twenty additional Gaussian-noise derivatives of the night-lamp inputs are labeled `night_lamp_stress`, giving 56 development/84 evaluation inputs including stress.
+
+```bash
+python -m ocr253.smartdoc fetch --workers 4
+python -m ocr253.experiments prepare --dataset smartdoc
+python -m ocr253.experiments run --study sweep --dataset smartdoc --split dev --out results/smartdoc_development --workers 2
+python -m ocr253.experiments run --study pipeline-dev --dataset smartdoc --split dev --out results/smartdoc_pipeline_development --workers 2
+python -m ocr253.experiments run --study main --dataset smartdoc --split eval --out results/smartdoc_main --workers 2
+python -m ocr253.experiments run --study controls --dataset smartdoc --split eval --out results/smartdoc_controls --workers 2
+python -m ocr253.experiments verify --results results/smartdoc_main/results.csv --strict-reference
+python -m ocr253.experiments verify --results results/smartdoc_controls/results.csv --strict-reference
+python -m ocr253.experiments verify --results results/smartdoc_development/results.csv --strict-reference
+python -m ocr253.experiments verify --results results/smartdoc_pipeline_development/results.csv --strict-reference
+```
+
+External row counts are 2,312 development, 64 pipeline-development, 936 main and 252 controls. The full report therefore has 10,321 deterministic score rows. External sweeps diagnose parameter sensitivity on development pages; main/control processing uses the original rendered-selected settings. No external evaluation score selects correction parameters. The external compound is captured **shadow plus defocus**, and is not described as an all-three-artifact capture. Night-lamp lighting is not assumed to equal the severity of the team's low-light setup.
+
+Reproduce the external development-only choices (a diagnostic, without replacing the primary settings):
+
+```bash
+python -m ocr253.experiments select --results reference_results/smartdoc_development.csv --pipeline-results reference_results/smartdoc_pipeline_development.csv --out results/smartdoc_selected_diagnostic.json
+```
+
+Each source member is checked by ZIP CRC32 and pinned SHA-256. The downloader transfers only the required members (about 440 MB) from the official 13 GB ZIP, with bounded HTTP ranges and retries. Raw third-party data, including transcripts, are downloaded locally and stay ignored. The source archive contains an older research-only/no-redistribution license, while its Zenodo metadata says CC-BY-4.0; the repo publishes the source recipe and download procedure rather than a new dataset copy.
+
+Inputs receive a fixed 90° clockwise rotation, a full-paper bounding box from the same page/phone's normal capture (shared across its conditions), and a 2048-pixel maximum side. The full-page ROI uses reference geometry; this paired setup does not evaluate blind document detection. Official text loses only its UTF-8 BOM and platform line endings. For fidelity, accepted SIFT/RANSAC or physical paper-corner geometry registers normal reference pixels into input coordinates, with paper intersection/text masks. Derived stress reuses its parent's transform. OCR inputs are never homography-warped. A normal photograph is a reference proxy rather than an ideal scan. Recompute reference geometry independently with `prepare --dataset smartdoc --recompute-registration`.
+
 ## Optional timing diagnostic
 
 The report mentions a limited three-image CPU diagnostic separately from its main comparisons. Its 36 records and reproduction command are retained:
@@ -99,7 +133,13 @@ The report mentions a limited three-image CPU diagnostic separately from its mai
 python -m ocr253.experiments benchmark --out results/runtime --repeats 3
 ```
 
-This measures four standalone policies on three selected edited-blur photos. It does not measure Full-pipeline latency; timing varies with hardware.
+The corresponding external diagnostic is:
+
+```bash
+python -m ocr253.experiments benchmark --dataset smartdoc --image-ids sd_s_p05_defocus,sd_s_p08_defocus,sd_n_p10_defocus --out results/smartdoc_runtime --repeats 3
+```
+
+Each diagnostic has 36 timed records (72 total). This measures four standalone policies on three selected edited-blur photos or three external optical-defocus captures. It does not measure Full-pipeline latency; timing varies with hardware.
 
 ## Repository boundaries
 

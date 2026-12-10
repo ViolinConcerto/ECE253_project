@@ -14,7 +14,7 @@ from PIL import Image
 from .io import ROOT, load, save, read, write, sha, now, code_hash
 from . import datasets, operators, selection
 from .ocr import preflight, recognize
-from .metrics import exact_score, edit_distance, normalize_text
+from .metrics import exact_score, distance, normalize_text
 from .prep import load_rgb, to_gray, to_uint8
 from .quality import Reference
 
@@ -34,6 +34,8 @@ def initialize():
 def single_methods(item):
     if item["dataset"] == "photographs":
         return PHOTO_SINGLE[item["condition"]]
+    if item["dataset"] == "smartdoc":
+        return selection.operators(item["condition"])
     if item["condition"] == "normal":
         return ["Untreated", "CLAHE"]
     return selection.operators(item["condition"])
@@ -43,11 +45,11 @@ def jobs(study, dataset, split):
     items = datasets.manifest(dataset, split)
     if study == "sweep":
         if split != "dev" or dataset == "photographs":
-            raise ValueError("Sweeps require --dataset rendered --split dev")
+            raise ValueError("Sweeps require rendered or smartdoc development pages")
         return [i for i in items if selection.operators(i["condition"])]
     if study == "pipeline-dev":
         if split != "dev" or dataset == "photographs":
-            raise ValueError("Pipeline selection requires rendered development only")
+            raise ValueError("Pipeline selection requires development pages")
         return [i for i in items if i["condition"] in selection.COMPOUNDS]
     if study in ["main", "controls"]:
         if split != "eval":
@@ -141,7 +143,8 @@ def worker(item, study, out, force=False, settings_path=None):
     elif study in ["main", "pipeline-dev"]:
         single = single_methods(item) if study == "main" else []
         pipeline = (
-            item["dataset"] == "photographs" or item["condition"] in selection.COMPOUNDS
+            item["dataset"] in ["photographs", "smartdoc"]
+            or item["condition"] in selection.COMPOUNDS
         )
         outputs = {}
         trace = {}
@@ -189,7 +192,7 @@ def worker(item, study, out, force=False, settings_path=None):
             native=True,
         )
         fixed = (
-            item["dataset"] == "photographs"
+            item["dataset"] in ["photographs", "smartdoc"]
             or item["condition"] == "normal"
             or item["condition"]
             in selection.DEFOCUS + selection.MOTION + selection.TRIPLES
@@ -299,8 +302,13 @@ def verify(args):
         "pipeline_development.csv",
         "controls.csv",
         "development.csv",
+        "smartdoc_main.csv",
+        "smartdoc_development.csv",
+        "smartdoc_pipeline_development.csv",
+        "smartdoc_controls.csv",
     ]:
-        references += read(ROOT / "reference_results" / name)
+        if (ROOT / "reference_results" / name).exists():
+            references += read(ROOT / "reference_results" / name)
     index = {}
     for r in references:
         key = (
@@ -320,8 +328,8 @@ def verify(args):
         truth = normalize_text((ROOT / item["transcript_path"]).read_text())
         hyp = normalize_text((ROOT / row["ocr_text"]).read_text())
         if row["ocr_text"] not in seen:
-            assert edit_distance(truth, hyp) == int(row["char_edits"])
-            assert edit_distance(truth.split(), hyp.split()) == int(row["word_edits"])
+            assert distance(truth, hyp) == int(row["char_edits"])
+            assert distance(truth.split(), hyp.split()) == int(row["word_edits"])
             seen.add(row["ocr_text"])
         key = (
             row["dataset"],
@@ -373,7 +381,7 @@ def benchmark(args):
     preflight()
     settings = load(ROOT / "configs/selected.json")
     methods = settings["methods"]
-    items = datasets.manifest("photographs", "eval")
+    items = datasets.manifest(args.dataset, "eval")
     chosen = [i for i in items if i["image_id"] in args.image_ids.split(",")]
     if len(chosen) != len(set(args.image_ids.split(","))):
         raise ValueError("Unknown benchmark image")
@@ -461,7 +469,9 @@ def main():
     s = sub.add_parser("doctor")
     s = sub.add_parser("prepare")
     s.add_argument(
-        "--dataset", choices=["all", "rendered", "photographs"], default="all"
+        "--dataset",
+        choices=["all", "rendered", "photographs", "smartdoc"],
+        default="all",
     )
     s.add_argument("--force", action="store_true")
     s.add_argument("--recompute-registration", action="store_true")
@@ -470,7 +480,9 @@ def main():
         "--study", choices=["main", "sweep", "pipeline-dev", "controls"], default="main"
     )
     s.add_argument(
-        "--dataset", choices=["all", "rendered", "photographs"], default="all"
+        "--dataset",
+        choices=["all", "rendered", "photographs", "smartdoc"],
+        default="all",
     )
     s.add_argument("--split", choices=["dev", "eval"], default="eval")
     s.add_argument("--out", type=Path, required=True)
@@ -489,6 +501,9 @@ def main():
     s.add_argument("--results", type=Path, required=True)
     s.add_argument("--strict-reference", action="store_true")
     s = sub.add_parser("benchmark")
+    s.add_argument(
+        "--dataset", choices=["photographs", "smartdoc"], default="photographs"
+    )
     s.add_argument("--out", type=Path, required=True)
     s.add_argument("--image-ids", default="pic_p01_blur,pic_p06_blur,pic_p11_blur")
     s.add_argument("--repeats", type=int, default=3)

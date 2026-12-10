@@ -1,0 +1,82 @@
+{
+  "Gamma": {
+    "label": "Gamma_g0.25",
+    "objective": 0.04113201414158187,
+    "normal_delta_pp": 0.4356083941919709,
+    "eligible": true,
+    "setting": {
+      "gamma": 0.25,
+      "label": "Gamma_g0.25",
+      "mode": "gamma"
+    }
+  },
+  "CLAHE": {
+    "label": "CLAHE_c2_t4",
+    "objective": 0.03389206525250017,
+    "normal_delta_pp": 0.33154647015340866,
+    "eligible": true,
+    "setting": {
+      "clip": 2,
+      "label": "CLAHE_c2_t4",
+      "mode": "clahe_grid",
+      "tiles": [
+        4,
+        4
+      ]
+    }
+  },
+  "Bako": {
+    "label": "Bako_b81",
+    "objective": 0.010182336044730797,
+    "normal_delta_pp": -0.013944058762237546,
+    "eligible": true,
+    "setting": {
+      "block": 81,
+      "label": "Bako_b81",
+      "mode": "bako"
+    }
+  },
+  "Sauvola": {
+    "label": "Sauvola_identity",
+    "objective": 0.01022424571825308,
+    "normal_delta_pp": 0.0,
+    "eligible": true,
+    "setting": {
+      "label": "Sauvola_identity",
+      "mode": "identity"
+    }
+  },
+  "Unsharp": {
+    "label": "Unsharp_s2_a1",
+    "objective": 0.15942470467804962,
+    "normal_delta_pp": 0.1396207636296708,
+    "eligible": true,
+    "setting": {
+      "amount": 1,
+      "label": "Unsharp_s2_a1",
+      "mode": "unsharp",
+      "sigma": 2
+    }
+  },
+  "WienerBank": {
+    "K_disk": 0.03,
+    "K_motion": 0.01,
+    "confidence_gain_threshold": 5,
+    "ringing_ratio_max": 2.0,
+    "objective": 0.20189915695438393,
+    "normal_delta_pp": 0.0,
+    "eligible": true
+  },
+  "compound_selected": "Full",
+  "compound_development_page_mean_cer": 0.14784974879127102,
+  "compound_selected_evaluation": {
+    "images": 12,
+    "source_pages": 6,
+    "cer_pct": 15.078605889203127,
+    "wer_pct": 34.40010040160642,
+    "psnr_db_mean_finite": 14.62616831806779,
+    "ssim_mean": 0.6890740085492801,
+    "text_ssim_mean": 0.6052575744295626
+  },
+  "scope": "Development-only diagnostic choices. Primary external methods remain the original rendered-selected settings."
+}

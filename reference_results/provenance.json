@@ -21,11 +21,60 @@
     "main_photographs.csv": "9d292d9811e2e4fe3bca9b3799ebee7fd10a76568efc9f45e7b23a26cb4ed91e",
     "main_rendered.csv": "556ea5b455e2e489fd5a649ffda9fc7efa1d6f12fb836d39cb15f31652512047",
     "pipeline_development.csv": "abb0ecd2f366694beeaad55af15785a53d568676c4130bf00e01cd5b56917d97",
-    "runtime.csv": "545d651a1076066b484f1bff8aaa16648f486693194ce6e929e70501b5fa3b93"
+    "runtime.csv": "545d651a1076066b484f1bff8aaa16648f486693194ce6e929e70501b5fa3b93",
+    "smartdoc_controls.csv": "0e48bd2119101cfc7f95cb94a176f16d26892b230826e846a05f9427046e1b81",
+    "smartdoc_development.csv": "3d6f3f926a13065adbf8b2c1186f509b5e1dcc6aebd9b2c551e81082a886e728",
+    "smartdoc_development_diagnostics.json": "ebfcc96d87e7361cf5965ef02028e50decf8feda391045e293262ce72fddb629",
+    "smartdoc_main.csv": "18bac6f5a267e495be408aa1abba777a85833b65d073fdbcc0040cec02e7b28f",
+    "smartdoc_pipeline_development.csv": "75636ed28476dfa0208c05a9c3acf2bb12423632426e87f03f5553b9148d8e66",
+    "smartdoc_runtime.csv": "b98c636463f206580185d98507811524a7b5e9c5813d76bea9b3c92de4e9d130"
   },
   "human_gt_signoff": true,
   "original_private_photo_archive_sha256": "92cae3092f4c770028acc7cedd0b913488bea28c62f255bd770b8566f0167bb9",
   "photo_metadata_sanitized": true,
   "human_gt_review_record": "configs/transcript_review.json",
-  "human_gt_review_date": "2026-12-06"
+  "human_gt_review_date": "2026-12-06",
+  "smartdoc_extension": {
+    "captured_images": 120,
+    "derived_noise_stress": 20,
+    "dev_inputs": 56,
+    "evaluation_inputs": 84,
+    "dev_source_pages": 4,
+    "evaluation_source_pages": 6,
+    "devices": 2,
+    "score_rows": {
+      "main": 936,
+      "development": 2312,
+      "controls": 252,
+      "pipeline_development": 64
+    },
+    "deterministic_rows": 3564,
+    "runtime_rows": 36,
+    "primary_settings_unchanged": true,
+    "settings_sha256": "af24533b6a26d21389178ba3a6c661023bb3038381b12d2fa054052e7e90c2bc",
+    "recipe_sha256": "13be14c025a1b356b2f8c83fa9e6a405952e9ad63e096c334a3e908f8ed7e136",
+    "manifest_sha256": "3304b76613a99a6ca861a0d23fddc2a95f913b7fdb33c2073ebadf155b505b83",
+    "code_hashes_at_execution": {
+      "ocr253/__init__.py": "7d5c310c161cf4c0d3460af6e5824d279eb7bf675f63302b9787a9608717a630",
+      "ocr253/analysis.py": "155128d8d57a69464769371ffe34981fbb57514eb5806b21f1485c5831a0fcb8",
+      "ocr253/archive.py": "a3f0aa21480e775815f565b015c779f35854fa0744a8007a5cd46704f6017865",
+      "ocr253/datasets.py": "914913bd590da34b70b5371aaaecb2f4d8cac84955474c8a5c80862087b17513",
+      "ocr253/experiments.py": "c033aa5f206713772195cb3ece75e5887d9a3dea90003a8387e336335c4f8309",
+      "ocr253/io.py": "0c1d43b1eb24243a6fb0bd078e93f8037ce46407991a41080c6e71f880a91fcb",
+      "ocr253/metrics.py": "bed96ca161e1c2034f0625d7235074e763566168dddced4208f5dcc214dcf3f4",
+      "ocr253/ocr.py": "0efd95dea1c1969e63668d95df980060f42e89b197ba4088f5e9df2f565e2225",
+      "ocr253/operators.py": "ec8d4610c9a2482ab6415fdbc33259e0e7e8ece55a0dc10a908d381fc9e03112",
+      "ocr253/prep.py": "fffb10ba6699766ec9258de8f49c701c078f268b2e1aefbb0088cea05ad147ba",
+      "ocr253/psf.py": "387df93dcd9634ba5a5eb8164966333a560248c57528418d77228d37808b7e65",
+      "ocr253/quality.py": "f67b8b4b89aae2a5112ee787dd783d22e9a7d64e3dfeca1ee0dcd774fa85d9bf",
+      "ocr253/selection.py": "40fcc03970b9e910727a173dd1f8372d058301945701071a94cfb58cda12bba5",
+      "ocr253/shadow.py": "23e089e8f8b6ec2ccee3ceb63854a34fe324cb0a699291a69d937643884ffe66",
+      "ocr253/smartdoc.py": "20c293ecc66bbd4e50f313f3f52fedfe9dbd975b1b1a813b8d905cb1f39a7f9b",
+      "configs/selected.json": "af24533b6a26d21389178ba3a6c661023bb3038381b12d2fa054052e7e90c2bc",
+      "configs/ocr.json": "2871a99e23668409ac5b7eda0f9a4509b8a863cfd7b576c5d947678f62b21869",
+      "configs/smartdoc.json": "13be14c025a1b356b2f8c83fa9e6a405952e9ad63e096c334a3e908f8ed7e136",
+      "configs/smartdoc_manifest.csv": "3304b76613a99a6ca861a0d23fddc2a95f913b7fdb33c2073ebadf155b505b83"
+    },
+    "source": "Official SmartDoc-QA Zenodo record5293201; source members pinned by CRC32 and SHA256; no raw redistribution."
+  }
 }

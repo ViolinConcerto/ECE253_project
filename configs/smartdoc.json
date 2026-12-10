@@ -1,0 +1,2322 @@
+{
+  "source_url": "https://zenodo.org/api/records/5293201/files/Dataset%20SmartDoc-QA.zip/content",
+  "archive_bytes": 13659581479,
+  "archive_md5": "643c5e54606626694b17ac5b8984baab",
+  "paper_url": "https://audinm.univ-lr.fr/wp-content/uploads/2018/01/smartDoc.pdf",
+  "official_url": "https://smartdoc.univ-lr.fr/smartdoc-qa/",
+  "max_side": 2048,
+  "split_by_source_page": {
+    "dev": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "protocol": "Frozen rendered-selected settings for primary external evaluation. External-development sweeps are diagnostic and never tune held-out external pages. Both devices and every condition for a page share its split.",
+  "license_note": "Zenodo metadata labels CC-BY-4.0; archive contains an older research-only/no-redistribution license PDF. Preserve both sources and avoid republishing raw dataset until terms clarified.",
+  "entries": [
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0.jpg",
+      "size": 4624430,
+      "compressed_size": 4593113,
+      "header_offset": 12830546419,
+      "compression": 8,
+      "crc32": "1f41bc9a",
+      "sha256": "571e4f3f4076cff2176b29217e5ed3b6409f84c8cc78178e61c4ddd06e7f0a7b"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L3_r35_a0_b0.jpg",
+      "size": 4554242,
+      "compressed_size": 4534956,
+      "header_offset": 12857355952,
+      "compression": 8,
+      "crc32": "715c08e8",
+      "sha256": "f1406e78a7f75a61e9b6d0ebc7f9a5f5e339865ab6911e9acde0503559b52211"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L4_r35_a0_b0.jpg",
+      "size": 5476125,
+      "compressed_size": 5470176,
+      "header_offset": 12861891028,
+      "compression": 8,
+      "crc32": "bffe0ab8",
+      "sha256": "0fe9076600ee3a9197f4ce9dd2bf674b760d469130e170f73e18ee473bb3ace9"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3948376,
+      "compressed_size": 3935958,
+      "header_offset": 12839142044,
+      "compression": 8,
+      "crc32": "6b258602",
+      "sha256": "602475f4f8f9b10a72c456300def3fdc90a00dda0cc17a3ac4e2dd40e55f26f8"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3549250,
+      "compressed_size": 3536688,
+      "header_offset": 12846845240,
+      "compression": 8,
+      "crc32": "e71f441d",
+      "sha256": "ec1afa53821fc2b895dcab4ddd0528c713bd971cbb181552c104f5148c64187d"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D1_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D1_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4495825,
+      "compressed_size": 4492165,
+      "header_offset": 8409302432,
+      "compression": 8,
+      "crc32": "187d54d4",
+      "sha256": "8b14ca58d297042468e7f5dbcc55227de332c9789aab2d8033199ca0c652a8a1"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0.jpg",
+      "size": 4499287,
+      "compressed_size": 4470203,
+      "header_offset": 13242254637,
+      "compression": 8,
+      "crc32": "730033bf",
+      "sha256": "9b1aa3b93b46988e0c3ec64353fceae236a12481345bbab93d8012262a87fccb"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L3_r35_a0_b0.jpg",
+      "size": 4281120,
+      "compressed_size": 4261467,
+      "header_offset": 13268026698,
+      "compression": 8,
+      "crc32": "41030777",
+      "sha256": "83b0601c170d314fcb6613e170fe035735151da0a325997c48712390299cba73"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L4_r35_a0_b0.jpg",
+      "size": 5453904,
+      "compressed_size": 5446281,
+      "header_offset": 13272288285,
+      "compression": 8,
+      "crc32": "eae7cd31",
+      "sha256": "06635f4b110fff2263e051622e726f8eed7a01ec008ffa40f130aa5cdfcbb653"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3629700,
+      "compressed_size": 3614003,
+      "header_offset": 13250580046,
+      "compression": 8,
+      "crc32": "a3ba240b",
+      "sha256": "c6c97fb4dd044e2d46b02ae2a54cfb48d3d015ab715fba583c2391d8158003b1"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3483350,
+      "compressed_size": 3469438,
+      "header_offset": 13257955312,
+      "compression": 8,
+      "crc32": "b881f756",
+      "sha256": "b7e86d0f1b113ad7ab8d77b368806a4ce6e5640ebf0224e45001568894596c45"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D2_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D2_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4510744,
+      "compressed_size": 4507188,
+      "header_offset": 10554622342,
+      "compression": 8,
+      "crc32": "22512988",
+      "sha256": "0b2affa805ce246035ab393256eac31d508800f2ee4ace760c00c6c7522ef034"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0.jpg",
+      "size": 4471545,
+      "compressed_size": 4442863,
+      "header_offset": 13323875257,
+      "compression": 8,
+      "crc32": "a30ec217",
+      "sha256": "60ab80ace73fd5fcc37ad4c750a249b3e97737edd6ff738e3c48d5de091cbde1"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L3_r35_a0_b0.jpg",
+      "size": 4486787,
+      "compressed_size": 4468290,
+      "header_offset": 13350708343,
+      "compression": 8,
+      "crc32": "630acd88",
+      "sha256": "d3ed1ab61819bdf1b981dfab7b5ff5008ad85f415970d7092f6f80e5effc57eb"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L4_r35_a0_b0.jpg",
+      "size": 5430489,
+      "compressed_size": 5423157,
+      "header_offset": 13355176753,
+      "compression": 8,
+      "crc32": "a774454b",
+      "sha256": "04c2b61dec45486df4991bca2af3db6dc943388e2793cf365eb1a7dbae152227"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3911121,
+      "compressed_size": 3899587,
+      "header_offset": 13332283832,
+      "compression": 8,
+      "crc32": "736f15a5",
+      "sha256": "5a0cb7781a9d90e16f3c605d049dd2c27c6636d812424fcffc5b4c06e308c360"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3732068,
+      "compressed_size": 3720010,
+      "header_offset": 13339829331,
+      "compression": 8,
+      "crc32": "7cbc0a19",
+      "sha256": "f8468c2a2d32853a02bc18e787165d2c47743ec45e8662e09a76ad2c8fdf3968"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D3_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D3_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4568327,
+      "compressed_size": 4564759,
+      "header_offset": 10995198883,
+      "compression": 8,
+      "crc32": "4065f86f",
+      "sha256": "bdc0aa16a19fbedd27e65c3369f868f0669c4b81868556db699f6261cec194aa"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0.jpg",
+      "size": 4154052,
+      "compressed_size": 4130077,
+      "header_offset": 13370381487,
+      "compression": 8,
+      "crc32": "f31e1e8c",
+      "sha256": "97d5bba403b04bf50008a727d186866a29e8879ba1afb0eddf847fb15dd0f0c2"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L3_r35_a0_b0.jpg",
+      "size": 4103436,
+      "compressed_size": 4085895,
+      "header_offset": 13395692485,
+      "compression": 8,
+      "crc32": "cf229a29",
+      "sha256": "0cc7a4fdb0052124397d4c86cc2a7570a72de19ed6c0c4d5ab057a488db55469"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L4_r35_a0_b0.jpg",
+      "size": 5159248,
+      "compressed_size": 5154552,
+      "header_offset": 13399778500,
+      "compression": 8,
+      "crc32": "91b961d0",
+      "sha256": "9ea6f734a8f45d726fc1c97d6176d893fab7b1ec7abe518c75befb7cb8298fe4"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3717836,
+      "compressed_size": 3705691,
+      "header_offset": 13378090549,
+      "compression": 8,
+      "crc32": "e01a2edf",
+      "sha256": "beef2d2fc3bc8875dae8be0ab18d448594ac299310164276e5654efe4b4f6db1"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3404208,
+      "compressed_size": 3391830,
+      "header_offset": 13385428357,
+      "compression": 8,
+      "crc32": "bb83109b",
+      "sha256": "962781037ff2a8304402a99b3a8e530cb3b65a2512c011e0650ddba70bece6c0"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D4_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D4_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4379068,
+      "compressed_size": 4375248,
+      "header_offset": 11232007927,
+      "compression": 8,
+      "crc32": "0a931c54",
+      "sha256": "65cf96563e278d1511e90f7166a01c7c5007fde3d67f70135d9851c171bc03a9"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0.jpg",
+      "size": 4564269,
+      "compressed_size": 4536924,
+      "header_offset": 13415061232,
+      "compression": 8,
+      "crc32": "af4c2259",
+      "sha256": "762cb1d660676cb023d77ec4aaac9cba949540e3fddd742ee89b104c47cccf9f"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L3_r35_a0_b0.jpg",
+      "size": 4465553,
+      "compressed_size": 4447269,
+      "header_offset": 13441649080,
+      "compression": 8,
+      "crc32": "0170d7fc",
+      "sha256": "c4b5c0baa4155a4cd5208507000bd52d07e6eb5f0bc7a0f38d55598783d5d433"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L4_r35_a0_b0.jpg",
+      "size": 5373100,
+      "compressed_size": 5367576,
+      "header_offset": 13446096469,
+      "compression": 8,
+      "crc32": "0904d412",
+      "sha256": "7cd97c9fa19a5b664cd42c4b1bcdc17bdce72cf82c167c30fb329324c33e7386"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3935842,
+      "compressed_size": 3923915,
+      "header_offset": 13423616245,
+      "compression": 8,
+      "crc32": "218255ce",
+      "sha256": "806c9ba4e927915da89e7ddce5e8923a25f0167f6047dee8a3080056b8d5e349"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3457610,
+      "compressed_size": 3445804,
+      "header_offset": 13431342133,
+      "compression": 8,
+      "crc32": "b8867a09",
+      "sha256": "1c85f63b90942c0851a3fef728887e43bff74386dee0752cf4f37e13b3f670d4"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D5_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D5_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4382865,
+      "compressed_size": 4379167,
+      "header_offset": 11474507231,
+      "compression": 8,
+      "crc32": "1599e2b9",
+      "sha256": "0df06a27484926ea62bc47e87b5796274702026b8d632e738486dc63e30b7065"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0.jpg",
+      "size": 4140182,
+      "compressed_size": 4117071,
+      "header_offset": 13461787249,
+      "compression": 8,
+      "crc32": "a14a329f",
+      "sha256": "98a38ca91bb458969024cc0b95d624b9569cdb53db89cf8c1d7cd26c942e07e0"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L3_r35_a0_b0.jpg",
+      "size": 3929374,
+      "compressed_size": 3916045,
+      "header_offset": 13487402417,
+      "compression": 8,
+      "crc32": "77231f76",
+      "sha256": "e04b9e4ef268cdf119684a861aa2a3af3d3084312550024177ffd68f4b698592"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L4_r35_a0_b0.jpg",
+      "size": 5025946,
+      "compressed_size": 5020569,
+      "header_offset": 13491318582,
+      "compression": 8,
+      "crc32": "2cc7a0e5",
+      "sha256": "e14ff4ad7e75d55acd97b836d01e80771fd5b91febed690011c53ffed6210198"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3693073,
+      "compressed_size": 3680534,
+      "header_offset": 13469644797,
+      "compression": 8,
+      "crc32": "4ac79993",
+      "sha256": "700398e7d9d04d56a7ee4220d91d1b2a01007eccfc35b0e8109c858c4cf107b7"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3475972,
+      "compressed_size": 3463972,
+      "header_offset": 13476972250,
+      "compression": 8,
+      "crc32": "4ccba119",
+      "sha256": "f3c3a654b0a87261da9860bbbbc37bd72718c9b2b1a7f7e5348a26829b537999"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D6_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D6_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4539032,
+      "compressed_size": 4535654,
+      "header_offset": 11708538251,
+      "compression": 8,
+      "crc32": "eaa4b60a",
+      "sha256": "39f7276d515333080711f2e15a90fcafd617b1ea82ef44514cbb722e2cb0949e"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0.jpg",
+      "size": 4403973,
+      "compressed_size": 4375128,
+      "header_offset": 13506292145,
+      "compression": 8,
+      "crc32": "037c93f9",
+      "sha256": "243955a3517c83a85cd482e264a2c415bd41cbe31bc9e85687fb9b69864d2e3b"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L3_r35_a0_b0.jpg",
+      "size": 4272728,
+      "compressed_size": 4254816,
+      "header_offset": 13532666366,
+      "compression": 8,
+      "crc32": "07b4ac4d",
+      "sha256": "1120406b733b1e876b5e477b27f814951169d980e3085f16c877768776d93750"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L4_r35_a0_b0.jpg",
+      "size": 5387980,
+      "compressed_size": 5381740,
+      "header_offset": 13536921302,
+      "compression": 8,
+      "crc32": "8d6d10c7",
+      "sha256": "4d43b6569631af28a41a187090d99c1a568e6c41e54809f1489280d625595f32"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3770751,
+      "compressed_size": 3757641,
+      "header_offset": 13514551924,
+      "compression": 8,
+      "crc32": "44f922f2",
+      "sha256": "937876b3ea742dc975fb95e3aad4a8f5eab42ff42cf7bf496b85957b50550755"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3616446,
+      "compressed_size": 3603568,
+      "header_offset": 13522068167,
+      "compression": 8,
+      "crc32": "c93de99a",
+      "sha256": "1d3d5170e02b301e3e9f17791ad6aaa07120f23f0ce9507bb1cf1b262f72d09b"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D7_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D7_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4441435,
+      "compressed_size": 4437501,
+      "header_offset": 11955142690,
+      "compression": 8,
+      "crc32": "ec9e525b",
+      "sha256": "8387a4c01d0aa61a124d8bd09efe49efc68ad6af75cdd63b5d1af6fd680b1d42"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0.jpg",
+      "size": 4208763,
+      "compressed_size": 4184495,
+      "header_offset": 13552405846,
+      "compression": 8,
+      "crc32": "95311b5f",
+      "sha256": "94070bc3c419fe8e956983640f571ddc8cd49b99674cf4d2ca45d64dfa62709e"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L3_r35_a0_b0.jpg",
+      "size": 4192727,
+      "compressed_size": 4175698,
+      "header_offset": 13577048899,
+      "compression": 8,
+      "crc32": "7de4addf",
+      "sha256": "7ff04500acc31aaaa08b5baa28164e4bd842c36fac18cc6758075d9d0217f4e1"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L4_r35_a0_b0.jpg",
+      "size": 5090289,
+      "compressed_size": 5086360,
+      "header_offset": 13581224717,
+      "compression": 8,
+      "crc32": "3db05cdc",
+      "sha256": "807fc7dcd2e6e49600b0ece36354bbdaf0bc8c94e286914f2ffb287eaf79c9db"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3609924,
+      "compressed_size": 3596746,
+      "header_offset": 13560306051,
+      "compression": 8,
+      "crc32": "b8df751a",
+      "sha256": "b1dcb6e565d1092e0c8d0bf342e25c114929be66c325bebe076edfc20f7907a1"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3377331,
+      "compressed_size": 3364907,
+      "header_offset": 13567249464,
+      "compression": 8,
+      "crc32": "69ca4cdf",
+      "sha256": "f4d9de9748a0dc431123e28861b085c0316d4812c2737fca20d349f155d8418e"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D8_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D8_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4324848,
+      "compressed_size": 4321196,
+      "header_offset": 12187284857,
+      "compression": 8,
+      "crc32": "fdb4d2e6",
+      "sha256": "39db6d792b68cb9b807bf7d1f047abaee6d6e4b7a31181558217b81191ec5c16"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0.jpg",
+      "size": 4012149,
+      "compressed_size": 3987830,
+      "header_offset": 13596103697,
+      "compression": 8,
+      "crc32": "3e2a3f10",
+      "sha256": "10d1f5529534c210e365c5da5b400d06eef8d6cadfabb41f321e1d90259d0fa4"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L3_r35_a0_b0.jpg",
+      "size": 3939893,
+      "compressed_size": 3925312,
+      "header_offset": 13621033455,
+      "compression": 8,
+      "crc32": "02ebdce2",
+      "sha256": "d204f1912d58477630cb2ad5c13bab06027b9510ef03434e0d42b817134d4413"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L4_r35_a0_b0.jpg",
+      "size": 5123276,
+      "compressed_size": 5116790,
+      "header_offset": 13624958887,
+      "compression": 8,
+      "crc32": "49677955",
+      "sha256": "12670a558ec268f6340d247c7cd18c6b4464ee853d9f87da467cbffa12dbbe10"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3288369,
+      "compressed_size": 3275093,
+      "header_offset": 13603794781,
+      "compression": 8,
+      "crc32": "87084f30",
+      "sha256": "a6dd60c13d52087feecbaff730dd662cd7b985cfde44e97fd82f0c520256c92a"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3608490,
+      "compressed_size": 3596416,
+      "header_offset": 13610607762,
+      "compression": 8,
+      "crc32": "3a669d51",
+      "sha256": "f908b382632741054f7e40ec309ca56e200d9c12a9f77196c12b63bc7c33e2f8"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D9_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D9_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4513729,
+      "compressed_size": 4509938,
+      "header_offset": 12419537969,
+      "compression": 8,
+      "crc32": "4485b7ad",
+      "sha256": "7817f2410db4edbf2ecd52ddf8549b533381e3b76d7d9297eb9f06f6381c339a"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0.jpg",
+      "size": 4345366,
+      "compressed_size": 4317890,
+      "header_offset": 12452473261,
+      "compression": 8,
+      "crc32": "0c47c6dd",
+      "sha256": "3989272ec1c6d0e55671290daf55a79238e22b9a026df72c9626fdfb23fd4162"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L3_r35_a0_b0.jpg",
+      "size": 4310639,
+      "compressed_size": 4291568,
+      "header_offset": 12478286042,
+      "compression": 8,
+      "crc32": "068c259f",
+      "sha256": "e70ec488ee674e02e7a8279267498740075eb4f9ab9bf94d02d66be534f21d05"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L4_r35_a0_b0.jpg",
+      "size": 5318140,
+      "compressed_size": 5311516,
+      "header_offset": 12482577731,
+      "compression": 8,
+      "crc32": "8aa9ce9b",
+      "sha256": "c04e32729ee1457b258bd2139d91caf759ce84bdedbccb1f90000c505a0c7ca7"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3628287,
+      "compressed_size": 3615446,
+      "header_offset": 12460645883,
+      "compression": 8,
+      "crc32": "93857201",
+      "sha256": "63405fa2baadee0cbd114ec83c28dc839d5248e25b2fcde6c74ad2aa457ad69f"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0_Ob2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0_Ob2.jpg",
+      "size": 3505017,
+      "compressed_size": 3493060,
+      "header_offset": 12467898616,
+      "compression": 8,
+      "crc32": "14750c1e",
+      "sha256": "f2671396e35f04c05887d125f434663046e1f5a8da91fa8ba34c174ce0e4e7a0"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D10_L4_r35_a0_b0_Ob1.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Samsung_phone/Images/M_Img_Android_D10_L4_r35_a0_b0_Ob1.jpg",
+      "size": 4426740,
+      "compressed_size": 4423078,
+      "header_offset": 6346600130,
+      "compression": 8,
+      "crc32": "28a665f9",
+      "sha256": "217528f9b4fe6ed4eccb8ddf09b19bb60ffa23c0d22474fc873f57c24d18ada7"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0.jpg",
+      "size": 3457851,
+      "compressed_size": 3448898,
+      "header_offset": 5415718663,
+      "compression": 8,
+      "crc32": "af005d00",
+      "sha256": "d74c2a17ef8543611d9bb8805950e67ff2e8f2ff4284bebbc06e075a1b8c8178"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L3_r35_a0_b0.jpg",
+      "size": 2676203,
+      "compressed_size": 2666786,
+      "header_offset": 5438618882,
+      "compression": 8,
+      "crc32": "2365586a",
+      "sha256": "f119815d3585c6b6a96d27fc5f06166af7ab73ba8ae9a09b0b8a4b96d1db69a3"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L4_r35_a0_b0.jpg",
+      "size": 3165511,
+      "compressed_size": 3157856,
+      "header_offset": 5441285781,
+      "compression": 8,
+      "crc32": "75acbd66",
+      "sha256": "94b6fb189891f80f948cce7505cf4fb02fedd9c6e8ac5973307d63957fa360b3"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3107619,
+      "compressed_size": 3100234,
+      "header_offset": 5422281866,
+      "compression": 8,
+      "crc32": "6e9ea086",
+      "sha256": "1866538c679f6f9e2db108046336bbcd07b68e6686c486c888faaad105e3bb96"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3235686,
+      "compressed_size": 3228384,
+      "header_offset": 5428511135,
+      "compression": 8,
+      "crc32": "3450008d",
+      "sha256": "2843c360566af792ae1b1c3dddfc9578a095bc8dcd7c597adc5bed5f0fd2ff12"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D1_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D1_L4_r35_a0_b0_Ob820.jpg",
+      "size": 2992960,
+      "compressed_size": 2985402,
+      "header_offset": 1745129170,
+      "compression": 8,
+      "crc32": "83b360b4",
+      "sha256": "eb5cdbe3138b68c9314d062321b26170dfc8c3608ad3fac91251404d610cbb41"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0.jpg",
+      "size": 3197013,
+      "compressed_size": 3188072,
+      "header_offset": 5808755750,
+      "compression": 8,
+      "crc32": "5b5744db",
+      "sha256": "324e199f3e584ae32b5b7b5e0d23c97d79f064990626c0688792cf0166ca6842"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L3_r35_a0_b0.jpg",
+      "size": 2647966,
+      "compressed_size": 2638357,
+      "header_offset": 5830959711,
+      "compression": 8,
+      "crc32": "690ab1ab",
+      "sha256": "dfea2ef6de51088d18b4629dac55d59e6899ad449715ab611b2074b89ec93b42"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L4_r35_a0_b0.jpg",
+      "size": 3149366,
+      "compressed_size": 3141732,
+      "header_offset": 5833598181,
+      "compression": 8,
+      "crc32": "5332386f",
+      "sha256": "39107570af3a87276d066b84a27dc4f9fb883e1c19bbb57f0f68c004aca2610b"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3123057,
+      "compressed_size": 3115738,
+      "header_offset": 5815007223,
+      "compression": 8,
+      "crc32": "d68f03a8",
+      "sha256": "bd069df26a37f8365b8e8efec9a6506b7be3086bcc7bcecb5a7f46d4e4133bc4"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3181098,
+      "compressed_size": 3173721,
+      "header_offset": 5821221053,
+      "compression": 8,
+      "crc32": "0b9cf9d5",
+      "sha256": "afc81798272a93898832c89c9f77d7a35de436dd98009665ba9534d23af05c96"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D2_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D2_L4_r35_a0_b0_Ob820.jpg",
+      "size": 2932863,
+      "compressed_size": 2925291,
+      "header_offset": 3708043326,
+      "compression": 8,
+      "crc32": "ae5d0785",
+      "sha256": "b86ed0aeeed482618c907db736b9aaeb58b1f50aee07871a616d47093ecf75e8"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0.jpg",
+      "size": 3602002,
+      "compressed_size": 3591322,
+      "header_offset": 5881300363,
+      "compression": 8,
+      "crc32": "a6ecde9f",
+      "sha256": "befeefb092ab2eacad5e7fd8baab4d4a521011ab57a3b711b3f6360acac53391"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L3_r35_a0_b0.jpg",
+      "size": 2646362,
+      "compressed_size": 2635951,
+      "header_offset": 5904839448,
+      "compression": 8,
+      "crc32": "3fd7ab6b",
+      "sha256": "3d6cf61b8b673583c6e01b7cae0fdec4ebe8cb5caf30bd557e9360e6e744f8dd"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L4_r35_a0_b0.jpg",
+      "size": 3209780,
+      "compressed_size": 3201312,
+      "header_offset": 5907475512,
+      "compression": 8,
+      "crc32": "12734204",
+      "sha256": "db17e4891042a041458d5f2f931fb0c5fd5d9b366335b36032f0b2ca534e4969"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3229871,
+      "compressed_size": 3222568,
+      "header_offset": 5888031544,
+      "compression": 8,
+      "crc32": "3d76114d",
+      "sha256": "5cdd2e519e3045433fd1a12d6eb2407b05bd87cd2bf3abd11fefe29f50d579c8"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3388345,
+      "compressed_size": 3380556,
+      "header_offset": 5894618465,
+      "compression": 8,
+      "crc32": "f495da4f",
+      "sha256": "9589cb29fb178d0bb1306e0661d52a55f1ecd1425a4fefc1fe9c5a80804bded3"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D3_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D3_L4_r35_a0_b0_Ob820.jpg",
+      "size": 3025659,
+      "compressed_size": 3018028,
+      "header_offset": 4066369139,
+      "compression": 8,
+      "crc32": "bf3012cf",
+      "sha256": "36e5737b4ff15115ac5a8c185e7334dc3a88ada3e8aeca16b3aaa6f428b8b263"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0.jpg",
+      "size": 3509219,
+      "compressed_size": 3499508,
+      "header_offset": 5917232865,
+      "compression": 8,
+      "crc32": "2b7f6d4a",
+      "sha256": "ed0e6719a4b21326f09c531076705b5c1bee5887bb6480eb5a385ec5b5326635"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L3_r35_a0_b0.jpg",
+      "size": 2559696,
+      "compressed_size": 2549601,
+      "header_offset": 5940266990,
+      "compression": 8,
+      "crc32": "d6b2a903",
+      "sha256": "94a96d92ce6551064344e1e2bcf51e134ee042f9cef974167ba50224773ffc6f"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L4_r35_a0_b0.jpg",
+      "size": 3072089,
+      "compressed_size": 3064466,
+      "header_offset": 5942816704,
+      "compression": 8,
+      "crc32": "9d3c91bf",
+      "sha256": "d319b37d67051bd6b973c4a655f2b9b18c86e85a41303ec005a9475ea2ed7c57"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3146115,
+      "compressed_size": 3138719,
+      "header_offset": 5923799629,
+      "compression": 8,
+      "crc32": "ec7c747b",
+      "sha256": "17ea09073e1229829e26c1045a3aa081a4f2e39817e17c56d52fc77efb9aefd7"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3368319,
+      "compressed_size": 3360747,
+      "header_offset": 5930219546,
+      "compression": 8,
+      "crc32": "cc56b1b9",
+      "sha256": "82a6c4b5c27ac6f9e527e3ffe5ae77d01e7653599619762525d56b3845adafd2"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D4_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D4_L4_r35_a0_b0_Ob820.jpg",
+      "size": 2959589,
+      "compressed_size": 2952011,
+      "header_offset": 4237561755,
+      "compression": 8,
+      "crc32": "fb684b3b",
+      "sha256": "d324c618b4cf786af2e344e74c8df93dfa4567622e9e99e5ea75233a74594127"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0.jpg",
+      "size": 3518405,
+      "compressed_size": 3509109,
+      "header_offset": 5952187171,
+      "compression": 8,
+      "crc32": "d22e7bba",
+      "sha256": "06a2c84480e886aaf79b6502eef29fea212130feae891145f9b58c514b895081"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L3_r35_a0_b0.jpg",
+      "size": 2928386,
+      "compressed_size": 2919794,
+      "header_offset": 5974786126,
+      "compression": 8,
+      "crc32": "1b47e17a",
+      "sha256": "f26273786d2f9aa74809f8d366eca4b56cd3cff701060ad75939c9ef042025e2"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L4_r35_a0_b0.jpg",
+      "size": 3140065,
+      "compressed_size": 3132497,
+      "header_offset": 5977706033,
+      "compression": 8,
+      "crc32": "ec917ac3",
+      "sha256": "8344f70535bebc7c25305f7aaa2f97bf14e705d1283da7435b5a65d89c66d6e6"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3085203,
+      "compressed_size": 3077537,
+      "header_offset": 5958732287,
+      "compression": 8,
+      "crc32": "c52fd6f5",
+      "sha256": "f5cd0d295ba73834a71deaaaf91e3b420283645b65fa4506228c1241a0a5254e"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3262723,
+      "compressed_size": 3255312,
+      "header_offset": 5964940635,
+      "compression": 8,
+      "crc32": "3c43da36",
+      "sha256": "1e33abe40f6385220b0ca88cfc64abc65ac6841ef84a154bfcc8ef23018dcd68"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D5_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D5_L4_r35_a0_b0_Ob820.jpg",
+      "size": 3027944,
+      "compressed_size": 3020410,
+      "header_offset": 4406858191,
+      "compression": 8,
+      "crc32": "95fd1a4d",
+      "sha256": "6b2184bff6c3dda89e25c30c6beec98d55ef3dca8267b7a3c14244173b5da363"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0.jpg",
+      "size": 3226905,
+      "compressed_size": 3217684,
+      "header_offset": 5986935690,
+      "compression": 8,
+      "crc32": "0f5c8fc9",
+      "sha256": "5474f9d03f5726a9f8d1166c126bbfc0fbb3933f1d82b6c1926d4b9dc5ec54b5"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L3_r35_a0_b0.jpg",
+      "size": 2517713,
+      "compressed_size": 2508181,
+      "header_offset": 6008358344,
+      "compression": 8,
+      "crc32": "24231626",
+      "sha256": "3e347ea05bab897c3598c7bf46950cc6567006cd3f0d6f151ad8756f44a61a0c"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L4_r35_a0_b0.jpg",
+      "size": 3073716,
+      "compressed_size": 3065969,
+      "header_offset": 6010866638,
+      "compression": 8,
+      "crc32": "c89ed5eb",
+      "sha256": "9958a22526a21ca0bf45e450da4ba39cfaf52bddaf44e74683bfbba142baebea"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0_Mb2.jpg",
+      "size": 2987759,
+      "compressed_size": 2980428,
+      "header_offset": 5993122002,
+      "compression": 8,
+      "crc32": "4ba204ed",
+      "sha256": "8bf65c4b0a71af6e154553f9a22a36b7fc7bbf620082daa515522e94b108b4ad"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3102869,
+      "compressed_size": 3095300,
+      "header_offset": 5999073729,
+      "compression": 8,
+      "crc32": "45cc6454",
+      "sha256": "18de425273d7fe495962cc944db32d82bac51e2ce1b8757a67724551a5a52893"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D6_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D6_L4_r35_a0_b0_Ob820.jpg",
+      "size": 2966195,
+      "compressed_size": 2958672,
+      "header_offset": 4572659631,
+      "compression": 8,
+      "crc32": "3741a05f",
+      "sha256": "a7b986528829368d51263ddccf9f945a91b66a6e3848810e2ea50b0e01b08659"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0.jpg",
+      "size": 3353055,
+      "compressed_size": 3344337,
+      "header_offset": 6020077911,
+      "compression": 8,
+      "crc32": "4145e141",
+      "sha256": "cc791bb7d4f662d059d2d532352ea395ceb32073e823f78284b377e7d5831df4"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L3_r35_a0_b0.jpg",
+      "size": 2599010,
+      "compressed_size": 2588928,
+      "header_offset": 6041839967,
+      "compression": 8,
+      "crc32": "833d7b6f",
+      "sha256": "7577a531aabef12c1816fb1b4e8d433210b0a197536b63d44388fee083ada6d9"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L4_r35_a0_b0.jpg",
+      "size": 3091834,
+      "compressed_size": 3084021,
+      "header_offset": 6044429008,
+      "compression": 8,
+      "crc32": "46264a04",
+      "sha256": "e95f68bb296d974c7de440e3df81ec113f2f96d215790df655d16ea9342d1743"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0_Mb2.jpg",
+      "size": 2943836,
+      "compressed_size": 2936460,
+      "header_offset": 6026349243,
+      "compression": 8,
+      "crc32": "670b0d57",
+      "sha256": "212a5900d35f90b40d2e0ab83469f682a7db4f2a3938e86c28322b91b1e2c1eb"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3131697,
+      "compressed_size": 3124155,
+      "header_offset": 6032341569,
+      "compression": 8,
+      "crc32": "0d4215a5",
+      "sha256": "7e9c28291386de14624f95496cda87e2ac11dc9f363d254b775ec595f12ba535"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D7_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D7_L4_r35_a0_b0_Ob820.jpg",
+      "size": 2965799,
+      "compressed_size": 2958227,
+      "header_offset": 4740750945,
+      "compression": 8,
+      "crc32": "679d4956",
+      "sha256": "810f4e25e288f64c5566cfbd71cf5eab21a0e01105cf6309b3dec13306d37556"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0.jpg",
+      "size": 3417711,
+      "compressed_size": 3410012,
+      "header_offset": 6053731518,
+      "compression": 8,
+      "crc32": "383c4e0f",
+      "sha256": "5195f05701b3dd2369cbb85ea026c19d81b28d13396afec1a85382276aeefe2d"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L3_r35_a0_b0.jpg",
+      "size": 2553948,
+      "compressed_size": 2544620,
+      "header_offset": 6076270649,
+      "compression": 8,
+      "crc32": "62ad1728",
+      "sha256": "7082667a23579305ba450a6c32e57d8032a989e0c8031f112001269149c48427"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L4_r35_a0_b0.jpg",
+      "size": 3058003,
+      "compressed_size": 3050391,
+      "header_offset": 6078815382,
+      "compression": 8,
+      "crc32": "2e45c50e",
+      "sha256": "ca2600281400262ac32a9d9e4778a3f685cfab9ac5a948c0e9c3f647765d2906"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3075369,
+      "compressed_size": 3068037,
+      "header_offset": 6060200147,
+      "compression": 8,
+      "crc32": "076078d7",
+      "sha256": "da25af0f1686da3a32c96cf9c42c5e91e77f313d0dc0d4533d188c18e50c4b55"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3293670,
+      "compressed_size": 3286249,
+      "header_offset": 6066477443,
+      "compression": 8,
+      "crc32": "b398ab40",
+      "sha256": "02cf9eaa802b8b57837ef25ed9963e545715b5e59953b493b30d75ac7cdec23c"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D8_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D8_L4_r35_a0_b0_Ob820.jpg",
+      "size": 2955257,
+      "compressed_size": 2947682,
+      "header_offset": 4907516044,
+      "compression": 8,
+      "crc32": "0bf9f43c",
+      "sha256": "6b727602bf313c59430f1ff2be402346ca0fa32bf857ec38ad0cef884c101173"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0.jpg",
+      "size": 3150991,
+      "compressed_size": 3142320,
+      "header_offset": 6087957155,
+      "compression": 8,
+      "crc32": "48496db0",
+      "sha256": "8a9cdaa2ce0a197278a87ef8a3207d49e071f947d6f8e6c3a12ca9f6b2821163"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L3_r35_a0_b0.jpg",
+      "size": 2476608,
+      "compressed_size": 2466984,
+      "header_offset": 6109332660,
+      "compression": 8,
+      "crc32": "0ce1f250",
+      "sha256": "37a7944c562b5887bc7998436b6214c2b97396f0ceaab7cc12d790c7ee146a19"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L4_r35_a0_b0.jpg",
+      "size": 3072510,
+      "compressed_size": 3064887,
+      "header_offset": 6111799757,
+      "compression": 8,
+      "crc32": "46db0ca2",
+      "sha256": "a417e2fef07679d64dc92e99b3f7ee06b7ba62aadf1c76f8397f9f4b4834a698"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0_Mb2.jpg",
+      "size": 3010709,
+      "compressed_size": 3003361,
+      "header_offset": 6094051337,
+      "compression": 8,
+      "crc32": "0b8dd4c9",
+      "sha256": "5ef2295a9013d1d25921339f48d94d6457c01a306bcb9f6aaeeedad425789896"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3074091,
+      "compressed_size": 3066627,
+      "header_offset": 6100049696,
+      "compression": 8,
+      "crc32": "334af519",
+      "sha256": "d74f4450b0b8f7f934c38d3596fa24fb2b275e86a283c9c84b689e287ff71792"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D9_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D9_L4_r35_a0_b0_Ob820.jpg",
+      "size": 3031575,
+      "compressed_size": 3024082,
+      "header_offset": 5073436805,
+      "compression": 8,
+      "crc32": "12c65a95",
+      "sha256": "6973ee78dfa6a1fdeaa465282ead9c835179c92d723b556eb2b58f918f6d4596"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0.jpg",
+      "size": 3283214,
+      "compressed_size": 3274482,
+      "header_offset": 5093702402,
+      "compression": 8,
+      "crc32": "6e709d01",
+      "sha256": "e2afe3d21c7fba355bf5d53aa5e1f7d3c411a828bba83efce03af4919b53210c"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L3_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L3_r35_a0_b0.jpg",
+      "size": 2621081,
+      "compressed_size": 2610934,
+      "header_offset": 5115944931,
+      "compression": 8,
+      "crc32": "1b7ab62b",
+      "sha256": "12ba430621e5f48440aa052b582f91c5bd2868873dcc9361df48f15e5f295a6c"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L4_r35_a0_b0.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L4_r35_a0_b0.jpg",
+      "size": 3141752,
+      "compressed_size": 3133750,
+      "header_offset": 5118555979,
+      "compression": 8,
+      "crc32": "99e918ee",
+      "sha256": "b04dba39d5536b0f3cf2b1c25af5b7d41c8984df4d307856079f5e64c8bf0c80"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0_Mb2.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0_Mb2.jpg",
+      "size": 2971332,
+      "compressed_size": 2963610,
+      "header_offset": 5100122048,
+      "compression": 8,
+      "crc32": "f99d84bb",
+      "sha256": "032629daca0d5d56da1b097147ae98b6b7f91a05415237682e0735239af18c23"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0_Ob830.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0_Ob830.jpg",
+      "size": 3274926,
+      "compressed_size": 3267087,
+      "header_offset": 5106288176,
+      "compression": 8,
+      "crc32": "59177fcf",
+      "sha256": "19b56bd23265991f07d04e88d18d0f77690937dac98df40ddf566df9bc549acd"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D10_L4_r35_a0_b0_Ob820.jpg",
+      "local_path": "data/smartdoc/source/Captured_Images/Nokia_phone/Images/M_Img_WP_D10_L4_r35_a0_b0_Ob820.jpg",
+      "size": 3035802,
+      "compressed_size": 3028181,
+      "header_offset": 153019532,
+      "compression": 8,
+      "crc32": "8e9dd8b0",
+      "sha256": "1c1de9397de9f62115c72e0c7834408e27a8fd327fb2c6dd636f085da1625652"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_1.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_1.txt",
+      "size": 5615,
+      "compressed_size": 2253,
+      "header_offset": 13648789212,
+      "compression": 8,
+      "crc32": "deafd554",
+      "sha256": "518c35abea5f48289e1150f49db2d3cd4ed9a6185a7e444cfefce4da1801c9bd"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_2.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_2.txt",
+      "size": 4613,
+      "compressed_size": 1947,
+      "header_offset": 13648799813,
+      "compression": 8,
+      "crc32": "3fed06c2",
+      "sha256": "381cc919c17e8732f71f595a2b4a199b327a4af0b9cb1403f18b12023b968278"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_3.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_3.txt",
+      "size": 3925,
+      "compressed_size": 1885,
+      "header_offset": 13648805943,
+      "compression": 8,
+      "crc32": "4275cc56",
+      "sha256": "1d70e82ca520d08aa9ddf49b5be7da9006016dbd1d5bdfd9121a401b3497e83d"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_4.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_4.txt",
+      "size": 3772,
+      "compressed_size": 1771,
+      "header_offset": 13648808280,
+      "compression": 8,
+      "crc32": "094232e5",
+      "sha256": "9c9ab218d59f3c3523853ee20b53ffd93a52d21f49f56befb6907bc339a45e7e"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_5.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_5.txt",
+      "size": 4987,
+      "compressed_size": 1454,
+      "header_offset": 13648810124,
+      "compression": 8,
+      "crc32": "65557640",
+      "sha256": "337919041df4f59701dcb84e8e41c9d70dd8f585b3f6f996e049b83e0de6dd50"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_6.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_6.txt",
+      "size": 2881,
+      "compressed_size": 1314,
+      "header_offset": 13648811651,
+      "compression": 8,
+      "crc32": "4e6f8363",
+      "sha256": "275aec3e0ea306e09f003e9e12ba63cfae7f8195544e3b2350417017cc6377cc"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_7.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_7.txt",
+      "size": 4882,
+      "compressed_size": 2258,
+      "header_offset": 13648813038,
+      "compression": 8,
+      "crc32": "7f1a3036",
+      "sha256": "90d3ac7e425ce7f6c9117c4219cdecaa2db5732e69d258fabf7d14d7be865974"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_8.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_8.txt",
+      "size": 4103,
+      "compressed_size": 1764,
+      "header_offset": 13648815369,
+      "compression": 8,
+      "crc32": "bf5dd0aa",
+      "sha256": "2825c6fe16840e48abd9822c7a153ea3993babeadf77b0c39c1a9f14fc3f987a"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_9.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_9.txt",
+      "size": 2773,
+      "compressed_size": 1253,
+      "header_offset": 13648817206,
+      "compression": 8,
+      "crc32": "460887e8",
+      "sha256": "d0f75405d3ac1f3f1602078e030ef28c1638ba0876f1bfd780a91b567efd6b39"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/Ground_truth/page_10.txt",
+      "local_path": "data/smartdoc/source/Ground_truth/page_10.txt",
+      "size": 4743,
+      "compressed_size": 2172,
+      "header_offset": 13648791538,
+      "compression": 8,
+      "crc32": "b2934328",
+      "sha256": "6aee95c7e41d2cd74d7d20a835fd7e2f2423a2c4da0e1f45463fb7bcd3a58ca6"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/README.txt",
+      "local_path": "data/smartdoc/source/README.txt",
+      "size": 7632,
+      "compressed_size": 2156,
+      "header_offset": 13652980759,
+      "compression": 8,
+      "crc32": "72fd5eff",
+      "sha256": "d49b3175fd69c349b9db0e13c5cdf7f52a9e10521c4676763d5399d35d31a85a"
+    },
+    {
+      "archive_path": "Dataset SmartDoc-QA/SmartDoc-QA_Dataset_License.pdf",
+      "local_path": "data/smartdoc/source/SmartDoc-QA_Dataset_License.pdf",
+      "size": 54154,
+      "compressed_size": 52677,
+      "header_offset": 13652982975,
+      "compression": 8,
+      "crc32": "c6d2b898",
+      "sha256": "dd7726c4daf629fbb5e6de9c518da550725b40427ea7183abf587c85ca890b92"
+    }
+  ],
+  "images": [
+    {
+      "device": "Samsung_phone",
+      "page": 1,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0.jpg",
+      "bytes": 4624430,
+      "compressed_bytes": 4593113
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 1,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L3_r35_a0_b0.jpg",
+      "bytes": 4554242,
+      "compressed_bytes": 4534956
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 1,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L4_r35_a0_b0.jpg",
+      "bytes": 5476125,
+      "compressed_bytes": 5470176
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 1,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3948376,
+      "compressed_bytes": 3935958
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 1,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D1_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3549250,
+      "compressed_bytes": 3536688
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 1,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D1_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4495825,
+      "compressed_bytes": 4492165
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 2,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0.jpg",
+      "bytes": 4499287,
+      "compressed_bytes": 4470203
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 2,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L3_r35_a0_b0.jpg",
+      "bytes": 4281120,
+      "compressed_bytes": 4261467
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 2,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L4_r35_a0_b0.jpg",
+      "bytes": 5453904,
+      "compressed_bytes": 5446281
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 2,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3629700,
+      "compressed_bytes": 3614003
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 2,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D2_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3483350,
+      "compressed_bytes": 3469438
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 2,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D2_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4510744,
+      "compressed_bytes": 4507188
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 3,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0.jpg",
+      "bytes": 4471545,
+      "compressed_bytes": 4442863
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 3,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L3_r35_a0_b0.jpg",
+      "bytes": 4486787,
+      "compressed_bytes": 4468290
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 3,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L4_r35_a0_b0.jpg",
+      "bytes": 5430489,
+      "compressed_bytes": 5423157
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 3,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3911121,
+      "compressed_bytes": 3899587
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 3,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D3_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3732068,
+      "compressed_bytes": 3720010
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 3,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D3_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4568327,
+      "compressed_bytes": 4564759
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 4,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0.jpg",
+      "bytes": 4154052,
+      "compressed_bytes": 4130077
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 4,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L3_r35_a0_b0.jpg",
+      "bytes": 4103436,
+      "compressed_bytes": 4085895
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 4,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L4_r35_a0_b0.jpg",
+      "bytes": 5159248,
+      "compressed_bytes": 5154552
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 4,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3717836,
+      "compressed_bytes": 3705691
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 4,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D4_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3404208,
+      "compressed_bytes": 3391830
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 4,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D4_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4379068,
+      "compressed_bytes": 4375248
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 5,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0.jpg",
+      "bytes": 4564269,
+      "compressed_bytes": 4536924
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 5,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L3_r35_a0_b0.jpg",
+      "bytes": 4465553,
+      "compressed_bytes": 4447269
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 5,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L4_r35_a0_b0.jpg",
+      "bytes": 5373100,
+      "compressed_bytes": 5367576
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 5,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3935842,
+      "compressed_bytes": 3923915
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 5,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D5_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3457610,
+      "compressed_bytes": 3445804
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 5,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D5_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4382865,
+      "compressed_bytes": 4379167
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 6,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0.jpg",
+      "bytes": 4140182,
+      "compressed_bytes": 4117071
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 6,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L3_r35_a0_b0.jpg",
+      "bytes": 3929374,
+      "compressed_bytes": 3916045
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 6,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L4_r35_a0_b0.jpg",
+      "bytes": 5025946,
+      "compressed_bytes": 5020569
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 6,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3693073,
+      "compressed_bytes": 3680534
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 6,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D6_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3475972,
+      "compressed_bytes": 3463972
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 6,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D6_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4539032,
+      "compressed_bytes": 4535654
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 7,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0.jpg",
+      "bytes": 4403973,
+      "compressed_bytes": 4375128
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 7,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L3_r35_a0_b0.jpg",
+      "bytes": 4272728,
+      "compressed_bytes": 4254816
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 7,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L4_r35_a0_b0.jpg",
+      "bytes": 5387980,
+      "compressed_bytes": 5381740
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 7,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3770751,
+      "compressed_bytes": 3757641
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 7,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D7_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3616446,
+      "compressed_bytes": 3603568
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 7,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D7_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4441435,
+      "compressed_bytes": 4437501
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 8,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0.jpg",
+      "bytes": 4208763,
+      "compressed_bytes": 4184495
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 8,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L3_r35_a0_b0.jpg",
+      "bytes": 4192727,
+      "compressed_bytes": 4175698
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 8,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L4_r35_a0_b0.jpg",
+      "bytes": 5090289,
+      "compressed_bytes": 5086360
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 8,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3609924,
+      "compressed_bytes": 3596746
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 8,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D8_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3377331,
+      "compressed_bytes": 3364907
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 8,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D8_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4324848,
+      "compressed_bytes": 4321196
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 9,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0.jpg",
+      "bytes": 4012149,
+      "compressed_bytes": 3987830
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 9,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L3_r35_a0_b0.jpg",
+      "bytes": 3939893,
+      "compressed_bytes": 3925312
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 9,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L4_r35_a0_b0.jpg",
+      "bytes": 5123276,
+      "compressed_bytes": 5116790
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 9,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3288369,
+      "compressed_bytes": 3275093
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 9,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D9_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3608490,
+      "compressed_bytes": 3596416
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 9,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D9_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4513729,
+      "compressed_bytes": 4509938
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 10,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0.jpg",
+      "bytes": 4345366,
+      "compressed_bytes": 4317890
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 10,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L3_r35_a0_b0.jpg",
+      "bytes": 4310639,
+      "compressed_bytes": 4291568
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 10,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L4_r35_a0_b0.jpg",
+      "bytes": 5318140,
+      "compressed_bytes": 5311516
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 10,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3628287,
+      "compressed_bytes": 3615446
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 10,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/S_Img_Android_D10_L2_r35_a0_b0_Ob2.jpg",
+      "bytes": 3505017,
+      "compressed_bytes": 3493060
+    },
+    {
+      "device": "Samsung_phone",
+      "page": 10,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Samsung_phone/Images/M_Img_Android_D10_L4_r35_a0_b0_Ob1.jpg",
+      "bytes": 4426740,
+      "compressed_bytes": 4423078
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 1,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0.jpg",
+      "bytes": 3457851,
+      "compressed_bytes": 3448898
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 1,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L3_r35_a0_b0.jpg",
+      "bytes": 2676203,
+      "compressed_bytes": 2666786
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 1,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L4_r35_a0_b0.jpg",
+      "bytes": 3165511,
+      "compressed_bytes": 3157856
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 1,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3107619,
+      "compressed_bytes": 3100234
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 1,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D1_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3235686,
+      "compressed_bytes": 3228384
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 1,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D1_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 2992960,
+      "compressed_bytes": 2985402
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 2,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0.jpg",
+      "bytes": 3197013,
+      "compressed_bytes": 3188072
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 2,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L3_r35_a0_b0.jpg",
+      "bytes": 2647966,
+      "compressed_bytes": 2638357
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 2,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L4_r35_a0_b0.jpg",
+      "bytes": 3149366,
+      "compressed_bytes": 3141732
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 2,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3123057,
+      "compressed_bytes": 3115738
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 2,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D2_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3181098,
+      "compressed_bytes": 3173721
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 2,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D2_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 2932863,
+      "compressed_bytes": 2925291
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 3,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0.jpg",
+      "bytes": 3602002,
+      "compressed_bytes": 3591322
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 3,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L3_r35_a0_b0.jpg",
+      "bytes": 2646362,
+      "compressed_bytes": 2635951
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 3,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L4_r35_a0_b0.jpg",
+      "bytes": 3209780,
+      "compressed_bytes": 3201312
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 3,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3229871,
+      "compressed_bytes": 3222568
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 3,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D3_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3388345,
+      "compressed_bytes": 3380556
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 3,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D3_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 3025659,
+      "compressed_bytes": 3018028
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 4,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0.jpg",
+      "bytes": 3509219,
+      "compressed_bytes": 3499508
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 4,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L3_r35_a0_b0.jpg",
+      "bytes": 2559696,
+      "compressed_bytes": 2549601
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 4,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L4_r35_a0_b0.jpg",
+      "bytes": 3072089,
+      "compressed_bytes": 3064466
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 4,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3146115,
+      "compressed_bytes": 3138719
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 4,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D4_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3368319,
+      "compressed_bytes": 3360747
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 4,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D4_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 2959589,
+      "compressed_bytes": 2952011
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 5,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0.jpg",
+      "bytes": 3518405,
+      "compressed_bytes": 3509109
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 5,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L3_r35_a0_b0.jpg",
+      "bytes": 2928386,
+      "compressed_bytes": 2919794
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 5,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L4_r35_a0_b0.jpg",
+      "bytes": 3140065,
+      "compressed_bytes": 3132497
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 5,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3085203,
+      "compressed_bytes": 3077537
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 5,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D5_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3262723,
+      "compressed_bytes": 3255312
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 5,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D5_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 3027944,
+      "compressed_bytes": 3020410
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 6,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0.jpg",
+      "bytes": 3226905,
+      "compressed_bytes": 3217684
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 6,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L3_r35_a0_b0.jpg",
+      "bytes": 2517713,
+      "compressed_bytes": 2508181
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 6,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L4_r35_a0_b0.jpg",
+      "bytes": 3073716,
+      "compressed_bytes": 3065969
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 6,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 2987759,
+      "compressed_bytes": 2980428
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 6,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D6_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3102869,
+      "compressed_bytes": 3095300
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 6,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D6_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 2966195,
+      "compressed_bytes": 2958672
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 7,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0.jpg",
+      "bytes": 3353055,
+      "compressed_bytes": 3344337
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 7,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L3_r35_a0_b0.jpg",
+      "bytes": 2599010,
+      "compressed_bytes": 2588928
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 7,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L4_r35_a0_b0.jpg",
+      "bytes": 3091834,
+      "compressed_bytes": 3084021
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 7,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 2943836,
+      "compressed_bytes": 2936460
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 7,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D7_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3131697,
+      "compressed_bytes": 3124155
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 7,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D7_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 2965799,
+      "compressed_bytes": 2958227
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 8,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0.jpg",
+      "bytes": 3417711,
+      "compressed_bytes": 3410012
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 8,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L3_r35_a0_b0.jpg",
+      "bytes": 2553948,
+      "compressed_bytes": 2544620
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 8,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L4_r35_a0_b0.jpg",
+      "bytes": 3058003,
+      "compressed_bytes": 3050391
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 8,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3075369,
+      "compressed_bytes": 3068037
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 8,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D8_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3293670,
+      "compressed_bytes": 3286249
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 8,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D8_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 2955257,
+      "compressed_bytes": 2947682
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 9,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0.jpg",
+      "bytes": 3150991,
+      "compressed_bytes": 3142320
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 9,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L3_r35_a0_b0.jpg",
+      "bytes": 2476608,
+      "compressed_bytes": 2466984
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 9,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L4_r35_a0_b0.jpg",
+      "bytes": 3072510,
+      "compressed_bytes": 3064887
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 9,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 3010709,
+      "compressed_bytes": 3003361
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 9,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D9_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3074091,
+      "compressed_bytes": 3066627
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 9,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D9_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 3031575,
+      "compressed_bytes": 3024082
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 10,
+      "condition": "normal",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0.jpg",
+      "bytes": 3283214,
+      "compressed_bytes": 3274482
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 10,
+      "condition": "night_table_lamp",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L3_r35_a0_b0.jpg",
+      "bytes": 2621081,
+      "compressed_bytes": 2610934
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 10,
+      "condition": "shadow",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L4_r35_a0_b0.jpg",
+      "bytes": 3141752,
+      "compressed_bytes": 3133750
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 10,
+      "condition": "motion",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0_Mb2.jpg",
+      "bytes": 2971332,
+      "compressed_bytes": 2963610
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 10,
+      "condition": "defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/S_Img_WP_D10_L2_r35_a0_b0_Ob830.jpg",
+      "bytes": 3274926,
+      "compressed_bytes": 3267087
+    },
+    {
+      "device": "Nokia_phone",
+      "page": 10,
+      "condition": "shadow_plus_defocus",
+      "archive_path": "Dataset SmartDoc-QA/Captured_Images/Nokia_phone/Images/M_Img_WP_D10_L4_r35_a0_b0_Ob820.jpg",
+      "bytes": 3035802,
+      "compressed_bytes": 3028181
+    }
+  ],
+  "normalization": {
+    "rotation_clockwise": 90,
+    "crop": "Normal-reference full-paper bounding box plus 1.5% margin, reused across conditions; no input homography warping.",
+    "transcript": "Official manually keyed UTF-8 text; strip byte-order mark and normalize CRLF to LF, preserve every printed character.",
+    "reference": "Same-phone normal capture registered by accepted SIFT/RANSAC, otherwise four physical paper corners detected against the red backdrop. Valid masks intersect reference and input paper polygons; derived noise reuses its unnoised parent transform. Registration never warps OCR inputs."
+  },
+  "derived_stress": {
+    "source": "night_table_lamp",
+    "gaussian_sigma_8bit": 12,
+    "seed": "253000+100*page+(0 for Samsung, 1 for Nokia)",
+    "processing": "Independent RGB Gaussian noise after shared crop/resizing, rounding and clipping; separate from captured-image scopes."
+  }
+}

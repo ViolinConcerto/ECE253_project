@@ -3,13 +3,13 @@
 import itertools, json
 import numpy as np
 
-LOW = ["dim", "very_dim"]
-STRESS = ["dim_high_noise", "very_dim_high_noise"]
-SHADOW = ["mild_shadow", "strong_shadow"]
-DEFOCUS = [f"defocus_r{r}_noise{n}" for r in [3, 5] for n in [6, 12]]
+LOW = ["dim", "very_dim", "night_lamp"]
+STRESS = ["dim_high_noise", "very_dim_high_noise", "night_lamp_stress"]
+SHADOW = ["mild_shadow", "strong_shadow", "shadow"]
+DEFOCUS = [f"defocus_r{r}_noise{n}" for r in [3, 5] for n in [6, 12]] + ["defocus"]
 MOTION = [
     f"motion_l{length}_a{angle}" for angle in [0, 45, 90, 135] for length in [9, 15, 21]
-]
+] + ["motion"]
 COMPOUNDS = [
     "dim_shadow",
     "dim_defocus",

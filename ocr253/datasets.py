@@ -123,6 +123,10 @@ def manifest(dataset="all", split="all"):
         rows += read(ROOT / "configs/rendered_manifest.csv")
     if dataset in ["all", "photographs"]:
         rows += read(ROOT / "configs/photos_manifest.csv")
+    if dataset == "smartdoc" or (
+        dataset == "all" and (ROOT / "configs/smartdoc_manifest.csv").exists()
+    ):
+        rows += read(ROOT / "configs/smartdoc_manifest.csv")
     return [r for r in rows if split == "all" or r["split"] == split]
 
 
@@ -327,3 +331,7 @@ def prepare(dataset="all", force=False, recompute_registration=False):
         prepare_rendered(force)
     if dataset in ["all", "photographs"]:
         prepare_photos(force, recompute_registration)
+    if dataset in ["all", "smartdoc"]:
+        from .smartdoc import prepare as prepare_smartdoc
+
+        prepare_smartdoc(recompute_registration=recompute_registration)

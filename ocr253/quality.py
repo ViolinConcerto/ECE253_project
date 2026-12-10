@@ -10,14 +10,15 @@ from .prep import load_rgb, to_gray, to_uint8
 
 class Reference:
     def __init__(self, item):
-        self.photo = item["dataset"] == "photographs"
+        self.photo = item["dataset"] in ["photographs", "smartdoc"]
         if self.photo:
             self.reference = np.asarray(Image.open(ROOT / item["reference_image"]))
             self.valid = np.asarray(Image.open(ROOT / item["valid_mask"])) > 0
             self.text = (
                 np.asarray(Image.open(ROOT / item["text_mask"])) > 0
             ) & self.valid
-            if not json.loads(item["registration"])["ok"]:
+            self.registration_ok = json.loads(item["registration"])["ok"]
+            if not self.registration_ok and item["dataset"] != "smartdoc":
                 raise RuntimeError("Reference registration rejected")
         else:
             self.reference = to_uint8(
@@ -38,6 +39,10 @@ class Reference:
             )
 
     def measure(self, pixels):
+        if self.photo and not self.registration_ok:
+            return dict(
+                mse=None, psnr_db=None, psnr_infinite=False, ssim=None, text_ssim=None
+            )
         diff = self.reference.astype(np.float64) - pixels
         ssim, field = structural_similarity(
             self.reference, pixels, data_range=255, win_size=7, full=True

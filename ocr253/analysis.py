@@ -33,6 +33,31 @@ def summary(rows):
 
 
 def scopes(rows):
+    if rows[0]["dataset"] == "smartdoc":
+        groups = {
+            c: [c]
+            for c in [
+                "normal",
+                "night_lamp",
+                "night_lamp_stress",
+                "shadow",
+                "defocus",
+                "motion",
+            ]
+        }
+        groups["compound"] = ["shadow_defocus"]
+        groups["all_captured"] = [
+            "normal",
+            "night_lamp",
+            "shadow",
+            "defocus",
+            "motion",
+            "shadow_defocus",
+        ]
+        return {
+            s: [r for r in rows if r["condition"] in conditions]
+            for s, conditions in groups.items()
+        }
     if rows[0]["dataset"] == "photographs":
         output = {
             c: [r for r in rows if r["condition"] == c]
@@ -148,6 +173,7 @@ def analyze(path, out):
                 "defocus",
                 "motion",
                 "blur",
+                "night_lamp",
             ]:
                 baseline = {
                     r["image_id"]: r for r in subset if r["method"] == "Untreated"
@@ -174,7 +200,7 @@ def analyze(path, out):
                     differences.append(point)
     parameters = [
         dict(
-            dataset="rendered",
+            dataset=dataset,
             study="sweep",
             method=method,
             label=label,
@@ -183,14 +209,15 @@ def analyze(path, out):
                     row
                     for row in rows
                     if row["study"] == "sweep"
+                    and row["dataset"] == dataset
                     and row["method"] == method
                     and row["method_label"] == label
                 ]
             )
         )
-        for method, label in sorted(
+        for dataset, method, label in sorted(
             {
-                (row["method"], row["method_label"])
+                (row["dataset"], row["method"], row["method_label"])
                 for row in rows
                 if row["study"] == "sweep"
             }
