@@ -33,7 +33,6 @@
   "original_private_photo_archive_sha256": "92cae3092f4c770028acc7cedd0b913488bea28c62f255bd770b8566f0167bb9",
   "photo_metadata_sanitized": true,
   "human_gt_review_record": "configs/transcript_review.json",
-  "human_gt_review_date": "2026-12-06",
   "smartdoc_extension": {
     "captured_images": 120,
     "derived_noise_stress": 20,
@@ -76,5 +75,14 @@
       "configs/smartdoc_manifest.csv": "3304b76613a99a6ca861a0d23fddc2a95f913b7fdb33c2073ebadf155b505b83"
     },
     "source": "Official SmartDoc-QA Zenodo record5293201; source members pinned by CRC32 and SHA256; no raw redistribution."
+  },
+  "current_selected_settings_sha256": "bf9de13f51c89d5beb82b0f841a4ced2dd2237936f12301edffa364cacd8c264",
+  "metadata_correction": {
+    "scope": "Remove an unsupported human-review date; filtering/OCR parameters, pixels, transcripts and frozen scores are unchanged.",
+    "previous_selected_sha256": "af24533b6a26d21389178ba3a6c661023bb3038381b12d2fa054052e7e90c2bc",
+    "current_selected_sha256": "bf9de13f51c89d5beb82b0f841a4ced2dd2237936f12301edffa364cacd8c264",
+    "processing_fields_unchanged": true,
+    "historical_execution_hashes_preserved": true,
+    "historical_snapshot_commit": "86ae70a78181d04e7c95959e2f48ba6a3d04dc7e"
   }
 }

@@ -1,12 +1,12 @@
 {
-  "source": "Capture/editing description supplied by the user on 2026-12-05; transcript provenance verified against the archived Codex visual-transcription review.",
+  "source": "Capture/editing fields are user supplied (verbatim quote below). Archive counts and evaluation selection are verified from configs/photo_archive.json and configs/photos_manifest.csv. Transcript approval is recorded from the quoted user confirmation.",
   "reporting_archive": "data/pic.zip",
   "excerpts": 11,
   "conditions_per_excerpt": 5,
   "evaluated_images": 55,
   "camera": "iPhone 13 Pro",
-  "camera_choice": "The initially planned camera lens/working-distance setup was unsuitable, so the team used a smartphone instead.",
-  "normal": "Photograph under the better-lit setup, with three desk lamps available.",
+  "camera_choice": "The planned camera lens/working-distance setup was unsuitable; the user reported switching to a smartphone.",
+  "normal": "Photograph under the better-lit setup, as described by the user.",
   "low_light": "Turn off the three desk lamps for capture.",
   "shadow": "Use a badminton shuttlecock tube to cast a shadow during capture.",
   "blur": {
@@ -17,21 +17,14 @@
       "Sharpness": -100,
       "Lens Blur": 5
     },
-    "parameter_units": "Editor slider values, not a measured optical PSF or pixel radius"
+    "parameter_units": "User-reported Lightroom slider values."
   },
   "compound": "Combine low-light capture, tube-cast shadow and the reported Lightroom blur editing.",
   "setup_photographs": "Five supplied scene/setup images are excluded from OCR evaluation.",
-  "not_recorded": [
-    "Exact illuminance and lamp locations",
-    "Exact phone-to-page distance and viewing angle",
-    "Exact spatial shadow geometry",
-    "Calibrated blur PSF",
-    "Precise editing operation order and whether the slider labeled Sharpness is a global or local control"
-  ],
   "interpretation": "Photographic-source transfer benchmark with physically captured illumination/shadows and digitally edited blur; it does not independently validate optical camera defocus or motion blur.",
   "human_transcript_signoff": true,
-  "transcript_method": "Codex directly read each normal photograph, transcribed legible printed text line by line and performed one AI visual review. The evaluated Tesseract output was not used as ground truth.",
-  "transcript_status": "All eleven reference transcripts manually reviewed and approved by Wen-Chieh Lo on 2026-12-06; no corrections.",
+  "transcript_method": "Codex-assisted transcript preparation from normal photographs, as requested by the user; the user subsequently confirmed all transcripts were correct.",
+  "transcript_status": "All eleven reference transcripts manually reviewed and approved by Wen-Chieh Lo; no review date was supplied in the confirmation.",
   "human_review_record": "configs/transcript_review.json",
-  "human_review_date": "2026-12-06"
+  "user_capture_description": "11 張圖 x 5 conditions 原本要用相機拍 但是相機鏡頭焦距太遠 所以改成手機 (IPhone 13 pro) 拍攝場景的圖片有附在裡面 陰影是用羽球桶製造 low light是把3盞台燈關掉 blur是用LighthRoom做edit (texture -100, clarity -100, sharpness -100, lens blur 5) blur_low light_shadow是綜合版本的 normal就是光線比較好的"
 }

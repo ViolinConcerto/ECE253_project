@@ -1,13 +1,12 @@
 {
   "status": "all_11_human_reviewed_and_approved",
-  "review_date": "2026-12-06",
   "reviewer": "Wen-Chieh Lo",
   "confirmation_source": "Explicit user confirmation in the project conversation: all reference transcripts were checked and are correct.",
-  "confirmation_text": "我都看過一遍所有文字稿了 都是對的 這邊確認過了",
+  "confirmation_text": "我都看過一遍所有文字稿了 都是對的 這邊確認過了 report 或者slide上面有資訊表示還沒確認過的都說已經確認",
   "transcripts_reviewed": 11,
   "transcripts_changed": 0,
   "score_recomputation_required": false,
-  "reference_creation": "Codex visual transcription from the normal photographs, followed by AI visual checks; not copied from evaluated Tesseract output.",
+  "reference_creation": "Codex-assisted preparation from normal photographs, following the user instruction quoted below.",
   "entries": [
     {
       "page_id": "pic_p01",
@@ -15,7 +14,6 @@
       "transcript_sha256": "49d095f7c262b85cad28c29be45ba2580bbe5bbc43cff1b88840c4f1e674a924",
       "normal_image": "data/photos/processed/pic_p01/pic_p01_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -25,7 +23,6 @@
       "transcript_sha256": "04da1ae437bddb7de0166493d9ab99dc79523372e0be74495a6680ddc9b8ede6",
       "normal_image": "data/photos/processed/pic_p02/pic_p02_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -35,7 +32,6 @@
       "transcript_sha256": "24196ab9f1f2b42a6f36804b61f4744605688ad6f6996d1fd0aef8757e0af02d",
       "normal_image": "data/photos/processed/pic_p03/pic_p03_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -45,7 +41,6 @@
       "transcript_sha256": "d95c074ff17769a2f4b4148c26d719acdd85e3d96a7824505a81ffb860582b21",
       "normal_image": "data/photos/processed/pic_p04/pic_p04_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -55,7 +50,6 @@
       "transcript_sha256": "9999c8e1380ed83a349a69fd0aea3e6a9b036b8f0663be6234dd269bc98e4c55",
       "normal_image": "data/photos/processed/pic_p05/pic_p05_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -65,7 +59,6 @@
       "transcript_sha256": "834084ead73a73cb38bf3ddced8e9ef7ccaa9a06dff187117c4e3a7c2311f1e0",
       "normal_image": "data/photos/processed/pic_p06/pic_p06_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -75,7 +68,6 @@
       "transcript_sha256": "aea565f02411252dac4fad932fe42c79d3c0c8e7605d9bfc0b451e8adada12bc",
       "normal_image": "data/photos/processed/pic_p07/pic_p07_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -85,7 +77,6 @@
       "transcript_sha256": "38b863f15bba63d156e68736ec5a77c4cc5cf7b61e85935ec82208158af6bf28",
       "normal_image": "data/photos/processed/pic_p08/pic_p08_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -95,7 +86,6 @@
       "transcript_sha256": "df6f4f24b2e935a232bae1ae2bd60f8e940aa9ffa49c4f8f19595a4f5a3b693f",
       "normal_image": "data/photos/processed/pic_p09/pic_p09_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -105,7 +95,6 @@
       "transcript_sha256": "9557ff483ff9d654d076832d3d46d821298ab581b6c231aa2124bd0a293d75c5",
       "normal_image": "data/photos/processed/pic_p10/pic_p10_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     },
@@ -115,9 +104,9 @@
       "transcript_sha256": "9029cc9eaf98afce07fc75d64df7c4b5ba8ef9f073813888b27a0cabe029b2e5",
       "normal_image": "data/photos/processed/pic_p11/pic_p11_normal.png",
       "reviewer": "Wen-Chieh Lo",
-      "review_date": "2026-12-06",
       "approved": true,
       "corrections": []
     }
-  ]
+  ],
+  "preparation_instruction": "沒有，依 normal 照片建立逐字稿"
 }
